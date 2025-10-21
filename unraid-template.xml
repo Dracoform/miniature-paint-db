@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Warhammer-Paint-Database</Name>
+  <Repository>miniature-paint-db:latest</Repository>
+  <Registry>https://hub.docker.com/</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/yourusername/miniature-paint-db</Support>
+  <Project>https://github.com/yourusername/miniature-paint-db</Project>
+  <Overview>Miniature Paint Database - Verwalte deine Miniaturen, Farben und Paint Recipes.</Overview>
+  <Category>Tools: Status:Stable</Category>
+  <WebUI>http://[IP]:[PORT:5000]</WebUI>
+  <TemplateURL/>
+  <Icon>https://raw.githubusercontent.com/yourusername/miniature-paint-db/main/icon.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled></DateInstalled>
+  <DonateText/>
+  <DonateLink/>
+  <Description>
+    Miniature Paint Database - Eine Web-App zum Verwalten deiner Miniaturen-Sammlung:
+    &#xD;
+    - Game Systems (40k, AoS, Infinity, Conquest)&#xD;
+    - Fraktionen mit Paint Schemes&#xD;
+    - Modelle mit Kategorien&#xD;
+    - Foto-Upload und Galerie&#xD;
+    - Paint Recipes dokumentieren&#xD;
+    - Progress Tracking (Owned/Built/Painted)&#xD;
+  </Description>
+  <Networking>
+    <Mode>bridge</Mode>
+    <Publish>
+      <Port>
+        <HostPort>5000</HostPort>
+        <ContainerPort>5000</ContainerPort>
+        <Protocol>tcp</Protocol>
+      </Port>
+    </Publish>
+  </Networking>
+  <Data>
+    <Volume>
+      <HostDir>/mnt/user/appdata/miniature-paint-db</HostDir>
+      <ContainerDir>/app/data</ContainerDir>
+      <Mode>rw</Mode>
+    </Volume>
+    <Volume>
+      <HostDir>/mnt/user/appdata/miniature-paint-db/backups</HostDir>
+      <ContainerDir>/app/backups</ContainerDir>
+      <Mode>rw</Mode>
+    </Volume>
+  </Data>
+  <Environment>
+    <Variable>
+      <Value>False</Value>
+      <Name>FLASK_DEBUG</Name>
+      <Mode/>
+    </Variable>
+    <Variable>
+      <Value>change-me-in-production</Value>
+      <Name>SECRET_KEY</Name>
+      <Mode/>
+    </Variable>
+  </Environment>
+  <Labels/>
+  <Config Name="WebUI Port" Target="5000" Default="5000" Mode="tcp" Description="Web Interface Port" Type="Port" Display="always" Required="true" Mask="false">5000</Config>
+  <Config Name="Data Directory" Target="/app/data" Default="/mnt/user/appdata/miniature-paint-db" Mode="rw" Description="Database and Uploads" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/miniature-paint-db</Config>
+  <Config Name="Backup Directory" Target="/app/backups" Default="/mnt/user/appdata/miniature-paint-db/backups" Mode="rw" Description="Backup Storage" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/miniature-paint-db/backups</Config>
+  <Config Name="Debug Mode" Target="FLASK_DEBUG" Default="False" Mode="" Description="Enable Flask Debug Mode (only for development)" Type="Variable" Display="advanced" Required="false" Mask="false">False</Config>
+  <Config Name="Secret Key" Target="SECRET_KEY" Default="change-me-in-production" Mode="" Description="Flask Secret Key for Sessions" Type="Variable" Display="advanced" Required="true" Mask="true">change-me-in-production</Config>
+</Container>
