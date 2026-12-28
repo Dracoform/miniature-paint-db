@@ -50,7 +50,7 @@ Run tests with `python -m unittest discover -s tests -v`.
 
 ### Catalog refresh
 
-The refresh option updates categories of existing matching model names and adds missing models; it preserves existing IDs, counts, notes, recipes, photos and faction paint schemes. Models no longer listed in the catalog are retained. Catalogs are snapshots of specific editions, not a guarantee of current rules.
+The refresh option updates categories of existing matching model names and adds missing models; it preserves existing IDs, counts, notes, recipes, photos and faction paint schemes. Models no longer listed in the catalog are retained. Duplicate model names within a faction catalog are processed once, using their first listed category. Catalogs are snapshots of specific editions, not a guarantee of current rules.
 
 ### Backup and migration
 

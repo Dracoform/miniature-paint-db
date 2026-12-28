@@ -30,12 +30,15 @@ class CatalogTests(unittest.TestCase):
         catalogs = CatalogScanner().scan()
         self.assertEqual(len(catalogs), 45)
         self.assertEqual(sum(c['model_count'] for c in catalogs), 1521)
-        catalog = catalogs[0]
+        # Explicitly cover a catalog containing duplicate model names.
+        catalog = next(c for c in catalogs if c['file'] ==
+                       'GW_wh40k_astra_militarum_10th_edition.json')
         faction = catalog['factions'][0]['name']
         importer = catalog_importer.CatalogImporter()
         self.addCleanup(importer.close)
         first = importer.import_catalog(catalog['file'], [faction])
         self.assertGreater(first['models'], 0)
+        self.assertLess(first['models'], catalog['factions'][0]['model_count'])
         self.assertEqual(importer.import_catalog(catalog['file'], [faction])['skipped'], 1)
         with closing(sqlite3.connect(config.DB_PATH)) as conn, conn:
             model_id = conn.execute('SELECT id FROM models LIMIT 1').fetchone()[0]

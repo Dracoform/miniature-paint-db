@@ -125,9 +125,16 @@ class CatalogImporter:
             faction_id = self.cursor.lastrowid
 
         model_count = 0
-        
-        # Importiere Modelle
+        seen_names = set()
+
+        # Catalogs may contain the same model under multiple categories.
+        # Keep the first category deterministically and count each model once.
+        # Existing duplicate collection records are never deleted.
         for model_data in faction_data['models']:
+            name = model_data['name']
+            if name in seen_names:
+                continue
+            seen_names.add(name)
             # Finde/Erstelle Kategorie
             category_id = self._get_or_create_category(
                 model_data['category'],

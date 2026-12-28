@@ -19,7 +19,7 @@ class CatalogScanner:
         
         self.catalogs = []
         
-        for json_file in self.catalog_dir.glob('*.json'):
+        for json_file in sorted(self.catalog_dir.glob('*.json')):
             try:
                 catalog = self.load_catalog(json_file)
                 if self.validate_catalog(catalog):
