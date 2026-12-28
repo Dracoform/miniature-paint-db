@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Chaos",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Sensory-obsessed warriors and daemons seeking excess and perfection"
+  },
+  "factions": [{
+    "faction_name": "Hedonites of Slaanesh",
+    "faction_display_name": "Hedonites of Slaanesh",
+    "sub_faction": null,
+    "general_paint_scheme": "Purple, pink, gold with iridescent pearlescent effects. Skin tones range from pale to vivid",
+    "lore": "Pleasure-seekers and perfectionists serving the Dark Prince through excess in all forms",
+    "core_rule": "Euphoric Killers - Gain summoning points from kills to bring back units. Lightning-fast army",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Shalaxi Helbane", "category": "Characters", "description": "Named Keeper of Secrets - daemon slayer"},
+      {"name": "Keeper of Secrets", "category": "Characters", "description": "Greater daemon of excess - 390pts"},
+      {"name": "The Masque", "category": "Characters", "description": "Named dancing Herald"},
+      
+      {"name": "Herald of Slaanesh", "category": "Characters", "description": "Daemon champion"},
+      {"name": "Herald on Exalted Seeker Chariot", "category": "Characters", "description": "Mounted Herald"},
+      {"name": "Herald on Seeker Chariot", "category": "Characters", "description": "Fast chariot hero"},
+      
+      {"name": "Sigvald, Prince of Slaanesh", "category": "Characters", "description": "Named mortal champion - mirror shield"},
+      {"name": "Slaanesh Lord on Daemonic Mount", "category": "Characters", "description": "Mortal mounted champion"},
+      {"name": "Chaos Lord of Slaanesh", "category": "Characters", "description": "Mortal warlord"},
+      {"name": "Shardspeaker of Slaanesh", "category": "Characters", "description": "Aelven wizard"},
+      {"name": "Bladebringer", "category": "Characters", "description": "Herald champion"},
+      
+      {"name": "Daemonettes", "category": "Infantry", "description": "Core daemon troops with claws - 150pts"},
+      {"name": "Seekers", "category": "Infantry", "description": "Daemonettes on steeds - FAST cavalry"},
+      {"name": "Fiends", "category": "Infantry", "description": "Daemon beasts with soporific musk"},
+      
+      {"name": "Blissbarb Archers", "category": "Infantry", "description": "Aelven archers"},
+      {"name": "Myrmidesh Painbringers", "category": "Infantry", "description": "Elite gladiator aelves"},
+      {"name": "Symbaresh Twinsouls", "category": "Infantry", "description": "Twin-souled aelven warriors"},
+      {"name": "Slickblade Seekers", "category": "Infantry", "description": "Aelven serpent cavalry"},
+      
+      {"name": "Hellflayer", "category": "Vehicles", "description": "Bladed daemon chariot"},
+      {"name": "Seeker Chariot", "category": "Vehicles", "description": "Fast attack chariot"},
+      {"name": "Exalted Seeker Chariot", "category": "Vehicles", "description": "Heavy chariot"}
+    ]
+  }]
+}

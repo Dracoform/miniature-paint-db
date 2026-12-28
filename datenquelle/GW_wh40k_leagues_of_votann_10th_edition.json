@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Xenos",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "Technologically advanced clone-descendants of human miners known as the Kin, guided by ancient AI Ancestor Cores called Votann"
+  },
+  "factions": [
+    {
+      "faction_name": "Leagues of Votann",
+      "faction_display_name": "Leagues of Votann (The Kin)",
+      "sub_faction": null,
+      "general_paint_scheme": "Industrial colors - orange, turquoise, grey, with metallic trim. Each League has distinct colors.",
+      "lore": "Clone descendants of humanity guided by AI Ancestor Cores, combining advanced technology with stoic determination",
+      "culture": "Resource-focused, methodical warriors following the philosophy: 'Luck has. Need keeps. Toil earns.'",
+      "models": [
+        {
+          "name": "Kâhl",
+          "category": "Characters",
+          "description": "Noble commander leading the Oathband"
+        },
+        {
+          "name": "Einhyr Champion",
+          "category": "Characters",
+          "description": "Elite exo-armoured hero"
+        },
+        {
+          "name": "Ûthar the Destined",
+          "category": "Characters",
+          "description": "Legendary Kâhl seeking his foretold death"
+        },
+        {
+          "name": "Grimnyr",
+          "category": "Characters",
+          "description": "Psychic barrier-psyker with ancestral wards"
+        },
+        {
+          "name": "Brôkhyr Iron-master",
+          "category": "Characters",
+          "description": "Engineer and repair specialist"
+        },
+        {
+          "name": "Memnyr Strategist",
+          "category": "Characters",
+          "description": "Ironkin AI tactical coordinator"
+        },
+        {
+          "name": "Arkanyst Evaluator",
+          "category": "Characters",
+          "description": "Scientist with experimental weapons"
+        },
+        {
+          "name": "Hearthkyn Warriors",
+          "category": "Infantry",
+          "description": "Core Kin troops with various weapons"
+        },
+        {
+          "name": "Einhyr Hearthguard",
+          "category": "Infantry",
+          "description": "Elite exo-armoured warriors"
+        },
+        {
+          "name": "Cthonian Beserks",
+          "category": "Infantry",
+          "description": "Underground miners turned assault troops"
+        },
+        {
+          "name": "Hernkyn Yaegirs",
+          "category": "Infantry",
+          "description": "Ranger scouts on Magna-coils"
+        },
+        {
+          "name": "Hernkyn Pioneers",
+          "category": "Infantry",
+          "description": "Scout outriders and pathfinders"
+        },
+        {
+          "name": "Brôkhyr Thunderkyn",
+          "category": "Infantry",
+          "description": "Heavy weapons support squad"
+        },
+        {
+          "name": "Ironkin Steeljacks",
+          "category": "Infantry",
+          "description": "Heavy assault robots with jump packs"
+        },
+        {
+          "name": "Ironkin Firebrands",
+          "category": "Infantry",
+          "description": "Flamer-armed robot warriors"
+        },
+        {
+          "name": "Ironkin Bulwarks",
+          "category": "Infantry",
+          "description": "Shield-bearing defensive robots"
+        },
+        {
+          "name": "Sagitaur",
+          "category": "Vehicles",
+          "description": "Fast ATV transport"
+        },
+        {
+          "name": "Hernkyn Yaegirs",
+          "category": "Vehicles",
+          "description": "Jetbike-like hover bikes"
+        },
+        {
+          "name": "Hekaton Land Fortress",
+          "category": "Vehicles",
+          "description": "Main battle tank and heavy transport"
+        },
+        {
+          "name": "Brôkhyr Thunderkyn",
+          "category": "Vehicles",
+          "description": "Heavy weapon platform teams"
+        },
+        {
+          "name": "Exoframe Assault Team",
+          "category": "Infantry",
+          "description": "Melee-focused exo-frame warriors"
+        },
+        {
+          "name": "Kapricus Battle Tank",
+          "category": "Vehicles",
+          "description": "Midline battle tank with heavy firepower"
+        },
+        {
+          "name": "Kindred Doomrigg",
+          "category": "Vehicles",
+          "description": "Artillery platform with devastating ordnance"
+        }
+      ]
+    }
+  ]
+}

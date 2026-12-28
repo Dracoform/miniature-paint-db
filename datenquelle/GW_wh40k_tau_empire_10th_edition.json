@@ -1,0 +1,291 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Xenos",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "Complete T'au Empire catalog. All units can be used by any Sept (T'au Sept, Vior'la, Sa'cea, Dal'yth, Bork'an, etc.). Sept choice affects detachment rules but not unit availability."
+  },
+  "factions": [
+    {
+      "faction_name": "T'au Empire",
+      "faction_display_name": "T'au Empire",
+      "sub_faction": null,
+      "general_paint_scheme": "Ochre, white, and red with blue-grey accents and advanced technology",
+      "philosophy": "For the Greater Good (Tau'va)",
+      "models": [
+        {
+          "name": "Commander in Crisis Battlesuit",
+          "category": "Characters",
+          "description": "Versatile battlesuit commander with multiple weapon systems"
+        },
+        {
+          "name": "Commander in Enforcer Battlesuit",
+          "category": "Characters",
+          "description": "Heavily armed tactical commander"
+        },
+        {
+          "name": "Commander Farsight",
+          "category": "Characters",
+          "description": "Legendary Eight commander with the Dawn Blade"
+        },
+        {
+          "name": "Commander Shadowsun",
+          "category": "Characters",
+          "description": "Supreme Commander of the T'au Empire"
+        },
+        {
+          "name": "Cadre Fireblade",
+          "category": "Characters",
+          "description": "Fire Warrior leader and marksman"
+        },
+        {
+          "name": "Darkstrider",
+          "category": "Characters",
+          "description": "Pathfinder squad leader and scout"
+        },
+        {
+          "name": "Ethereal",
+          "category": "Characters",
+          "description": "Spiritual leader inspiring T'au forces"
+        },
+        {
+          "name": "Aun'Shi",
+          "category": "Characters",
+          "description": "Master of the Ethereal caste"
+        },
+        {
+          "name": "Aun'Va",
+          "category": "Characters",
+          "description": "Supreme Ethereal of the T'au Empire"
+        },
+        {
+          "name": "Kroot Shaper",
+          "category": "Characters",
+          "description": "Tribal leader of Kroot warriors"
+        },
+        {
+          "name": "Kroot War Shaper",
+          "category": "Characters",
+          "description": "Elite Kroot commander"
+        },
+        {
+          "name": "Kroot Trail Shaper",
+          "category": "Characters",
+          "description": "Scout leader and hunter"
+        },
+        {
+          "name": "Strike Team",
+          "category": "Infantry",
+          "description": "Fire Warriors with pulse rifles"
+        },
+        {
+          "name": "Breacher Team",
+          "category": "Infantry",
+          "description": "Close-range Fire Warriors with pulse blasters"
+        },
+        {
+          "name": "Pathfinder Team",
+          "category": "Infantry",
+          "description": "Scout and markerlight specialists"
+        },
+        {
+          "name": "Crisis Battlesuits",
+          "category": "Infantry",
+          "description": "Versatile medium battlesuits"
+        },
+        {
+          "name": "Crisis Bodyguards",
+          "category": "Infantry",
+          "description": "Elite Crisis suit protectors"
+        },
+        {
+          "name": "Stealth Battlesuits",
+          "category": "Infantry",
+          "description": "Infiltrating stealth suits"
+        },
+        {
+          "name": "Broadside Battlesuits",
+          "category": "Infantry",
+          "description": "Heavy weapons platform suits"
+        },
+        {
+          "name": "Kroot Carnivores",
+          "category": "Infantry",
+          "description": "Mercenary alien warriors"
+        },
+        {
+          "name": "Kroot Farstalkers",
+          "category": "Infantry",
+          "description": "Elite Kroot hunters"
+        },
+        {
+          "name": "Kroot Hounds",
+          "category": "Infantry",
+          "description": "Feral hunting beasts"
+        },
+        {
+          "name": "Krootox Riders",
+          "category": "Infantry",
+          "description": "Heavy Kroot cavalry"
+        },
+        {
+          "name": "Krootox Rampagers",
+          "category": "Infantry",
+          "description": "Aggressive close combat Krootox"
+        },
+        {
+          "name": "Vespid Stingwings",
+          "category": "Infantry",
+          "description": "Flying alien auxiliaries"
+        },
+        {
+          "name": "Devilfish",
+          "category": "Vehicles",
+          "description": "Fast troop transport"
+        },
+        {
+          "name": "Piranha",
+          "category": "Vehicles",
+          "description": "Light reconnaissance skimmer"
+        },
+        {
+          "name": "Tetras",
+          "category": "Vehicles",
+          "description": "Scout vehicles with markerlights"
+        },
+        {
+          "name": "Hammerhead Gunship",
+          "category": "Vehicles",
+          "description": "Main battle tank with railgun or ion cannon"
+        },
+        {
+          "name": "Sky Ray Gunship",
+          "category": "Vehicles",
+          "description": "Guided missile platform"
+        },
+        {
+          "name": "Stormsurge",
+          "category": "Vehicles",
+          "description": "Ballistic suit with devastating firepower"
+        },
+        {
+          "name": "Riptide Battlesuit",
+          "category": "Vehicles",
+          "description": "Heavy battlesuit with nova reactor"
+        },
+        {
+          "name": "Ghostkeel Battlesuit",
+          "category": "Vehicles",
+          "description": "Stealth battlesuit with advanced systems"
+        },
+        {
+          "name": "Y'vahra Battlesuit",
+          "category": "Vehicles",
+          "description": "Experimental close-range battlesuit"
+        },
+        {
+          "name": "R'varna Battlesuit",
+          "category": "Vehicles",
+          "description": "Experimental pulse weapons platform"
+        },
+        {
+          "name": "Sun Shark Bomber",
+          "category": "Vehicles",
+          "description": "Strategic bomber aircraft"
+        },
+        {
+          "name": "Razorshark Strike Fighter",
+          "category": "Vehicles",
+          "description": "Air superiority fighter"
+        },
+        {
+          "name": "Remora Stealth Drones",
+          "category": "Vehicles",
+          "description": "Automated stealth fighters"
+        },
+        {
+          "name": "Stormsurge",
+          "category": "Vehicles",
+          "description": "Experimental ballistic suit"
+        },
+        {
+          "name": "Ta'unar Supremacy Armour",
+          "category": "Vehicles",
+          "description": "Super-heavy battlesuit"
+        },
+        {
+          "name": "Manta",
+          "category": "Vehicles",
+          "description": "Super-heavy transport and gunship"
+        },
+        {
+          "name": "Great Knarloc",
+          "category": "Vehicles",
+          "description": "Large Kroot beast mount"
+        },
+        {
+          "name": "Knarloc Riders",
+          "category": "Infantry",
+          "description": "Kroot mounted on Knarlocs"
+        },
+        {
+          "name": "Gun Drones",
+          "category": "Infantry",
+          "description": "Automated weapon platforms"
+        },
+        {
+          "name": "Marker Drones",
+          "category": "Infantry",
+          "description": "Targeting assistance drones"
+        },
+        {
+          "name": "Shield Drones",
+          "category": "Infantry",
+          "description": "Protective force field drones"
+        },
+        {
+          "name": "Tactical Drones",
+          "category": "Infantry",
+          "description": "Support drone systems"
+        },
+        {
+          "name": "Tidewall Shieldline",
+          "category": "Fortifications",
+          "description": "Mobile defensive wall"
+        },
+        {
+          "name": "Tidewall Droneport",
+          "category": "Fortifications",
+          "description": "Drone support platform"
+        },
+        {
+          "name": "Tidewall Gunrig",
+          "category": "Fortifications",
+          "description": "Weapons emplacement"
+        }
+      ]
+    },
+    {
+      "faction_name": "Farsight Enclaves",
+      "faction_display_name": "Farsight Enclaves",
+      "sub_faction": "T'au Empire",
+      "general_paint_scheme": "Red armor with white and black accents, symbolizing independence",
+      "philosophy": "Independent breakaway colonies led by Commander Farsight",
+      "models": [
+        {
+          "name": "Commander Farsight",
+          "category": "Characters",
+          "description": "The legendary Eight commander wielding the Dawn Blade"
+        },
+        {
+          "name": "The Eight",
+          "category": "Characters",
+          "description": "Farsight's elite bodyguard of veteran commanders"
+        }
+      ]
+    }
+  ]
+}

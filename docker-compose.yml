@@ -1,0 +1,17 @@
+services:
+  miniature-paint-db:
+    build: .
+    image: miniature-paint-db:local
+    container_name: miniature-paint-db
+    ports:
+      - "${PAINTDB_BIND:-127.0.0.1}:5000:5000"
+    volumes:
+      - ./data:/app/data
+      - ./backups:/app/backups
+    environment:
+      FLASK_DEBUG: "False"
+      FLASK_HOST: "0.0.0.0"
+      SECRET_KEY: "${SECRET_KEY:-}"
+      PAINTDB_USERNAME: "${PAINTDB_USERNAME:-admin}"
+      PAINTDB_PASSWORD: "${PAINTDB_PASSWORD:-}"
+    restart: unless-stopped

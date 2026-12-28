@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Order",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Mortal defenders - humans, duardin, and aelves united in fortress cities"
+  },
+  "factions": [{
+    "faction_name": "Cities of Sigmar",
+    "faction_display_name": "Cities of Sigmar",
+    "sub_faction": null,
+    "general_paint_scheme": "Varied by city - typically military uniforms in blues, reds, whites with heraldry",
+    "lore": "Diverse mortals defending civilization in Sigmar's new cities built across the Mortal Realms",
+    "core_rule": "Steely Discipline - Unified mortal armies with Order subfactions providing bonuses",
+    "battletome_release": "March 2024 (3rd Ed) / 4th Ed Faction Pack June 2024",
+    "note": "Combines humans (Freeguild), duardin (Ironweld), and aelves (Darkling/Phoenix Temple remnants)",
+    "models": [
+      {"name": "Tahlia Vedra, Lioness of the Parch", "category": "Characters", "description": "Named Freeguild Marshal"},
+      {"name": "Pontifex Zenestra, Matriarch of the Great Wheel", "category": "Characters", "description": "Named wizard on light-construct - 300pts"},
+      
+      {"name": "Freeguild Marshal", "category": "Characters", "description": "Human commander"},
+      {"name": "Freeguild Marshal on Griffon", "category": "Characters", "description": "Mounted general - 180pts"},
+      {"name": "Freeguild Cavalier-Marshal", "category": "Characters", "description": "Cavalry hero on warhorse"},
+      {"name": "Battlemage", "category": "Characters", "description": "Human wizard"},
+      {"name": "Battlemage on Griffon", "category": "Characters", "description": "Flying wizard"},
+      
+      {"name": "Ironweld Great Engineer", "category": "Characters", "description": "Duardin artillery master"},
+      {"name": "Cogsmith", "category": "Characters", "description": "Duardin engineer"},
+      
+      {"name": "Freeguild Fusiliers", "category": "Infantry", "description": "Gunpowder infantry - 100pts"},
+      {"name": "Freeguild Steelhelms", "category": "Infantry", "description": "Melee infantry with halberds"},
+      {"name": "Freeguild Command Corps", "category": "Infantry", "description": "Officer command squad"},
+      {"name": "Freeguild Cavaliers", "category": "Infantry", "description": "Human heavy cavalry"},
+      
+      {"name": "Irondrakes", "category": "Infantry", "description": "Duardin with flame weapons"},
+      {"name": "Ironbreakers", "category": "Infantry", "description": "Duardin heavy infantry"},
+      {"name": "Longbeards", "category": "Infantry", "description": "Veteran duardin warriors"},
+      
+      {"name": "Wildercorps Hunters", "category": "Infantry", "description": "Frontier scouts"},
+      {"name": "Relic Envoy", "category": "Infantry", "description": "Reliquary bearer"},
+      
+      {"name": "Fusil-Major on Ogor Warhulk", "category": "Vehicles", "description": "Heavy gun platform on ogor"},
+      {"name": "Ironweld Great Cannon", "category": "Vehicles", "description": "Artillery piece - 150pts"},
+      {"name": "Helstorm Rocket Battery", "category": "Vehicles", "description": "Rocket artillery"},
+      {"name": "Steam Tank", "category": "Vehicles", "description": "Heavy armored vehicle"}
+    ]
+  }]
+}

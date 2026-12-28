@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Order",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Sigmar's immortal lightning warriors - reforged heroes defending the Mortal Realms"
+  },
+  "factions": [{
+    "faction_name": "Stormcast Eternals",
+    "faction_display_name": "Stormcast Eternals",
+    "sub_faction": null,
+    "general_paint_scheme": "Gold armor with chamber colors - Hammers of Sigmar (blue/gold), Celestial Vindicators (red/gold), Astral Templars (green/gold)",
+    "lore": "Immortal warriors forged from heroic souls by Sigmar, returning via lightning when slain",
+    "core_rule": "Scions of the Storm - Deep strike from Celestial Realm. Path to Glory - Units gain veteran abilities",
+    "battletome_release": "November 2024",
+    "models": [
+      {"name": "Ionus Cryptborn", "category": "Characters", "description": "NEW 2024 - Lord-Commander of Ruination Chamber"},
+      {"name": "Krondys, Son of Dracothion", "category": "Characters", "description": "Massive star-drake - 620pts"},
+      {"name": "Karazai the Scarred", "category": "Characters", "description": "Named star-drake"},
+      {"name": "Yndrasta, the Celestial Spear", "category": "Characters", "description": "Monster-slayer angel - 310pts"},
+      {"name": "Gardus Steel Soul", "category": "Characters", "description": "Named Lord-Commander"},
+      {"name": "Neave Blacktalon", "category": "Characters", "description": "Named assassin hero"},
+      {"name": "Aventis Firestrike", "category": "Characters", "description": "Named wizard on star-drake"},
+      
+      {"name": "Lord-Commander", "category": "Characters", "description": "Ruination Chamber leader"},
+      {"name": "Lord-Imperatant", "category": "Characters", "description": "Gryph-hound companion hero - 140pts"},
+      {"name": "Lord-Vigilant on Gryph-stalker", "category": "Characters", "description": "NEW 2024 - Beast-mounted hero"},
+      {"name": "Knight-Arcanum", "category": "Characters", "description": "Wizard hero with counter-spell"},
+      {"name": "Knight-Vexillor", "category": "Characters", "description": "Banner bearer"},
+      {"name": "Knight-Relictor", "category": "Characters", "description": "Priest with relics"},
+      {"name": "Lord-Terminos", "category": "Characters", "description": "Executioner hero"},
+      {"name": "Knight-Questor", "category": "Characters", "description": "Solo questing hero"},
+      
+      {"name": "Lord-Celestant on Dracoth", "category": "Characters", "description": "Dracoth-mounted lord"},
+      {"name": "Lord-Celestant on Stardrake", "category": "Characters", "description": "Star-drake riding general"},
+      {"name": "Lord-Aquilor", "category": "Characters", "description": "Gryph-charger cavalry hero"},
+      
+      {"name": "Liberators", "category": "Infantry", "description": "Core infantry with shields - 150pts"},
+      {"name": "Vindictors", "category": "Infantry", "description": "Spear and shield infantry - 130pts"},
+      {"name": "Vanquishers", "category": "Infantry", "description": "Two-handed weapon troops"},
+      {"name": "Vigilors", "category": "Infantry", "description": "Ranged infantry with crossbows"},
+      {"name": "Reclusians", "category": "Infantry", "description": "Defensive shield wall unit"},
+      
+      {"name": "Judicators", "category": "Infantry", "description": "Bow-armed shooters"},
+      {"name": "Prosecutors", "category": "Infantry", "description": "Flying infantry with javelins"},
+      
+      {"name": "Annihilators", "category": "Infantry", "description": "Elite shock troops - 140pts for 3"},
+      {"name": "Annihilators with Shields", "category": "Infantry", "description": "Defensive variant"},
+      {"name": "Praetors", "category": "Infantry", "description": "Elite dual-weapon warriors"},
+      
+      {"name": "Vanguard-Hunters", "category": "Infantry", "description": "Scout rangers"},
+      {"name": "Vanguard-Raptors with Longstrike Crossbows", "category": "Infantry", "description": "Sniper troops"},
+      {"name": "Vanguard-Raptors with Hurricane Crossbows", "category": "Infantry", "description": "Rapid-fire shooters"},
+      
+      {"name": "Retributors", "category": "Infantry", "description": "Lightning hammer elite"},
+      {"name": "Decimators", "category": "Infantry", "description": "Great axe warriors"},
+      {"name": "Protectors", "category": "Infantry", "description": "Halberd guards"},
+      
+      {"name": "Evocators", "category": "Infantry", "description": "Battle wizards - 180pts"},
+      {"name": "Evocators on Dracolines", "category": "Infantry", "description": "Mounted battle mages"},
+      
+      {"name": "Fulminators", "category": "Infantry", "description": "Dracoth cavalry with lances"},
+      {"name": "Tempestors", "category": "Infantry", "description": "Dracoth cavalry with hammers"},
+      {"name": "Desolators", "category": "Infantry", "description": "Dracoth cavalry with axes"},
+      {"name": "Concussors", "category": "Infantry", "description": "Dracoth cavalry - heavy impact"},
+      
+      {"name": "Dracothian Guard", "category": "Infantry", "description": "Dracoth-riding elite"},
+      
+      {"name": "Celestar Ballista", "category": "Vehicles", "description": "Lightning artillery - 130pts"},
+      {"name": "Stormstrike Chariot", "category": "Vehicles", "description": "Fast attack chariot"}
+    ]
+  }]
+}

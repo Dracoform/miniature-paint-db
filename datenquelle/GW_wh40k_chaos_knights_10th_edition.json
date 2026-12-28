@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Chaos",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Corrupted Knight households serving the Dark Gods"
+  },
+  "factions": [{
+    "faction_name": "Chaos Knights",
+    "faction_display_name": "Chaos Knights",
+    "sub_faction": null,
+    "general_paint_scheme": "Dark corrupted colors - black, bronze, red with daemon iconography and mutation. House Lucaris (purple/gold), House Vextrix (teal/brass), House Herpetrax (bone/red)",
+    "core_rule": "Harbingers of Dread - Inflict fear and gain Dread abilities",
+    "models": [
+      {"name": "Knight Abominant", "category": "Vehicles", "description": "Daemon-possessed super-heavy Knight"},
+      {"name": "Knight Tyrant", "category": "Vehicles", "description": "Corrupted Dominus-class gunship"},
+      {"name": "Knight Desecrator", "category": "Vehicles", "description": "Laser destructor Knight"},
+      {"name": "Knight Rampager", "category": "Vehicles", "description": "Melee specialist Knight"},
+      {"name": "Knight Despoiler", "category": "Vehicles", "description": "Versatile corrupted Knight"},
+      {"name": "War Dog Executioner", "category": "Vehicles", "description": "Small gun-armed Knight"},
+      {"name": "War Dog Huntsman", "category": "Vehicles", "description": "Melee War Dog variant"},
+      {"name": "War Dog Karnivore", "category": "Vehicles", "description": "Close combat War Dog"},
+      {"name": "War Dog Stalker", "category": "Vehicles", "description": "Daemonbreath autocannon War Dog"},
+      {"name": "War Dog Brigand", "category": "Vehicles", "description": "Avenger gatling War Dog"}
+    ]
+  }]
+}

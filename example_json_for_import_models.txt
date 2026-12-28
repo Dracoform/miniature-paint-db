@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Order",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "Stormcast Eternals catalog"
+  },
+  "factions": [
+    {
+      "faction_name": "Stormcast Eternals",
+      "faction_display_name": "Stormcast Eternals",
+      "sub_faction": null,
+      "general_paint_scheme": "Gold armor with blue accents",
+      "models": [
+        {
+          "name": "Lord-Imperatant",
+          "category": "Characters",
+          "description": "Commander of Stormcast forces"
+        },
+        {
+          "name": "Liberators",
+          "category": "Infantry",
+          "description": "Core battleline troops"
+        }
+      ]
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+oder 
+
+
+
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Imperium",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "Complete Space Marines catalog including all chapters"
+  },
+  "factions": [
+    {
+      "faction_name": "Space Marines",
+      "faction_display_name": "Space Marines (Generic)",
+      "sub_faction": null,
+      "general_paint_scheme": "Chapter colors with Adeptus Astartes iconography",
+      "models": [
+        {
+          "name": "Captain",
+          "category": "Characters",
+          "description": "Tactical genius leading from the front"
+        },
+        {
+          "name": "Intercessor Squad",
+          "category": "Infantry",
+          "description": "Primaris Space Marine troops"
+        }
+      ]
+    },
+    {
+      "faction_name": "Black Templars",
+      "faction_display_name": "Black Templars",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Black armor with white shoulder trim and red Templar crosses",
+      "models": [
+        {
+          "name": "Chaplain Grimaldus",
+          "category": "Characters",
+          "description": "Hero of Helsreach"
+        },
+        {
+          "name": "Emperor's Champion",
+          "category": "Characters",
+          "description": "Chosen warrior of the Emperor"
+        }
+      ]
+    }
+  ]
+}

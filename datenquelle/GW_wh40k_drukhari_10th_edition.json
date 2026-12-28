@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Xenos",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "Dark Eldar pirates feeding on suffering from Commorragh"
+  },
+  "factions": [{
+    "faction_name": "Drukhari",
+    "faction_display_name": "Drukhari (Dark Eldar)",
+    "sub_faction": null,
+    "general_paint_scheme": "Dark colors with spikes - Kabals (black/purple), Cults (flesh tones), Covens (grotesque)",
+    "models": [
+      {"name": "Archon", "category": "Characters", "description": "Kabal lord"},
+      {"name": "Succubus", "category": "Characters", "description": "Cult leader"},
+      {"name": "Haemonculus", "category": "Characters", "description": "Flesh sculptor"},
+      {"name": "Drazhar", "category": "Characters", "description": "Master of Blades"},
+      {"name": "Lelith Hesperax", "category": "Characters", "description": "Queen of Knives"},
+      {"name": "Urien Rakarth", "category": "Characters", "description": "Master Haemonculus"},
+      {"name": "Kabalite Warriors", "category": "Infantry", "description": "Core Kabal troops"},
+      {"name": "Wyches", "category": "Infantry", "description": "Arena gladiators"},
+      {"name": "Wracks", "category": "Infantry", "description": "Coven creations"},
+      {"name": "Incubi", "category": "Infantry", "description": "Elite blademasters"},
+      {"name": "Mandrakes", "category": "Infantry", "description": "Shadow daemons"},
+      {"name": "Grotesques", "category": "Infantry", "description": "Flesh monsters"},
+      {"name": "Scourges", "category": "Infantry", "description": "Winged mercenaries"},
+      {"name": "Hellions", "category": "Infantry", "description": "Skyboard riders"},
+      {"name": "Reavers", "category": "Vehicles", "description": "Jetbike gang"},
+      {"name": "Venom", "category": "Vehicles", "description": "Fast transport"},
+      {"name": "Raider", "category": "Vehicles", "description": "Main transport"},
+      {"name": "Ravager", "category": "Vehicles", "description": "Heavy weapons platform"},
+      {"name": "Razorwing Jetfighter", "category": "Vehicles", "description": "Fighter bomber"},
+      {"name": "Voidraven Bomber", "category": "Vehicles", "description": "Heavy bomber"},
+      {"name": "Talos Pain Engine", "category": "Vehicles", "description": "Torture walker"},
+      {"name": "Cronos Parasite Engine", "category": "Vehicles", "description": "Soul collector"}
+    ]
+  }]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Death",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Constructed bone warriors - Nagash's perfectly disciplined legion"
+  },
+  "factions": [{
+    "faction_name": "Ossiarch Bonereapers",
+    "faction_display_name": "Ossiarch Bonereapers",
+    "sub_faction": null,
+    "general_paint_scheme": "Bone white and ivory with turquoise, gold, or bronze metals. Clean, constructed aesthetic",
+    "lore": "Elite undead soldiers crafted from armored bone and bound souls - Nagash's perfected army",
+    "core_rule": "Relentless Discipline - Command Abilities that cost 0 points, always go first in priority phase",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Orpheon Katakros", "category": "Characters", "description": "Mortarch of the Necropolis - supreme commander - 530pts"},
+      {"name": "Arch-Kavalos Zandtos", "category": "Characters", "description": "Named cavalry general"},
+      {"name": "Vokmortian, Master of the Bone-tithe", "category": "Characters", "description": "Named wizard lord"},
+      
+      {"name": "Liege-Kavalos", "category": "Characters", "description": "Mounted bone general - 180pts"},
+      {"name": "Mortisan Soulreaper", "category": "Characters", "description": "Death wizard with scythe"},
+      {"name": "Mortisan Soulmason", "category": "Characters", "description": "Builder wizard"},
+      {"name": "Mortisan Boneshaper", "category": "Characters", "description": "Necromantic sculptor wizard"},
+      
+      {"name": "Mortek Guard", "category": "Infantry", "description": "Core skeletal infantry with shields and spears - 140pts"},
+      {"name": "Kavalos Deathriders", "category": "Infantry", "description": "Bone cavalry with lances - 190pts"},
+      {"name": "Necropolis Stalkers", "category": "Infantry", "description": "Elite four-armed constructs - 200pts"},
+      {"name": "Immortis Guard", "category": "Infantry", "description": "Heavy bodyguard constructs"},
+      
+      {"name": "Mortek Crawler", "category": "Vehicles", "description": "Siege engine artillery - 180pts"},
+      {"name": "Gothizzar Harvester", "category": "Vehicles", "description": "Bone-collecting construct"},
+      
+      {"name": "Morghast Archai", "category": "Monsters", "description": "Greater spirit constructs with halberds"},
+      {"name": "Morghast Harbingers", "category": "Monsters", "description": "Flying bone constructs with scythes"}
+    ]
+  }]
+}

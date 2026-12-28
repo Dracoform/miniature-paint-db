@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block title %}Neue Fraktion - {{ alignment.name }} - Miniature Paint Database{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-icon">➕</div>
+        <h2>Neue Fraktion anlegen</h2>
+    </div>
+</div>
+
+<div style="max-width: 800px; margin: 0 auto;">
+    <div style="background: var(--bg-medium); padding: 30px; border-radius: 12px; border: 2px solid var(--border-color);">
+        <div style="margin-bottom: 25px; padding-bottom: 15px; border-bottom: 2px solid var(--border-color);">
+            <div style="display: flex; align-items: center; gap: 10px; font-size: 1.1em;">
+                <span style="font-size: 1.5em;">{{ alignment.icon }}</span>
+                <span style="color: var(--text-secondary);">{{ alignment.system_name }} › {{ alignment.name }}</span>
+            </div>
+        </div>
+
+        <form method="POST" enctype="multipart/form-data">
+<input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <!-- Fraktionsname -->
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; margin-bottom: 8px; color: var(--accent-green); font-weight: bold;">
+                    Fraktionsname *
+                </label>
+                <input 
+                    type="text" 
+                    name="name" 
+                    required 
+                    placeholder="z.B. Black Templars, Space Wolves, Flesh Tearers..."
+                    style="width: 100%; padding: 12px 15px; background: var(--bg-dark); border: 2px solid var(--border-color); border-radius: 8px; color: var(--text-primary); font-size: 1em; transition: border-color 0.3s;"
+                    onfocus="this.style.borderColor='var(--accent-green)'"
+                    onblur="this.style.borderColor='var(--border-color)'"
+                >
+            </div>
+
+            <!-- General Paint Scheme -->
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; margin-bottom: 8px; color: var(--accent-green); font-weight: bold;">
+                    General Paint Scheme (optional)
+                </label>
+                <div style="margin-bottom: 8px; font-size: 0.9em; color: var(--text-secondary);">
+                    Beschreibe das generelle Farbschema für diese Fraktion (z.B. "Schwarz/Weiß/Rot", "Hauptfarben: Space Wolves Grey, The Fang")
+                </div>
+                <textarea 
+                    name="general_scheme" 
+                    rows="5"
+                    placeholder="z.B.: 
+• Rüstung: Schwarz (Abaddon Black → Eshin Grey Highlights)
+• Schultern: Weiß (Grey Seer → Corax White)
+• Kreuze: Rot (Mephiston Red)
+• Details: Gold (Retributor Armour)"
+                    style="width: 100%; padding: 12px 15px; background: var(--bg-dark); border: 2px solid var(--border-color); border-radius: 8px; color: var(--text-primary); font-size: 1em; font-family: 'Consolas', 'Courier New', monospace; resize: vertical; transition: border-color 0.3s;"
+                    onfocus="this.style.borderColor='var(--accent-green)'"
+                    onblur="this.style.borderColor='var(--border-color)'"
+                ></textarea>
+            </div>
+
+            <!-- Foto-Upload (später aktivieren) -->
+            <div style="margin-bottom: 25px; padding: 15px; background: rgba(100,100,100,0.1); border: 1px dashed var(--border-color); border-radius: 8px;">
+                <div style="font-size: 0.9em; color: var(--text-secondary); text-align: center;">
+                    📸 Foto-Upload kommt im nächsten Schritt
+                </div>
+            </div>
+
+            <!-- Buttons -->
+            <div style="display: flex; gap: 15px; margin-top: 30px;">
+                <button type="submit" class="btn" style="flex: 1;">
+                    <span>✓</span>
+                    <span>Fraktion anlegen</span>
+                </button>
+                <a href="{{ url_for('show_factions', alignment_id=alignment_id) }}" 
+                   class="btn" 
+                   style="flex: 1; background: var(--bg-light); color: var(--text-primary); text-align: center;">
+                    <span>✕</span>
+                    <span>Abbrechen</span>
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+{% endblock %}

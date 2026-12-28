@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Order",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Sky-duardin with steampunk airships and aether-tech"
+  },
+  "factions": [{
+    "faction_name": "Kharadron Overlords",
+    "faction_display_name": "Kharadron Overlords",
+    "sub_faction": null,
+    "general_paint_scheme": "Brass, copper, steel with sky-port colors - Barak-Nar (red), Barak-Zilfin (blue), Barak-Urbaz (purple)",
+    "lore": "Capitalist sky-duardin mining aether-gold in flying cities, bound by strict code",
+    "core_rule": "Aether-gold Rush - Spend aether-gold for bonuses. Sky-ports provide subfaction traits",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Arkanaut Admiral", "category": "Characters", "description": "Fleet commander"},
+      {"name": "Aetheric Navigator", "category": "Characters", "description": "Aether-reader hero"},
+      {"name": "Aether-Khemist", "category": "Characters", "description": "Scientist hero with gas weapons"},
+      {"name": "Bjorgen Thundrik", "category": "Characters", "description": "Named Underworlds hero"},
+      {"name": "Endrinmaster", "category": "Characters", "description": "Engineer hero"},
+      {"name": "Endrinmaster in Dirigible Suit", "category": "Characters", "description": "Flying engineer in suit - 190pts"},
+      
+      {"name": "Arkanaut Company", "category": "Infantry", "description": "Core sky-marine troops - 110pts"},
+      {"name": "Grundstok Thunderers", "category": "Infantry", "description": "Elite gun troops"},
+      
+      {"name": "Endrinriggers", "category": "Infantry", "description": "Flying repair crew"},
+      {"name": "Skywardens", "category": "Infantry", "description": "Flying assault troops"},
+      
+      {"name": "Arkanaut Ironclad", "category": "Vehicles", "description": "Large airship - 490pts"},
+      {"name": "Arkanaut Frigate", "category": "Vehicles", "description": "Medium airship - 250pts"},
+      {"name": "Grundstok Gunhauler", "category": "Vehicles", "description": "Small attack airship - 160pts"}
+    ]
+  }]
+}

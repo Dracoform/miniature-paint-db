@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block title %}{{ alignment.name }} - {{ alignment.system_name }} - Miniature Paint Database{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-icon">{{ alignment.icon }}</div>
+        <h2>{{ alignment.name }}</h2>
+    </div>
+    <a href="{{ url_for('add_faction', alignment_id=alignment.id) }}" class="btn">
+        <span>➕</span>
+        <span>Neue Fraktion</span>
+    </a>
+</div>
+
+{% if factions %}
+    <div class="card-grid">
+        {% for faction in factions %}
+            <a href="{{ url_for('show_models', faction_id=faction.id) }}" class="card">
+                <div class="card-header">
+                    <div class="card-icon">📦</div>
+                    {% if faction.model_count > 0 %}
+                        <div class="card-badge active">
+                            <span class="badge-indicator">🟢</span>
+                            <span>{{ faction.model_count }}</span>
+                        </div>
+                    {% else %}
+                        <div class="card-badge inactive">
+                            <span class="badge-indicator">⚪</span>
+                            <span>0</span>
+                        </div>
+                    {% endif %}
+                </div>
+                
+                <div class="card-title">{{ faction.name }}</div>
+                
+                {% if faction.general_paint_scheme %}
+                    <div style="margin: 10px 0; padding: 10px; background: rgba(0,255,0,0.05); border-left: 3px solid var(--accent-green); font-size: 0.85em; color: var(--text-secondary);">
+                        <strong>Paint Scheme:</strong> {{ faction.general_paint_scheme[:80] }}{% if faction.general_paint_scheme|length > 80 %}...{% endif %}
+                    </div>
+                {% endif %}
+                
+                <div class="card-stats">
+                    <div class="stat-item">
+                        <span>🎭</span>
+                        <span>{{ faction.model_count }} Modelltyp{% if faction.model_count != 1 %}en{% endif %}</span>
+                    </div>
+                    {% if faction.total_models %}
+                        <div class="stat-item">
+                            <span>📊</span>
+                            <span>{{ faction.total_models }} Modell{% if faction.total_models != 1 %}e{% endif %}</span>
+                        </div>
+                    {% endif %}
+                    {% if faction.painted_models %}
+                        <div class="stat-item">
+                            <span>🎨</span>
+                            <span>{{ faction.painted_models }} bemalt</span>
+                        </div>
+                    {% endif %}
+                </div>
+            </a>
+        {% endfor %}
+    </div>
+{% else %}
+    <div class="empty-state">
+        <div class="empty-state-icon">{{ alignment.icon }}</div>
+        <h3>Noch keine Fraktionen vorhanden</h3>
+        <p>Lege deine erste Fraktion für {{ alignment.name }} an!</p>
+        <br>
+        <a href="{{ url_for('add_faction', alignment_id=alignment.id) }}" class="btn">
+            <span>➕</span>
+            <span>Erste Fraktion anlegen</span>
+        </a>
+    </div>
+{% endif %}
+{% endblock %}

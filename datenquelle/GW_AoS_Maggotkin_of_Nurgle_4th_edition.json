@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Chaos",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Diseased warriors and plague daemons spreading Nurgle's rot"
+  },
+  "factions": [{
+    "faction_name": "Maggotkin of Nurgle",
+    "faction_display_name": "Maggotkin of Nurgle",
+    "sub_faction": null,
+    "general_paint_scheme": "Sickly greens, browns, rusted metals, pustulent yellows with decay effects",
+    "lore": "Plague-ridden followers spreading disease and entropy in the name of Grandfather Nurgle",
+    "core_rule": "Cycle of Corruption - Disease spreads across battlefield. Units gain bonuses as plague progresses",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Rotigus", "category": "Characters", "description": "Named Great Unclean One - Rainfather"},
+      {"name": "Great Unclean One", "category": "Characters", "description": "Greater daemon of pestilence - 490pts"},
+      {"name": "Epidemius", "category": "Characters", "description": "Named Tallyman daemon counting plagues"},
+      
+      {"name": "Poxbringer", "category": "Characters", "description": "Herald of Nurgle"},
+      {"name": "Sloppity Bilepiper", "category": "Characters", "description": "Daemon musician"},
+      {"name": "Spoilpox Scrivener", "category": "Characters", "description": "Daemon taskmaster"},
+      
+      {"name": "Lord of Afflictions", "category": "Characters", "description": "Mortal lord on Rot Fly"},
+      {"name": "Lord of Blights", "category": "Characters", "description": "Mortal champion with fly swarms"},
+      {"name": "Gutrot Spume", "category": "Characters", "description": "Named Blightlord captain"},
+      {"name": "Festus the Leechlord", "category": "Characters", "description": "Named plague surgeon"},
+      {"name": "Bloab Rotspawned", "category": "Characters", "description": "Sorcerer on giant Rot Fly"},
+      {"name": "Morbidex Twiceborn", "category": "Characters", "description": "Named beast handler"},
+      {"name": "Orghotts Daemonspew", "category": "Characters", "description": "Named sorcerer on giant beast"},
+      {"name": "Harbinger of Decay", "category": "Characters", "description": "Mounted champion"},
+      {"name": "Sorcerer", "category": "Characters", "description": "Mortal plague wizard"},
+      
+      {"name": "Plaguebearers", "category": "Infantry", "description": "Core daemon troops with plagueswords - 140pts"},
+      {"name": "Nurglings", "category": "Infantry", "description": "Swarms of tiny plague daemons"},
+      {"name": "Plague Drones", "category": "Infantry", "description": "Plaguebearers on Rot Flies"},
+      {"name": "Beasts of Nurgle", "category": "Infantry", "description": "Slug-like daemon beasts - resilient"},
+      
+      {"name": "Putrid Blightkings", "category": "Infantry", "description": "Elite mortal warriors - 250pts"},
+      {"name": "Pusgoyle Blightlords", "category": "Infantry", "description": "Flying elite on Rot Flies"},
+      
+      {"name": "Glottkin", "category": "Monsters", "description": "Triplet brothers on massive beast - 510pts"},
+      {"name": "Bile Troggoths", "category": "Infantry", "description": "Vomit-spewing monsters"}
+    ]
+  }]
+}

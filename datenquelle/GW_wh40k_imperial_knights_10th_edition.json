@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Imperium",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Noble houses piloting giant war machines"
+  },
+  "factions": [{
+    "faction_name": "Imperial Knights",
+    "faction_display_name": "Imperial Knights",
+    "sub_faction": null,
+    "general_paint_scheme": "Heraldic colors by house - House Terryn (blue/red), House Cadmus (red/black), House Griffith (yellow/black), House Hawkshroud (yellow/red)",
+    "core_rule": "Code Chivalric - Earn Honor points for knightly deeds",
+    "models": [
+      {"name": "Canis Rex", "category": "Characters", "description": "Named Knight Preceptor with pilot"},
+      {"name": "Knight Paladin", "category": "Vehicles", "description": "Balanced Questoris Knight"},
+      {"name": "Knight Errant", "category": "Vehicles", "description": "Thermal cannon Knight"},
+      {"name": "Knight Warden", "category": "Vehicles", "description": "Avenger gatling Knight"},
+      {"name": "Knight Gallant", "category": "Vehicles", "description": "Melee specialist Knight"},
+      {"name": "Knight Crusader", "category": "Vehicles", "description": "Ranged powerhouse Knight"},
+      {"name": "Knight Preceptor", "category": "Vehicles", "description": "Las-impulsor Knight"},
+      {"name": "Knight Castellan", "category": "Vehicles", "description": "Super-heavy plasma Knight"},
+      {"name": "Knight Valiant", "category": "Vehicles", "description": "Super-heavy harpoon Knight"},
+      {"name": "Armiger Warglaive", "category": "Vehicles", "description": "Small melee Knight"},
+      {"name": "Armiger Helverin", "category": "Vehicles", "description": "Small autocannon Knight"},
+      {"name": "Armiger Moirax", "category": "Vehicles", "description": "Forge World light Knight"},
+      {"name": "Cerastus Knight-Lancer", "category": "Vehicles", "description": "Fast shock lance Knight"},
+      {"name": "Cerastus Knight-Castigator", "category": "Vehicles", "description": "Bolt cannon Knight"},
+      {"name": "Cerastus Knight-Acheron", "category": "Vehicles", "description": "Flame Knight"},
+      {"name": "Acastus Knight Porphyrion", "category": "Vehicles", "description": "Massive artillery Knight"}
+    ]
+  }]
+}

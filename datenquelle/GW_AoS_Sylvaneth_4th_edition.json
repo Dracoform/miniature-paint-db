@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Order",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Tree-spirits defending nature from corruption"
+  },
+  "factions": [{
+    "faction_name": "Sylvaneth",
+    "faction_display_name": "Sylvaneth",
+    "sub_faction": null,
+    "general_paint_scheme": "Natural woods - browns, greens, autumn colors. Bark texture common",
+    "lore": "Sentient forest spirits led by Alarielle, fighting to protect life and nature",
+    "core_rule": "Spirit Paths - Teleport between awakened wyldwoods. Strike and Fade hit-and-run tactics",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Alarielle the Everqueen", "category": "Characters", "description": "Goddess of life on wardroth beetle - 720pts"},
+      {"name": "Spirit of Durthu", "category": "Characters", "description": "Ancient treelord"},
+      {"name": "Treelord Ancient", "category": "Characters", "description": "Elder tree wizard"},
+      {"name": "Branchwraith", "category": "Characters", "description": "Dryad sorceress"},
+      {"name": "Branchwych", "category": "Characters", "description": "Scythe-wielding dryad hero"},
+      {"name": "Warsong Revenant", "category": "Characters", "description": "NEW 2024 - Musical spirit"},
+      
+      {"name": "Dryads", "category": "Infantry", "description": "Core tree-spirit infantry - 100pts"},
+      {"name": "Tree-Revenants", "category": "Infantry", "description": "Elite forest warriors"},
+      {"name": "Spite-Revenants", "category": "Infantry", "description": "Twisted cruel spirits"},
+      
+      {"name": "Kurnoth Hunters", "category": "Infantry", "description": "Elite demigod hunters - with swords/scythes/bows - 200pts"},
+      
+      {"name": "Treelord", "category": "Monsters", "description": "Ancient living tree - 270pts"},
+      {"name": "Gossamid Archers", "category": "Infantry", "description": "NEW 2024 - Spiderfang archers"},
+      
+      {"name": "Awakened Wyldwood", "category": "Fortifications", "description": "Living forest terrain"}
+    ]
+  }]
+}

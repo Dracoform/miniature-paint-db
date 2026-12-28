@@ -1,0 +1,640 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Chaos",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "Complete Traitor Legions catalog including Chaos Space Marines, Death Guard, World Eaters, and Thousand Sons"
+  },
+  "factions": [
+    {
+      "faction_name": "Chaos Space Marines",
+      "faction_display_name": "Chaos Space Marines (Generic)",
+      "sub_faction": null,
+      "general_paint_scheme": "Black armor with gold trim and various chaos iconography. May include spikes, mutations, and daemonic elements",
+      "models": [
+        {
+          "name": "Abaddon the Despoiler",
+          "category": "Characters",
+          "description": "Warmaster of Chaos, wielding the Talon of Horus and Drach'nyen"
+        },
+        {
+          "name": "Chaos Lord",
+          "category": "Characters",
+          "description": "Dark commander leading Chaos Space Marine warbands"
+        },
+        {
+          "name": "Chaos Lord in Terminator Armour",
+          "category": "Characters",
+          "description": "Heavily armoured chaos champion"
+        },
+        {
+          "name": "Chaos Lord on Bike",
+          "category": "Characters",
+          "description": "Fast-moving chaos warlord"
+        },
+        {
+          "name": "Exalted Champion",
+          "category": "Characters",
+          "description": "Master duelist and weapon bearer"
+        },
+        {
+          "name": "Dark Apostle",
+          "category": "Characters",
+          "description": "Dark priest of the Chaos Gods"
+        },
+        {
+          "name": "Dark Commune",
+          "category": "Characters",
+          "description": "Cult leaders and heretical preachers"
+        },
+        {
+          "name": "Master of Possession",
+          "category": "Characters",
+          "description": "Daemonic summoner and warp master"
+        },
+        {
+          "name": "Master of Executions",
+          "category": "Characters",
+          "description": "Brutal executioner wielding massive axe"
+        },
+        {
+          "name": "Sorcerer",
+          "category": "Characters",
+          "description": "Chaos psyker wielding dark sorcery"
+        },
+        {
+          "name": "Sorcerer in Terminator Armour",
+          "category": "Characters",
+          "description": "Heavily armoured chaos sorcerer"
+        },
+        {
+          "name": "Warpsmith",
+          "category": "Characters",
+          "description": "Corrupted Techmarine fusing flesh and metal"
+        },
+        {
+          "name": "Haarken Worldclaimer",
+          "category": "Characters",
+          "description": "Herald of the Apocalypse with jump pack"
+        },
+        {
+          "name": "Fabius Bile",
+          "category": "Characters",
+          "description": "Clonelord and master of genetic manipulation"
+        },
+        {
+          "name": "Huron Blackheart",
+          "category": "Characters",
+          "description": "Tyrant of Badab and master of the Red Corsairs"
+        },
+        {
+          "name": "Cypher",
+          "category": "Characters",
+          "description": "Fallen Angel with mysterious agenda"
+        },
+        {
+          "name": "Lucius the Eternal",
+          "category": "Characters",
+          "description": "Slaaneshi champion reborn in killers"
+        },
+        {
+          "name": "Khârn the Betrayer",
+          "category": "Characters",
+          "description": "Berserker champion of Khorne"
+        },
+        {
+          "name": "Vashtorr the Arkifane",
+          "category": "Characters",
+          "description": "Daemon lord of technology and innovation"
+        },
+        {
+          "name": "Legionaries",
+          "category": "Infantry",
+          "description": "Corrupted Space Marine squads with various weapons"
+        },
+        {
+          "name": "Chosen",
+          "category": "Infantry",
+          "description": "Elite chaos champions with powerful wargear"
+        },
+        {
+          "name": "Possessed",
+          "category": "Infantry",
+          "description": "Marines merged with daemons"
+        },
+        {
+          "name": "Chaos Terminators",
+          "category": "Infantry",
+          "description": "Heavily armoured veterans in Tactical Dreadnought Armour"
+        },
+        {
+          "name": "Chaos Space Marine Squad",
+          "category": "Infantry",
+          "description": "Basic chaos marine troops"
+        },
+        {
+          "name": "Havocs",
+          "category": "Infantry",
+          "description": "Heavy weapons specialists"
+        },
+        {
+          "name": "Raptors",
+          "category": "Infantry",
+          "description": "Jump pack assault troops"
+        },
+        {
+          "name": "Warp Talons",
+          "category": "Infantry",
+          "description": "Daemon-possessed jump troops with lightning claws"
+        },
+        {
+          "name": "Chaos Cultists",
+          "category": "Infantry",
+          "description": "Fanatical mortal followers"
+        },
+        {
+          "name": "Accursed Cultists",
+          "category": "Infantry",
+          "description": "Mutated and possessed cultists"
+        },
+        {
+          "name": "Traitor Enforcer",
+          "category": "Infantry",
+          "description": "Corrupted law enforcement"
+        },
+        {
+          "name": "Traitor Guardsmen",
+          "category": "Infantry",
+          "description": "Renegade Imperial Guard"
+        },
+        {
+          "name": "Chaos Spawn",
+          "category": "Infantry",
+          "description": "Hideously mutated former marines"
+        },
+        {
+          "name": "Obliterators",
+          "category": "Infantry",
+          "description": "Daemonic weapon platforms"
+        },
+        {
+          "name": "Mutilators",
+          "category": "Infantry",
+          "description": "Melee-focused daemon-fused warriors"
+        },
+        {
+          "name": "Chaos Rhino",
+          "category": "Vehicles",
+          "description": "Corrupted transport APC"
+        },
+        {
+          "name": "Chaos Land Raider",
+          "category": "Vehicles",
+          "description": "Heavy assault transport"
+        },
+        {
+          "name": "Chaos Predator Annihilator",
+          "category": "Vehicles",
+          "description": "Tank destroyer with twin lascannons"
+        },
+        {
+          "name": "Chaos Predator Destructor",
+          "category": "Vehicles",
+          "description": "Battle tank with autocannon"
+        },
+        {
+          "name": "Chaos Vindicator",
+          "category": "Vehicles",
+          "description": "Siege tank with demolisher cannon"
+        },
+        {
+          "name": "Helbrute",
+          "category": "Vehicles",
+          "description": "Corrupted Dreadnought"
+        },
+        {
+          "name": "Maulerfiend",
+          "category": "Vehicles",
+          "description": "Daemon engine with crushing claws"
+        },
+        {
+          "name": "Forgefiend",
+          "category": "Vehicles",
+          "description": "Daemon engine with heavy weapons"
+        },
+        {
+          "name": "Defiler",
+          "category": "Vehicles",
+          "description": "Spider-like daemon engine"
+        },
+        {
+          "name": "Heldrake",
+          "category": "Vehicles",
+          "description": "Corrupted flying daemon engine"
+        },
+        {
+          "name": "Venomcrawler",
+          "category": "Vehicles",
+          "description": "Techno-daemon construct"
+        },
+        {
+          "name": "Chaos Termite",
+          "category": "Vehicles",
+          "description": "Tunneling assault transport"
+        }
+      ]
+    },
+    {
+      "faction_name": "Death Guard",
+      "faction_display_name": "Death Guard",
+      "sub_faction": "Chaos Space Marines",
+      "general_paint_scheme": "Corroded green-grey armor with rust, verdigris, and pestilential decay. Dirtied white/bone trim",
+      "models": [
+        {
+          "name": "Mortarion",
+          "category": "Characters",
+          "description": "Daemon Primarch of Death Guard, master of plague and decay"
+        },
+        {
+          "name": "Typhus",
+          "category": "Characters",
+          "description": "Host of the Destroyer Hive, Herald of Nurgle"
+        },
+        {
+          "name": "Death Guard Chaos Lord",
+          "category": "Characters",
+          "description": "Plague-ridden warlord"
+        },
+        {
+          "name": "Lord of Virulence",
+          "category": "Characters",
+          "description": "Master of blight weapons"
+        },
+        {
+          "name": "Lord of Contagion",
+          "category": "Characters",
+          "description": "Terminator lord spreading pestilence"
+        },
+        {
+          "name": "Malignant Plaguecaster",
+          "category": "Characters",
+          "description": "Plague sorcerer"
+        },
+        {
+          "name": "Plague Surgeon",
+          "category": "Characters",
+          "description": "Twisted medic harvesting organs"
+        },
+        {
+          "name": "Tallyman",
+          "category": "Characters",
+          "description": "Keeper of Nurgle's count"
+        },
+        {
+          "name": "Foul Blightspawn",
+          "category": "Characters",
+          "description": "Bearer of plague sprayers"
+        },
+        {
+          "name": "Biologus Putrifier",
+          "category": "Characters",
+          "description": "Master of toxic grenades"
+        },
+        {
+          "name": "Noxious Blightbringer",
+          "category": "Characters",
+          "description": "Bearer of the cursed plague bell"
+        },
+        {
+          "name": "Plague Marines",
+          "category": "Infantry",
+          "description": "Disgustingly resilient plague-ridden warriors"
+        },
+        {
+          "name": "Blightlord Terminators",
+          "category": "Infantry",
+          "description": "Bloated Terminator plague warriors"
+        },
+        {
+          "name": "Deathshroud Terminators",
+          "category": "Infantry",
+          "description": "Elite scythe-wielding bodyguards"
+        },
+        {
+          "name": "Poxwalkers",
+          "category": "Infantry",
+          "description": "Shambling plague zombies"
+        },
+        {
+          "name": "Chaos Spawn",
+          "category": "Infantry",
+          "description": "Mutated failures"
+        },
+        {
+          "name": "Plagueburst Crawler",
+          "category": "Vehicles",
+          "description": "Plague mortar tank"
+        },
+        {
+          "name": "Foetid Bloat-drone",
+          "category": "Vehicles",
+          "description": "Hovering daemon engine"
+        },
+        {
+          "name": "Myphitic Blight-hauler",
+          "category": "Vehicles",
+          "description": "Small tracked daemon engine"
+        },
+        {
+          "name": "Plague Marine Rhino",
+          "category": "Vehicles",
+          "description": "Corrupted transport"
+        },
+        {
+          "name": "Death Guard Helbrute",
+          "category": "Vehicles",
+          "description": "Plague-ridden Dreadnought"
+        },
+        {
+          "name": "Death Guard Defiler",
+          "category": "Vehicles",
+          "description": "Plague daemon engine"
+        },
+        {
+          "name": "Death Guard Land Raider",
+          "category": "Vehicles",
+          "description": "Corrupted heavy transport"
+        },
+        {
+          "name": "Death Guard Predator",
+          "category": "Vehicles",
+          "description": "Plague tank"
+        }
+      ]
+    },
+    {
+      "faction_name": "World Eaters",
+      "faction_display_name": "World Eaters",
+      "sub_faction": "Chaos Space Marines",
+      "general_paint_scheme": "White and blue armor with brass trim and blood splatter. Khornate symbols and skulls",
+      "models": [
+        {
+          "name": "Angron",
+          "category": "Characters",
+          "description": "Daemon Primarch of Khorne, the Red Angel"
+        },
+        {
+          "name": "Khârn the Betrayer",
+          "category": "Characters",
+          "description": "The Bloody-Handed, wielder of Gorechild"
+        },
+        {
+          "name": "World Eaters Lord on Juggernaut",
+          "category": "Characters",
+          "description": "Mounted berserker lord"
+        },
+        {
+          "name": "World Eaters Lord Invocatus",
+          "category": "Characters",
+          "description": "Lord on daemonic steed"
+        },
+        {
+          "name": "World Eaters Master of Executions",
+          "category": "Characters",
+          "description": "Brutal axe-wielding champion"
+        },
+        {
+          "name": "Exalted Eightbound",
+          "category": "Characters",
+          "description": "Champion fused with eight daemons"
+        },
+        {
+          "name": "World Eaters Chaos Lord",
+          "category": "Characters",
+          "description": "Berserker warlord"
+        },
+        {
+          "name": "Jakhals",
+          "category": "Infantry",
+          "description": "Feral chainblade warriors"
+        },
+        {
+          "name": "Khorne Berzerkers",
+          "category": "Infantry",
+          "description": "Frenzied close combat killers"
+        },
+        {
+          "name": "Eightbound",
+          "category": "Infantry",
+          "description": "Marines possessed by eight daemons"
+        },
+        {
+          "name": "Exalted Eightbound",
+          "category": "Infantry",
+          "description": "Elite daemon-fused warriors"
+        },
+        {
+          "name": "World Eaters Terminators",
+          "category": "Infantry",
+          "description": "Heavily armoured berserkers"
+        },
+        {
+          "name": "World Eaters Chosen",
+          "category": "Infantry",
+          "description": "Elite chosen warriors"
+        },
+        {
+          "name": "World Eaters Rhino",
+          "category": "Vehicles",
+          "description": "Assault transport"
+        },
+        {
+          "name": "World Eaters Land Raider",
+          "category": "Vehicles",
+          "description": "Heavy assault transport"
+        },
+        {
+          "name": "World Eaters Helbrute",
+          "category": "Vehicles",
+          "description": "Rage-filled Dreadnought"
+        },
+        {
+          "name": "Lord of Skulls",
+          "category": "Vehicles",
+          "description": "Massive Khornate super-heavy daemon engine"
+        },
+        {
+          "name": "Forgefiend",
+          "category": "Vehicles",
+          "description": "Daemon engine gunner"
+        },
+        {
+          "name": "Maulerfiend",
+          "category": "Vehicles",
+          "description": "Daemon engine killer"
+        },
+        {
+          "name": "Defiler",
+          "category": "Vehicles",
+          "description": "Spider daemon engine"
+        },
+        {
+          "name": "Heldrake",
+          "category": "Vehicles",
+          "description": "Flying daemon engine"
+        },
+        {
+          "name": "Khorne Lord of Skulls",
+          "category": "Vehicles",
+          "description": "Colossal Khornate war machine"
+        }
+      ]
+    },
+    {
+      "faction_name": "Thousand Sons",
+      "faction_display_name": "Thousand Sons",
+      "sub_faction": "Chaos Space Marines",
+      "general_paint_scheme": "Blue and gold armor with Egyptian-inspired motifs and arcane symbols. Dust and mystical effects",
+      "models": [
+        {
+          "name": "Magnus the Red",
+          "category": "Characters",
+          "description": "Daemon Primarch of sorcery, master of the Thousand Sons"
+        },
+        {
+          "name": "Ahriman",
+          "category": "Characters",
+          "description": "Chief Librarian and most powerful sorcerer"
+        },
+        {
+          "name": "Ahriman on Disc of Tzeentch",
+          "category": "Characters",
+          "description": "Ahriman mounted on daemonic disc"
+        },
+        {
+          "name": "Exalted Sorcerer",
+          "category": "Characters",
+          "description": "Master of arcane lore"
+        },
+        {
+          "name": "Exalted Sorcerer on Disc",
+          "category": "Characters",
+          "description": "Flying sorcerer champion"
+        },
+        {
+          "name": "Infernal Master",
+          "category": "Characters",
+          "description": "Ritualist and warp-binder"
+        },
+        {
+          "name": "Thousand Sons Sorcerer",
+          "category": "Characters",
+          "description": "Psyker leading Rubric squads"
+        },
+        {
+          "name": "Thousand Sons Chaos Lord",
+          "category": "Characters",
+          "description": "Sorcerous warlord"
+        },
+        {
+          "name": "Rubric Marines",
+          "category": "Infantry",
+          "description": "Animated dust-filled armor guided by sorcery"
+        },
+        {
+          "name": "Scarab Occult Terminators",
+          "category": "Infantry",
+          "description": "Elite sorcerous Terminators"
+        },
+        {
+          "name": "Tzaangors",
+          "category": "Infantry",
+          "description": "Mutated beastmen followers of Tzeentch"
+        },
+        {
+          "name": "Tzaangor Enlightened",
+          "category": "Infantry",
+          "description": "Elite Tzaangors with bows or spears"
+        },
+        {
+          "name": "Tzaangor Shaman",
+          "category": "Infantry",
+          "description": "Tzaangor psychic leader"
+        },
+        {
+          "name": "Chaos Spawn",
+          "category": "Infantry",
+          "description": "Failed sorcerous experiments"
+        },
+        {
+          "name": "Flamers of Tzeentch",
+          "category": "Infantry",
+          "description": "Warp-flame daemons"
+        },
+        {
+          "name": "Pink Horrors",
+          "category": "Infantry",
+          "description": "Cackling daemons of change"
+        },
+        {
+          "name": "Blue Horrors",
+          "category": "Infantry",
+          "description": "Lesser split daemons"
+        },
+        {
+          "name": "Screamers of Tzeentch",
+          "category": "Infantry",
+          "description": "Flying razor-mawed daemons"
+        },
+        {
+          "name": "Mutalith Vortex Beast",
+          "category": "Vehicles",
+          "description": "Warp-spawned mutant horror"
+        },
+        {
+          "name": "Thousand Sons Rhino",
+          "category": "Vehicles",
+          "description": "Sorcerous transport"
+        },
+        {
+          "name": "Thousand Sons Helbrute",
+          "category": "Vehicles",
+          "description": "Arcane Dreadnought"
+        },
+        {
+          "name": "Thousand Sons Predator",
+          "category": "Vehicles",
+          "description": "Sorcerous battle tank"
+        },
+        {
+          "name": "Thousand Sons Land Raider",
+          "category": "Vehicles",
+          "description": "Heavy arcane transport"
+        },
+        {
+          "name": "Thousand Sons Defiler",
+          "category": "Vehicles",
+          "description": "Spider daemon engine"
+        },
+        {
+          "name": "Thousand Sons Forgefiend",
+          "category": "Vehicles",
+          "description": "Daemon engine shooter"
+        },
+        {
+          "name": "Thousand Sons Maulerfiend",
+          "category": "Vehicles",
+          "description": "Daemon engine melee fighter"
+        },
+        {
+          "name": "Thousand Sons Heldrake",
+          "category": "Vehicles",
+          "description": "Flying daemon engine"
+        }
+      ]
+    }
+  ]
+}

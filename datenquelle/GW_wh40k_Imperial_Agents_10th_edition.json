@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Imperium",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Inquisition, Assassins, and special operatives serving the Emperor directly"
+  },
+  "factions": [{
+    "faction_name": "Imperial Agents",
+    "faction_display_name": "Imperial Agents",
+    "sub_faction": null,
+    "general_paint_scheme": "Varies by organization - Inquisition (black/red/gold), Assassins (stealth blacks), Rogue Traders (ornate colors)",
+    "core_rule": "Assigned Agents - Can be added to other Imperial armies as support units",
+    "models": [
+      {"name": "Inquisitor", "category": "Characters", "description": "General Inquisitor with various equipment"},
+      {"name": "Inquisitor Greyfax", "category": "Characters", "description": "Ordo Hereticus Inquisitor"},
+      {"name": "Inquisitor Eisenhorn", "category": "Characters", "description": "Legendary Ordo Xenos Inquisitor"},
+      {"name": "Inquisitor Coteaz", "category": "Characters", "description": "Ordo Malleus Lord Inquisitor"},
+      {"name": "Inquisitor Karamazov", "category": "Characters", "description": "Inquisitor in Throne of Judgement"},
+      {"name": "Lord Inquisitor Kyria Draxus", "category": "Characters", "description": "Ordo Xenos specialist"},
+      
+      {"name": "Vindicare Assassin", "category": "Characters", "description": "Sniper specialist from Officio Assassinorum"},
+      {"name": "Eversor Assassin", "category": "Characters", "description": "Berserker killer"},
+      {"name": "Callidus Assassin", "category": "Characters", "description": "Shapeshifting infiltrator"},
+      {"name": "Culexus Assassin", "category": "Characters", "description": "Anti-psyker blank assassin"},
+      
+      {"name": "Inquisitorial Henchmen", "category": "Infantry", "description": "Acolytes, servitors, and specialists"},
+      {"name": "Daemonhost", "category": "Infantry", "description": "Bound daemon servant"},
+      {"name": "Arco-Flagellants", "category": "Infantry", "description": "Cyborg penitents"},
+      {"name": "Crusaders", "category": "Infantry", "description": "Warrior monks"},
+      {"name": "Death Cult Assassins", "category": "Infantry", "description": "Melee specialists"},
+      
+      {"name": "Rogue Trader Entourage", "category": "Characters", "description": "Independent trader with crew"},
+      {"name": "Imperial Navy Breachers", "category": "Infantry", "description": "Ship boarding troops"},
+      {"name": "Voidsmen-at-Arms", "category": "Infantry", "description": "Naval security forces"},
+      
+      {"name": "Espern Locarno", "category": "Characters", "description": "Imperial Navigator"},
+      {"name": "Neyam Shai Murad", "category": "Characters", "description": "Rogue Trader"},
+      {"name": "Subductor Squad", "category": "Infantry", "description": "Specialist abduction unit"},
+      
+      {"name": "Vigilant Squad", "category": "Infantry", "description": "Astra Cartographica surveyors"},
+      {"name": "Exaction Squad", "category": "Infantry", "description": "Adeptus Arbites enforcers"},
+      
+      {"name": "Navigator", "category": "Characters", "description": "Warp guide specialist"},
+      {"name": "Ministorum Priest", "category": "Characters", "description": "Ecclesiarchy preacher"},
+      {"name": "Tech-Priest Enginseer", "category": "Characters", "description": "Mechanicus liaison"},
+      
+      {"name": "Lord Solar Macharius", "category": "Characters", "description": "Legendary Imperial commander (Legends)"},
+      {"name": "Inquisitor Draxus", "category": "Characters", "description": "Xenos specialist with xenophase blade"}
+    ]
+  }]
+}

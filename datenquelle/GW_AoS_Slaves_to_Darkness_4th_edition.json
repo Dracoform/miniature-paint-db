@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Chaos",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Mortal chaos warriors and daemon-touched champions serving all or no gods"
+  },
+  "factions": [{
+    "faction_name": "Slaves to Darkness",
+    "faction_display_name": "Slaves to Darkness",
+    "sub_faction": null,
+    "general_paint_scheme": "Dark metals with god-specific colors - Khorne red, Nurgle green, Tzeentch blue, Slaanesh purple, or undivided black",
+    "lore": "Mortal champions and warriors corrupted by Chaos, seeking glory and power through the Ruinous Powers",
+    "core_rule": "Mark of Chaos - Units can be marked to one of the four gods for bonuses. Eye of the Gods rewards heroic kills",
+    "battletome_release": "November 2024",
+    "models": [
+      {"name": "Archaon the Everchosen", "category": "Characters", "description": "Supreme lord of Chaos on Dorghar - 820pts"},
+      {"name": "Be'lakor, Dark Master", "category": "Characters", "description": "First Daemon Prince - 360pts"},
+      {"name": "Eternus, Blade of the First Prince", "category": "Characters", "description": "Named Daemon Prince champion of Be'lakor"},
+      
+      {"name": "Chaos Lord", "category": "Characters", "description": "Mortal warlord with mark of chaos"},
+      {"name": "Chaos Lord on Daemonic Mount", "category": "Characters", "description": "Mounted chaos champion - 160pts"},
+      {"name": "Chaos Lord on Karkadrak", "category": "Characters", "description": "Lord riding dragon-beast"},
+      {"name": "Daemon Prince", "category": "Characters", "description": "Ascended chaos warrior - 220pts"},
+      
+      {"name": "Chaos Sorcerer Lord", "category": "Characters", "description": "Wizard with Oracular Visions - efficient caster"},
+      {"name": "Chaos Sorcerer Lord on Manticore", "category": "Characters", "description": "Flying sorcerer"},
+      {"name": "Gaunt Summoner", "category": "Characters", "description": "Tzeentch wizard - Wizard(2) - 140pts"},
+      {"name": "Gaunt Summoner on Disc of Tzeentch", "category": "Characters", "description": "Flying Tzeentch wizard"},
+      
+      {"name": "Darkoath Chieftain", "category": "Characters", "description": "Tribal warlord"},
+      {"name": "Darkoath Warqueen", "category": "Characters", "description": "Female tribal leader"},
+      {"name": "Darkoath Wilderfiend", "category": "Characters", "description": "Beast-bonded shaman"},
+      
+      {"name": "Chaos Warriors", "category": "Infantry", "description": "Heavy armored infantry - efficient objective holders - 120pts"},
+      {"name": "Chaos Chosen", "category": "Infantry", "description": "Elite chaos warriors - 230pts"},
+      {"name": "Chaos Marauders", "category": "Infantry", "description": "Barbarian tribesmen"},
+      {"name": "Chaos Marauder Horsemen", "category": "Infantry", "description": "Barbarian cavalry"},
+      
+      {"name": "Chaos Knights", "category": "Infantry", "description": "Elite heavy cavalry - BEST unit - 220pts for 5"},
+      {"name": "Varanguard", "category": "Infantry", "description": "Archaon's chosen knights - ultimate hammer - 280pts"},
+      
+      {"name": "Darkoath Fellriders", "category": "Infantry", "description": "Fast cavalry with good damage"},
+      {"name": "Darkoath Savagers", "category": "Infantry", "description": "Berserker infantry"},
+      
+      {"name": "Chaos Furies", "category": "Infantry", "description": "Fast flying units - excellent for objectives - cheap"},
+      {"name": "Chaos Spawn", "category": "Infantry", "description": "Mutated horrors"},
+      
+      {"name": "Chaos Warshrine", "category": "Vehicles", "description": "Mobile prayer altar"},
+      {"name": "Gorebeast Chariots", "category": "Vehicles", "description": "Heavy chariot"}
+    ]
+  }]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Imperium",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "The Emperor's Golden Legion - elite bodyguards and warriors, includes Sisters of Silence"
+  },
+  "factions": [{
+    "faction_name": "Adeptus Custodes",
+    "faction_display_name": "Adeptus Custodes & Anathema Psykana",
+    "sub_faction": null,
+    "general_paint_scheme": "Gold armor with red robes and gemstones. Sisters of Silence in black armor with gold trim",
+    "core_rule": "Martial Ka'tah - Select combat stances for enhanced abilities",
+    "models": [
+      {"name": "Shield-Captain", "category": "Characters", "description": "Custodian commander"},
+      {"name": "Shield-Captain in Allarus Terminator Armour", "category": "Characters", "description": "Terminator commander"},
+      {"name": "Shield-Captain on Dawneagle Jetbike", "category": "Characters", "description": "Fast attack commander"},
+      {"name": "Blade Champion", "category": "Characters", "description": "Master swordsman"},
+      {"name": "Knight-Centura", "category": "Characters", "description": "Sister of Silence leader"},
+      {"name": "Trajann Valoris", "category": "Characters", "description": "Captain-General of the Custodes"},
+      {"name": "Aleya", "category": "Characters", "description": "Named Sister of Silence"},
+      {"name": "Valerian", "category": "Characters", "description": "Named Shield-Captain"},
+      
+      {"name": "Custodian Guard", "category": "Infantry", "description": "Core golden warriors"},
+      {"name": "Custodian Wardens", "category": "Infantry", "description": "Veteran guardians"},
+      {"name": "Allarus Custodians", "category": "Infantry", "description": "Terminator elite"},
+      {"name": "Prosecutors", "category": "Infantry", "description": "Custodian specialists"},
+      
+      {"name": "Vertus Praetors", "category": "Vehicles", "description": "Jetbike squadron"},
+      {"name": "Agamatus Custodians", "category": "Vehicles", "description": "Fast jetbike unit"},
+      
+      {"name": "Sisters of Silence Prosecutors", "category": "Infantry", "description": "Anti-psyker warriors"},
+      {"name": "Sisters of Silence Vigilators", "category": "Infantry", "description": "Bolter-armed Sisters"},
+      {"name": "Sisters of Silence Witchseekers", "category": "Infantry", "description": "Flamer Sisters"},
+      
+      {"name": "Anathema Psykana Rhino", "category": "Vehicles", "description": "Sisters transport"},
+      {"name": "Null Maiden Rhino", "category": "Vehicles", "description": "Anti-psyker transport"},
+      
+      {"name": "Venerable Contemptor Dreadnought", "category": "Vehicles", "description": "Ancient walker"},
+      {"name": "Contemptor-Achillus Dreadnought", "category": "Vehicles", "description": "Spear-armed walker"},
+      {"name": "Contemptor-Galatus Dreadnought", "category": "Vehicles", "description": "Sword and shield walker"},
+      
+      {"name": "Venerable Land Raider", "category": "Vehicles", "description": "Heavy transport"},
+      {"name": "Coronus Grav-Carrier", "category": "Vehicles", "description": "Grav-tank transport"},
+      {"name": "Caladius Grav-Tank", "category": "Vehicles", "description": "Anti-air grav-tank"},
+      {"name": "Pallas Grav-Attack", "category": "Vehicles", "description": "Fast attack grav-vehicle"},
+      {"name": "Ares Gunship", "category": "Vehicles", "description": "Heavy gunship"},
+      {"name": "Orion Assault Dropship", "category": "Vehicles", "description": "Massive transport flyer"},
+      
+      {"name": "Telemon Heavy Dreadnought", "category": "Vehicles", "description": "Super-heavy walker"},
+      {"name": "Sagittarum Custodians", "category": "Infantry", "description": "Ranged specialists"},
+      {"name": "Venatari Custodians", "category": "Infantry", "description": "Flying jump troops"}
+    ]
+  }]
+}

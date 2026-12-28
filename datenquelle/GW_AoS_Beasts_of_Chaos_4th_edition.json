@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Chaos",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Savage beastmen hordes rampaging from wild places"
+  },
+  "factions": [{
+    "faction_name": "Beasts of Chaos",
+    "faction_display_name": "Beasts of Chaos",
+    "sub_faction": null,
+    "general_paint_scheme": "Natural browns, greys, black with rusted metals and tribal markings",
+    "lore": "Savage beast-humanoid hybrids corrupted by Chaos, living as raiders in the wilds",
+    "core_rule": "Rituals of Ruin - Perform dark rituals for powerful effects. Ambush predators",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "note": "Range significantly reduced in 4th edition - many units removed or Legends",
+    "models": [
+      {"name": "Great Bray-Shaman", "category": "Characters", "description": "Powerful beastman wizard"},
+      {"name": "Beastlord", "category": "Characters", "description": "Savage warchief"},
+      {"name": "Doombull", "category": "Characters", "description": "Minotaur champion"},
+      {"name": "Dragon Ogor Shaggoth", "category": "Characters", "description": "Ancient storm-riding beast lord"},
+      
+      {"name": "Gors", "category": "Infantry", "description": "Core beastman warriors"},
+      {"name": "Ungors", "category": "Infantry", "description": "Lesser beastmen"},
+      {"name": "Bestigors", "category": "Infantry", "description": "Elite armored beastmen"},
+      
+      {"name": "Ungor Raiders", "category": "Infantry", "description": "Bow-armed skirmishers"},
+      
+      {"name": "Bullgors", "category": "Infantry", "description": "Massive bull-headed warriors"},
+      {"name": "Dragon Ogors", "category": "Infantry", "description": "Ancient lightning beasts"},
+      
+      {"name": "Centigors", "category": "Infantry", "description": "Centaur beastmen"},
+      {"name": "Chaos Warhounds", "category": "Infantry", "description": "Feral hunting dogs"},
+      {"name": "Razorgors", "category": "Infantry", "description": "War boars"},
+      
+      {"name": "Cygor", "category": "Monsters", "description": "One-eyed giant - anti-magic"},
+      {"name": "Ghorgon", "category": "Monsters", "description": "Monstrous devourer"}
+    ]
+  }]
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "One Page Rules - Grimdark Future",
+    "alignment": "Human Supremacy",
+    "edition": "3.4.4",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Elite gene-modded warriors pursuing the Founder's vision of uplifted humanity"
+  },
+  "factions": [
+    {
+      "faction_name": "Battle Brothers",
+      "faction_display_name": "Battle Brothers",
+      "sub_faction": null,
+      "general_paint_scheme": "Any color scheme - typically heroic/militaristic colors",
+      "lore": "Gene-modded superhuman warriors seeking to unite and uplift all of humanity under the Founder's vision",
+      "core_rule": "Fearless on all units - Never have to take morale tests",
+      "army_special_rules": "Advanced Tactics, Shield Wall, War Veteran, Psychic powers available",
+      "models": [
+        {
+          "name": "Master Destroyer",
+          "category": "Characters",
+          "description": "Elite hero with Ambush, Tough(6), Shield Wall - 130pts"
+        },
+        {
+          "name": "Veteran Master Brother",
+          "category": "Characters",
+          "description": "War Veteran hero with Tough(3) - 65pts"
+        },
+        {
+          "name": "Master Brother",
+          "category": "Characters",
+          "description": "Standard hero leader with Tough(3) - 55pts"
+        },
+        {
+          "name": "Elite Pathfinder",
+          "category": "Characters",
+          "description": "Scout hero with Strider - 50pts"
+        },
+        {
+          "name": "Pathfinders",
+          "category": "Infantry",
+          "description": "5 scouts with Strider, heavy pistols - 110pts"
+        },
+        {
+          "name": "Battle Brothers",
+          "category": "Infantry",
+          "description": "5 elite troops with heavy rifles, Quality 3+ - 150pts"
+        },
+        {
+          "name": "Assault Brothers",
+          "category": "Infantry",
+          "description": "5 melee specialists with heavy CCWs - 165pts"
+        },
+        {
+          "name": "Veteran Battle Brothers",
+          "category": "Infantry",
+          "description": "3 veterans with War Veteran rule - 120pts"
+        },
+        {
+          "name": "Veteran Assault Brothers",
+          "category": "Infantry",
+          "description": "3 melee veterans - 135pts"
+        },
+        {
+          "name": "Support Brothers",
+          "category": "Infantry",
+          "description": "3 heavy flamers with Relentless - 145pts"
+        },
+        {
+          "name": "Destroyers",
+          "category": "Infantry",
+          "description": "3 elite infiltrators with Ambush, Tough(3) - 200pts"
+        },
+        {
+          "name": "Pathfinder Bikers",
+          "category": "Infantry",
+          "description": "3 fast scouts with Scout, Tough(3) - 225pts"
+        },
+        {
+          "name": "Brother Bikers",
+          "category": "Infantry",
+          "description": "3 bikers with twin heavy rifles, Tough(3) - 280pts"
+        },
+        {
+          "name": "Support Bike",
+          "category": "Infantry",
+          "description": "1 heavy support bike, Tough(6) - 175pts"
+        },
+        {
+          "name": "APC",
+          "category": "Vehicles",
+          "description": "Fast transport for 11 models, Tough(6) - 210pts"
+        },
+        {
+          "name": "Attack APC",
+          "category": "Vehicles",
+          "description": "Flamer transport for 6 models, Tough(6) - 210pts"
+        },
+        {
+          "name": "Drop Pod",
+          "category": "Vehicles",
+          "description": "Ambush transport for 11, Immobile after deployment - 155pts"
+        },
+        {
+          "name": "Battle Tank",
+          "category": "Vehicles",
+          "description": "Main battle tank with Lock-On, Tough(12) - 495pts"
+        },
+        {
+          "name": "Heavy Tank",
+          "category": "Vehicles",
+          "description": "Super-heavy with Transport(11), Tough(18) - 775pts"
+        },
+        {
+          "name": "Artillery Gun",
+          "category": "Vehicles",
+          "description": "Gatling cannon with Repair, Entrenched - 365pts"
+        },
+        {
+          "name": "Attack Speeder",
+          "category": "Vehicles",
+          "description": "Fast hover vehicle with Ambush, Tough(6) - 215pts"
+        },
+        {
+          "name": "Heavy Exo-Suit",
+          "category": "Vehicles",
+          "description": "Single pilot suit with Fear(1), Tough(6) - 165pts"
+        },
+        {
+          "name": "Attack Walker",
+          "category": "Vehicles",
+          "description": "Walker dreadnought with Fear(2), Tough(12) - 385pts"
+        },
+        {
+          "name": "Veteran Attack Walker",
+          "category": "Vehicles",
+          "description": "Walker with War Veteran, Tough(12) - 430pts"
+        },
+        {
+          "name": "Light Gunship",
+          "category": "Vehicles",
+          "description": "Aircraft with Typhoon missiles, Tough(6) - 305pts"
+        },
+        {
+          "name": "Heavy Gunship",
+          "category": "Vehicles",
+          "description": "Heavy aircraft with Transport(11), Tough(9) - 570pts"
+        }
+      ]
+    }
+  ]
+}

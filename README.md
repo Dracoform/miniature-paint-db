@@ -1,21 +1,63 @@
-# Miniature Paint Database - Issue Tracker
+# Miniature Paint Database (PaintDB)
 
-This repository is for **bug reports and feature requests only**.
+A self-hosted Flask/SQLite application for tracking tabletop miniature collections, painting progress, photos and paint recipes across game systems.
 
-## 📦 Get the App
+## Source version 1.0.0
 
-The application is distributed as a Docker image:
+- Organize game systems, alignments, factions, categories and miniature models.
+- Track owned, built and painted quantities.
+- Document faction color schemes and model-level paint recipes.
+- Upload photos and select a primary image.
+- Import 45 bundled JSON catalogs (1,521 model entries).
+- Back up your local database and uploads.
 
-**Docker Hub:** [dracoform/miniature-paint-db](https://hub.docker.com/r/dracoform/miniature-paint-db)
+## Quick start (build this source)
 
-## 🐛 Report a Bug
+```sh
+git clone https://github.com/Dracoform/miniature-paint-db.git
+cd miniature-paint-db
+docker compose up -d --build
+```
 
-[Open a new issue](https://github.com/dracoform/miniature-paint-db/issues/new)
+Open http://localhost:5000. Compose binds to loopback by default. To enable LAN access, set `PAINTDB_BIND=0.0.0.0` and configure a password. Do not expose this single-user Flask application directly to the internet; use a trusted network or authenticated HTTPS reverse proxy. Basic authentication requires HTTPS on untrusted networks.
 
-## 📖 Documentation
+The previously published image remains at [Docker Hub](https://hub.docker.com/r/dracoform/miniature-paint-db); it may not yet contain this source version. Build locally for v1.0.0.
 
-Full documentation and installation instructions are available on Docker Hub.
+### Configuration
 
-## 📜 License
+| Variable | Default |
+| --- | --- |
+| FLASK_HOST | 127.0.0.1 (0.0.0.0 in Docker) |
+| FLASK_PORT | 5000 |
+| FLASK_DEBUG | False |
+| SECRET_KEY | Random at process startup; set a persistent random secret to retain sessions |
+| PAINTDB_USERNAME | admin |
+| PAINTDB_PASSWORD | Empty (authentication disabled; local/trusted access only) |
 
-This project is licensed under GPL-3.0.
+Runtime data lives in `/app/data` (database and uploads) and `/app/backups`. Never commit these directories or local secrets.
+
+### Manual local development
+
+```sh
+python -m venv .venv
+# Activate the virtual environment for your platform.
+python -m pip install -r requirements.txt
+python init_db.py
+python app.py
+```
+
+Run tests with `python -m unittest discover -s tests -v`.
+
+### Catalog refresh
+
+The refresh option updates categories of existing matching model names and adds missing models; it preserves existing IDs, counts, notes, recipes, photos and faction paint schemes. Models no longer listed in the catalog are retained. Catalogs are snapshots of specific editions, not a guarantee of current rules.
+
+### Backup and migration
+
+Stop the service before copying `data/` or running `python backup.py` for a consistent archive. Restore into an empty data directory while stopped. Back up before upgrading. Container startup runs idempotent schema initialization and migrations. Older databases with orphaned rows should be backed up and reviewed; v1 does not silently delete them.
+
+## License and support
+
+GPL-3.0-or-later; see LICENSE.txt. Game and miniature names belong to their respective owners; this independent project is not affiliated with any manufacturer. Catalog data is descriptive, not official game rules.
+
+[Issues](https://github.com/Dracoform/miniature-paint-db/issues) | [Docker Hub](https://hub.docker.com/r/dracoform/miniature-paint-db)

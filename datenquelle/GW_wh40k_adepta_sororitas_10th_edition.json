@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Imperium",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "The Sisters of Battle - elite female warriors with unshakeable faith"
+  },
+  "factions": [
+    {
+      "faction_name": "Adepta Sororitas",
+      "faction_display_name": "Adepta Sororitas (Sisters of Battle)",
+      "sub_faction": null,
+      "general_paint_scheme": "Black power armor with Order colors - Order of Our Martyred Lady (red/black/white), Order of the Bloody Rose (red), Order of the Valorous Heart (black/red), Order of the Sacred Rose (white/red)",
+      "core_rule": "Acts of Faith - Use Miracle dice to perform miraculous deeds",
+      "models": [
+        {
+          "name": "Saint Celestine",
+          "category": "Characters",
+          "description": "Living Saint with jump pack"
+        },
+        {
+          "name": "Morvenn Vahl",
+          "category": "Characters",
+          "description": "Abbess in Paragon Warsuit"
+        },
+        {
+          "name": "Junith Eruita",
+          "category": "Characters",
+          "description": "Saint in Pulpit of Saint Holline's Basilica"
+        },
+        {
+          "name": "Triumph of Saint Katherine",
+          "category": "Characters",
+          "description": "Reliquary shrine platform"
+        },
+        {
+          "name": "Ephrael Stern and Kyganil",
+          "category": "Characters",
+          "description": "The Pariah and Harlequin"
+        },
+        {
+          "name": "Canoness",
+          "category": "Characters",
+          "description": "Order commander"
+        },
+        {
+          "name": "Canoness with Jump Pack",
+          "category": "Characters",
+          "description": "Mobile commander"
+        },
+        {
+          "name": "Palatine",
+          "category": "Characters",
+          "description": "Lieutenant commander"
+        },
+        {
+          "name": "Missionary",
+          "category": "Characters",
+          "description": "Zealous preacher"
+        },
+        {
+          "name": "Preacher",
+          "category": "Characters",
+          "description": "Battle priest"
+        },
+        {
+          "name": "Hospitaller",
+          "category": "Characters",
+          "description": "Medical Sister"
+        },
+        {
+          "name": "Dialogus",
+          "category": "Characters",
+          "description": "Translation specialist"
+        },
+        {
+          "name": "Dogmata",
+          "category": "Characters",
+          "description": "Spiritual enforcer"
+        },
+        {
+          "name": "Imagifier",
+          "category": "Characters",
+          "description": "Standard bearer"
+        },
+        {
+          "name": "Battle Sisters Squad",
+          "category": "Infantry",
+          "description": "Core infantry troops"
+        },
+        {
+          "name": "Celestian Sacresants",
+          "category": "Infantry",
+          "description": "Elite bodyguards"
+        },
+        {
+          "name": "Dominion Squad",
+          "category": "Infantry",
+          "description": "Fast attack specialists"
+        },
+        {
+          "name": "Retributor Squad",
+          "category": "Infantry",
+          "description": "Heavy weapons squad"
+        },
+        {
+          "name": "Seraphim Squad",
+          "category": "Infantry",
+          "description": "Jump pack assault"
+        },
+        {
+          "name": "Zephyrim Squad",
+          "category": "Infantry",
+          "description": "Jump pack melee"
+        },
+        {
+          "name": "Celestian Squad",
+          "category": "Infantry",
+          "description": "Veteran Sisters"
+        },
+        {
+          "name": "Sisters Novitiate Squad",
+          "category": "Infantry",
+          "description": "Trainee Sisters"
+        },
+        {
+          "name": "Arco-Flagellants",
+          "category": "Infantry",
+          "description": "Cyber-augmented penitents"
+        },
+        {
+          "name": "Repentia Squad",
+          "category": "Infantry",
+          "description": "Suicidal penitents"
+        },
+        {
+          "name": "Death Cult Assassins",
+          "category": "Infantry",
+          "description": "Melee specialists"
+        },
+        {
+          "name": "Crusaders",
+          "category": "Infantry",
+          "description": "Shield-bearers"
+        },
+        {
+          "name": "Aestred Thurga and Agathae Dolan",
+          "category": "Characters",
+          "description": "Abbess Sanctorum pair"
+        },
+        {
+          "name": "Ministorum Priest",
+          "category": "Characters",
+          "description": "Imperial priest"
+        },
+        {
+          "name": "Paragon Warsuits",
+          "category": "Vehicles",
+          "description": "Battle suits"
+        },
+        {
+          "name": "Penitent Engines",
+          "category": "Vehicles",
+          "description": "Torture walkers"
+        },
+        {
+          "name": "Mortifiers",
+          "category": "Vehicles",
+          "description": "Death walkers"
+        },
+        {
+          "name": "Rhino",
+          "category": "Vehicles",
+          "description": "Standard transport"
+        },
+        {
+          "name": "Immolator",
+          "category": "Vehicles",
+          "description": "Flame tank"
+        },
+        {
+          "name": "Sororitas Rhino",
+          "category": "Vehicles",
+          "description": "Sisters transport"
+        },
+        {
+          "name": "Castigator",
+          "category": "Vehicles",
+          "description": "Battle tank"
+        },
+        {
+          "name": "Exorcist",
+          "category": "Vehicles",
+          "description": "Missile tank"
+        },
+        {
+          "name": "Ecclesiarchy Battle Sanctum",
+          "category": "Fortifications",
+          "description": "Mobile shrine"
+        },
+        {
+          "name": "Sacresant Squad",
+          "category": "Infantry",
+          "description": "Shield guards"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Destruction",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Brutal greenskin warriors - combines Ironjawz (heavy armored) and Kruleboyz (cunning swamp orcs)"
+  },
+  "factions": [{
+    "faction_name": "Orruk Warclans",
+    "faction_display_name": "Orruk Warclans (Ironjawz & Kruleboyz)",
+    "sub_faction": null,
+    "general_paint_scheme": "Ironjawz: Black/dark iron armor with green skin, yellow/red details. Kruleboyz: Swamp greens and browns with bone trophies",
+    "lore": "Savage greenskin hordes seeking battle - Ironjawz love direct combat, Kruleboyz prefer dirty tricks",
+    "core_rule": "Waaagh! energy powers both armies. Ironjawz charge harder, Kruleboyz strike from ambush",
+    "battletome_release": "January 2025",
+    "note": "Bonesplitterz were removed in 4th Edition. Big Waaagh! is no longer playable",
+    "models": [
+      {"name": "Megaboss", "category": "Characters", "description": "Ironjawz warlord - massive armored brute"},
+      {"name": "Megaboss on Maw-krusha", "category": "Characters", "description": "Ironjawz general on flying dragon - 490pts"},
+      {"name": "Gordrakk, the Fist of Gork", "category": "Characters", "description": "Named Megaboss on unique Maw-krusha"},
+      {"name": "Orruk Warchanter", "category": "Characters", "description": "Ironjawz drummer providing buffs"},
+      {"name": "Orruk Weirdnob Shaman", "category": "Characters", "description": "Ironjawz wizard"},
+      
+      {"name": "Breaka-boss on Mirebrute Troggoth", "category": "Characters", "description": "Kruleboyz hero riding troggoth"},
+      {"name": "Killaboss on Great Gnashtoof", "category": "Characters", "description": "Kruleboyz warlord on giant beast"},
+      {"name": "Killaboss with Stab-grot", "category": "Characters", "description": "Kruleboyz foot hero"},
+      {"name": "Murknob with Belcha-banna", "category": "Characters", "description": "Kruleboyz standard bearer"},
+      {"name": "Swampcalla Shaman with Pot-grot", "category": "Characters", "description": "Kruleboyz wizard with elixir-brewing grot"},
+      {"name": "Snatchaboss on Sludgeraker Beast", "category": "Characters", "description": "Kruleboyz mounted hero"},
+      {"name": "Gobsprakk, the Mouth of Mork", "category": "Characters", "description": "Named Kruleboyz shaman on vulture"},
+      {"name": "Skumdrekk", "category": "Characters", "description": "Named Kruleboyz hero"},
+      
+      {"name": "Ardboyz", "category": "Infantry", "description": "Ironjawz heavy infantry with shields - 160pts"},
+      {"name": "Brutes", "category": "Infantry", "description": "Ironjawz elite melee troops - 180-360pts"},
+      {"name": "Gore-gruntas", "category": "Infantry", "description": "Ironjawz boar cavalry - 170pts"},
+      
+      {"name": "Gutrippaz", "category": "Infantry", "description": "Kruleboyz core infantry with spears"},
+      {"name": "Man-skewer Boltboyz", "category": "Infantry", "description": "Kruleboyz crossbow unit"},
+      {"name": "Hobgrot Slittaz", "category": "Infantry", "description": "Small goblin minions"},
+      {"name": "Beast-skewer Killbow", "category": "Infantry", "description": "Kruleboyz bolt thrower war machine - 140pts"},
+      {"name": "Marshcrawla Sloggoth", "category": "Monsters", "description": "Kruleboyz monster beast"},
+      
+      {"name": "Mirebrute Troggoth", "category": "Infantry", "description": "Swamp troggoth"},
+      
+      {"name": "Ironjawz Maw-krusha", "category": "Monsters", "description": "Flying draconic mount"}
+    ]
+  }]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Order",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Gold-obsessed warrior duardin with fire magic and ur-gold runes"
+  },
+  "factions": [{
+    "faction_name": "Fyreslayers",
+    "faction_display_name": "Fyreslayers",
+    "sub_faction": null,
+    "general_paint_scheme": "Orange/red skin, gold ur-gold runes embedded in flesh, orange mohawks",
+    "lore": "Duardin seeking fragments of their dead god Grimnir embedded as gold runes",
+    "core_rule": "Ur-gold Runes - Spend rune tokens for powerful bonuses. Mercenary Fyreslayers can be hired by other Order",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Auric Runefather", "category": "Characters", "description": "Lodge king leader"},
+      {"name": "Auric Runefather on Magmadroth", "category": "Characters", "description": "King riding fire lizard - 360pts"},
+      {"name": "Auric Runeson", "category": "Characters", "description": "Prince hero"},
+      {"name": "Auric Runeson on Magmadroth", "category": "Characters", "description": "Prince on fire beast"},
+      {"name": "Auric Runemaster", "category": "Characters", "description": "Priest invoking Grimnir"},
+      {"name": "Auric Runesmiter", "category": "Characters", "description": "Forge-priest with runes"},
+      {"name": "Auric Runesmiter on Magmadroth", "category": "Characters", "description": "Priest on magmadroth"},
+      {"name": "Battlesmith", "category": "Characters", "description": "Standard bearer"},
+      {"name": "Doomseeker", "category": "Characters", "description": "Death-seeking slayer"},
+      {"name": "Grimwrath Berzerker", "category": "Characters", "description": "Rage-filled champion"},
+      
+      {"name": "Vulkite Berzerkers", "category": "Infantry", "description": "Core infantry with axes/picks - 140pts"},
+      {"name": "Hearthguard Berzerkers", "category": "Infantry", "description": "Elite polearm warriors"},
+      {"name": "Auric Hearthguard", "category": "Infantry", "description": "Magmapike shooters"},
+      {"name": "Hearthguard Fyreslayers", "category": "Infantry", "description": "Lodge guard"}
+    ]
+  }]
+}

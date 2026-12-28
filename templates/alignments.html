@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}{{ system.name }} - Miniature Paint Database{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-icon">{{ system.icon }}</div>
+        <h2>{{ system.name }}</h2>
+    </div>
+    <a href="{{ url_for('home') }}" class="btn">
+        <span>←</span>
+        <span>Zurück</span>
+    </a>
+</div>
+
+{% if alignments %}
+    <div class="card-grid">
+        {% for alignment in alignments %}
+            <a href="{{ url_for('show_factions', alignment_id=alignment.id) }}" class="card">
+                <div class="card-header">
+                    <div class="card-icon">{{ alignment.icon }}</div>
+                    {% if alignment.faction_count > 0 %}
+                        <div class="card-badge active">
+                            <span class="badge-indicator">🟢</span>
+                            <span>{{ alignment.faction_count }}</span>
+                        </div>
+                    {% else %}
+                        <div class="card-badge inactive">
+                            <span class="badge-indicator">⚪</span>
+                            <span>0</span>
+                        </div>
+                    {% endif %}
+                </div>
+                
+                <div class="card-title">{{ alignment.name }}</div>
+                
+                <div class="card-stats">
+                    <div class="stat-item">
+                        <span>📦</span>
+                        <span>{{ alignment.faction_count }} Fraktion{% if alignment.faction_count != 1 %}en{% endif %}</span>
+                    </div>
+                    <div class="stat-item">
+                        <span>🎭</span>
+                        <span>{{ alignment.model_count }} Modell{% if alignment.model_count != 1 %}e{% endif %}</span>
+                    </div>
+                </div>
+            </a>
+        {% endfor %}
+    </div>
+{% else %}
+    <div class="empty-state">
+        <div class="empty-state-icon">{{ system.icon }}</div>
+        <h3>Keine Kategorien gefunden</h3>
+        <p>Für dieses Spielsystem sind noch keine Kategorien definiert.</p>
+    </div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,146 @@
+{% extends "base.html" %}
+
+{% block title %}Neues Modell - {{ faction.name }} - Miniature Paint Database{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-icon">➕</div>
+        <h2>Neues Modell anlegen</h2>
+    </div>
+</div>
+
+<div style="max-width: 800px; margin: 0 auto;">
+    <div style="background: var(--bg-medium); padding: 30px; border-radius: 12px; border: 2px solid var(--border-color);">
+        <div style="margin-bottom: 25px; padding-bottom: 15px; border-bottom: 2px solid var(--border-color);">
+            <div style="display: flex; align-items: center; gap: 10px; font-size: 1.1em;">
+                <span style="font-size: 1.5em;">📦</span>
+                <span style="color: var(--text-secondary);">{{ faction.system_name }} › {{ faction.alignment_name }} › {{ faction.name }}</span>
+            </div>
+        </div>
+
+        <form method="POST" enctype="multipart/form-data">
+<input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; margin-bottom: 8px; color: var(--accent-green); font-weight: bold;">
+                    Modellname *
+                </label>
+                <input 
+                    type="text" 
+                    name="name" 
+                    required 
+                    placeholder="z.B. Emperor's Champion, Intercessors, Brutalis Dreadnought..."
+                    style="width: 100%; padding: 12px 15px; background: var(--bg-dark); border: 2px solid var(--border-color); border-radius: 8px; color: var(--text-primary); font-size: 1em; transition: border-color 0.3s;"
+                    onfocus="this.style.borderColor='var(--accent-green)'"
+                    onblur="this.style.borderColor='var(--border-color)'"
+                >
+            </div>
+
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; margin-bottom: 8px; color: var(--accent-green); font-weight: bold;">
+                    Kategorie *
+                </label>
+                <select 
+                    name="category_id" 
+                    required
+                    style="width: 100%; padding: 12px 15px; background: var(--bg-dark); border: 2px solid var(--border-color); border-radius: 8px; color: var(--text-primary); font-size: 1em; cursor: pointer; transition: border-color 0.3s;"
+                    onfocus="this.style.borderColor='var(--accent-green)'"
+                    onblur="this.style.borderColor='var(--border-color)'"
+                >
+                    <option value="">-- Kategorie wählen --</option>
+                    {% for category in categories %}
+                        <option value="{{ category.id }}">{{ category.icon }} {{ category.name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 25px;">
+                <div>
+                    <label style="display: block; margin-bottom: 8px; color: var(--accent-green); font-weight: bold;">
+                        Besitze
+                    </label>
+                    <input 
+                        type="number" 
+                        name="quantity_owned" 
+                        value="0" 
+                        min="0"
+                        style="width: 100%; padding: 12px 15px; background: var(--bg-dark); border: 2px solid var(--border-color); border-radius: 8px; color: var(--text-primary); font-size: 1em;"
+                    >
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 8px; color: var(--accent-green); font-weight: bold;">
+                        Gebaut
+                    </label>
+                    <input 
+                        type="number" 
+                        name="quantity_built" 
+                        value="0" 
+                        min="0"
+                        style="width: 100%; padding: 12px 15px; background: var(--bg-dark); border: 2px solid var(--border-color); border-radius: 8px; color: var(--text-primary); font-size: 1em;"
+                    >
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 8px; color: var(--accent-green); font-weight: bold;">
+                        Bemalt
+                    </label>
+                    <input 
+                        type="number" 
+                        name="quantity_painted" 
+                        value="0" 
+                        min="0"
+                        style="width: 100%; padding: 12px 15px; background: var(--bg-dark); border: 2px solid var(--border-color); border-radius: 8px; color: var(--text-primary); font-size: 1em;"
+                    >
+                </div>
+            </div>
+
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; margin-bottom: 8px; color: var(--accent-green); font-weight: bold;">
+                    Foto (optional)
+                </label>
+                <div style="margin-bottom: 10px; font-size: 0.9em; color: var(--text-secondary);">
+                    Hauptfoto des Modells (Gesamtansicht empfohlen). Weitere Fotos können später hinzugefügt werden.
+                </div>
+                <input 
+                    type="file" 
+                    name="photo" 
+                    accept="image/png,image/jpeg,image/jpg,image/gif,image/webp"
+                    style="width: 100%; padding: 12px 15px; background: var(--bg-dark); border: 2px solid var(--border-color); border-radius: 8px; color: var(--text-primary); font-size: 1em; cursor: pointer; transition: border-color 0.3s;"
+                    onfocus="this.style.borderColor='var(--accent-green)'"
+                    onblur="this.style.borderColor='var(--border-color)'"
+                >
+                <div style="margin-top: 8px; font-size: 0.85em; color: var(--text-secondary);">
+                    Erlaubte Formate: JPG, PNG, GIF, WebP (max. 16 MB)
+                </div>
+            </div>
+
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; margin-bottom: 8px; color: var(--accent-green); font-weight: bold;">
+                    Notizen (optional)
+                </label>
+                <textarea 
+                    name="notes" 
+                    rows="4"
+                    placeholder="z.B. Magnetisierte Waffen, besondere Pose, aus Box XY..."
+                    style="width: 100%; padding: 12px 15px; background: var(--bg-dark); border: 2px solid var(--border-color); border-radius: 8px; color: var(--text-primary); font-size: 1em; font-family: 'Consolas', 'Courier New', monospace; resize: vertical; transition: border-color 0.3s;"
+                    onfocus="this.style.borderColor='var(--accent-green)'"
+                    onblur="this.style.borderColor='var(--border-color)'"
+                ></textarea>
+            </div>
+
+            <div style="display: flex; gap: 15px; margin-top: 30px;">
+                <button type="submit" class="btn" style="flex: 1;">
+                    <span>✓</span>
+                    <span>Modell anlegen</span>
+                </button>
+                <a href="{{ url_for('show_models', faction_id=faction_id) }}" 
+                   class="btn" 
+                   style="flex: 1; background: var(--bg-light); color: var(--text-primary); text-align: center; display: flex; align-items: center; justify-content: center; gap: 8px;">
+                    <span>✕</span>
+                    <span>Abbrechen</span>
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+{% endblock %}

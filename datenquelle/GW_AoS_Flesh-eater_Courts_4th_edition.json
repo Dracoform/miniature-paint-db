@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Death",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Delusional cannibal ghouls believing they're noble knights"
+  },
+  "factions": [{
+    "faction_name": "Flesh-eater Courts",
+    "faction_display_name": "Flesh-eater Courts",
+    "sub_faction": null,
+    "general_paint_scheme": "Pale sickly skin, blood-stained mouths, tattered rags. Some paint them in 'noble' colors to reflect their delusion",
+    "lore": "Cursed cannibals trapped in shared delusion - they see themselves as chivalrous knights, not flesh-eating monsters",
+    "core_rule": "Noble Deeds - Earn points for heroic acts to trigger Feeding Frenzy recursion and buffs",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Ushoran, Mortarch of Delusion", "category": "Characters", "description": "First ghoul king - The Carrion King"},
+      {"name": "Prince Vhordrai", "category": "Characters", "description": "Can be taken by FEC - vampire on dragon (from Soulblight)"},
+      
+      {"name": "Abhorrant Archregent", "category": "Characters", "description": "Supreme ghoul king - 240pts"},
+      {"name": "Abhorrant Ghoul King", "category": "Characters", "description": "Ghoul king wizard - 160pts"},
+      {"name": "Abhorrant Ghoul King on Terrorgheist", "category": "Characters", "description": "King mounted on undead bat"},
+      {"name": "Abhorrant Ghoul King on Zombie Dragon", "category": "Characters", "description": "King on skeletal dragon"},
+      
+      {"name": "Abhorrant Gorewarden", "category": "Characters", "description": "Elite champion - 'Duke' in their delusion"},
+      {"name": "Royal Terrorgheist", "category": "Characters", "description": "Ridden bat monster mount"},
+      {"name": "Royal Zombie Dragon", "category": "Characters", "description": "Ridden dragon mount"},
+      
+      {"name": "Crypt Ghast Courtier", "category": "Characters", "description": "Ghoul hero buffer"},
+      {"name": "Crypt Haunter Courtier", "category": "Characters", "description": "Large ghoul hero"},
+      {"name": "Crypt Infernal Courtier", "category": "Characters", "description": "Flying ghoul hero"},
+      {"name": "Varghulf Courtier", "category": "Characters", "description": "Vampiric beast hero"},
+      
+      {"name": "Cryptguard", "category": "Infantry", "description": "NEW 2024 - Elite ghoul guard"},
+      {"name": "Crypt Ghouls", "category": "Infantry", "description": "Core ghoul infantry - 'peasants' - 110pts"},
+      {"name": "Crypt Horrors", "category": "Infantry", "description": "Large grotesque ghouls - 'knights' - 160pts"},
+      {"name": "Crypt Flayers", "category": "Infantry", "description": "Flying ghouls - 'pegasus knights'"},
+      
+      {"name": "Morbheg Knights", "category": "Infantry", "description": "NEW 2024 - Bat-mounted cavalry"},
+      
+      {"name": "Terrorgheist", "category": "Monsters", "description": "Giant undead bat - 'griffon' - 280pts"},
+      {"name": "Zombie Dragon", "category": "Monsters", "description": "Skeletal dragon - 'noble dragon'"}
+    ]
+  }]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Destruction",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Chaotic hordes of grots, squigs, spiders, and troggoths united under the Bad Moon"
+  },
+  "factions": [{
+    "faction_name": "Gloomspite Gitz",
+    "faction_display_name": "Gloomspite Gitz",
+    "sub_faction": null,
+    "general_paint_scheme": "Dark cave colors - blacks, greys, and browns with bright moon yellow accents. Squigs in vibrant reds, purples, and pinks",
+    "lore": "Anarchic mobs of grots emerging from caves under the light of the Bad Moon to cause mayhem",
+    "core_rule": "Bad Moon - Mysterious celestial body that empowers Gloomspite units as it moves across the battlefield",
+    "battletome_release": "February 2025",
+    "models": [
+      {"name": "Skragrott, the Loonking", "category": "Characters", "description": "Supreme leader of Gloomspite Gitz with powerful magic - 220pts"},
+      {"name": "Trugg, the Troggoth King", "category": "Characters", "description": "Massive troggoth boss - 360pts"},
+      {"name": "Kragnos, the End of Empires", "category": "Characters", "description": "God of Earthquakes, can be taken by Destruction armies"},
+      {"name": "Droggz Da Sunchompa", "category": "Characters", "description": "NEW 2025 - Gitmob hero on enormous squig"},
+      {"name": "Snarlboss on War-Wheela", "category": "Characters", "description": "NEW 2025 - Gitmob leader on chariot"},
+      
+      {"name": "Loonboss", "category": "Characters", "description": "Moonclan leader with moon prodder"},
+      {"name": "Loonboss on Giant Cave Squig", "category": "Characters", "description": "Mobile hero riding cave squig - 110pts"},
+      {"name": "Loonboss on Mangler Squigs", "category": "Characters", "description": "Hero on twin mangler squigs"},
+      {"name": "Squigboss with Gnasha-Squig", "category": "Characters", "description": "Squig handler hero - 110pts"},
+      {"name": "Fungoid Cave-Shaman", "category": "Characters", "description": "Wizard with mushroom-based magic"},
+      {"name": "Madcap Shaman", "category": "Characters", "description": "Unstable moon wizard"},
+      
+      {"name": "Dankhold Trogboss", "category": "Characters", "description": "Large troggoth leader - 220pts"},
+      {"name": "Mollog", "category": "Characters", "description": "Named Dankhold troggoth from Underworlds"},
+      
+      {"name": "Webspinner Shaman", "category": "Characters", "description": "Spider-riding wizard"},
+      {"name": "Scuttleboss on Gigantic Spider", "category": "Characters", "description": "Spider cavalry hero"},
+      
+      {"name": "Rabble-Rowza", "category": "Characters", "description": "Gitmob rabble-rouser - 120pts"},
+      {"name": "Gobbapalooza", "category": "Characters", "description": "Five unique shamans and special characters"},
+      
+      {"name": "Stabbas", "category": "Infantry", "description": "Moonclan grots with spears and shields"},
+      {"name": "Shootas", "category": "Infantry", "description": "Moonclan grots with bows"},
+      {"name": "Squig Herd", "category": "Infantry", "description": "Cave squigs with herders - 100-200pts"},
+      {"name": "Squig Hoppers", "category": "Infantry", "description": "Grots bouncing on squigs"},
+      {"name": "Boingrot Bounderz", "category": "Infantry", "description": "Elite squig cavalry with lances - 120-240pts"},
+      {"name": "Sneaky Snufflers", "category": "Infantry", "description": "Mushroom-gathering support unit - 140pts"},
+      {"name": "Cave Squigs", "category": "Infantry", "description": "Wild fungus beasts"},
+      {"name": "Wolfgit Retinue", "category": "Infantry", "description": "NEW 2025 - Gitmob wolf riders - 70pts"},
+      
+      {"name": "Rockgut Troggoths", "category": "Infantry", "description": "Stone-skinned regenerating monsters - 170-340pts"},
+      {"name": "Fellwater Troggoths", "category": "Infantry", "description": "Vomit-spewing swamp monsters"},
+      {"name": "Dankhold Troggoth", "category": "Infantry", "description": "Massive troggoth with boulder club"},
+      
+      {"name": "Spider Riders", "category": "Infantry", "description": "Grots mounted on giant spiders"},
+      {"name": "Arachnarok Spider", "category": "Monsters", "description": "Colossal spider with howdah or shaman"},
+      {"name": "Skitterstrand Arachnarok", "category": "Monsters", "description": "Elite variant Arachnarok"},
+      
+      {"name": "Mangler Squigs", "category": "Monsters", "description": "Pair of enormous chained squigs"},
+      {"name": "Colossal Squig", "category": "Monsters", "description": "Gigantic squig beast"},
+      
+      {"name": "Snarlfang Riders", "category": "Infantry", "description": "NEW 2025 - Gitmob mounted on wolves"},
+      {"name": "Grot Scuttlings", "category": "Infantry", "description": "Moonclan swarm troops"},
+      
+      {"name": "Loonsmasha Fanatics", "category": "Infantry", "description": "Ball and chain-wielding maniacs"},
+      {"name": "Sporesplatta Fanatics", "category": "Infantry", "description": "Poison fungus fanatics"},
+      
+      {"name": "Scaremonger", "category": "Characters", "description": "Terror-spreading hero"},
+      {"name": "Brewgit", "category": "Characters", "description": "Special shaman from Gobbapalooza"},
+      {"name": "Shroomancer", "category": "Characters", "description": "Fungus wizard from Gobbapalooza"},
+      
+      {"name": "Bad Moon Loonshrine", "category": "Fortifications", "description": "Faction terrain piece - moon idol shrine"}
+    ]
+  }]
+}

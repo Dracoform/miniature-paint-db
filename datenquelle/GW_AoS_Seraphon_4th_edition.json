@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Order",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Lizardmen and their dinosaur armies manifested from celestial magic"
+  },
+  "factions": [{
+    "faction_name": "Seraphon",
+    "faction_display_name": "Seraphon",
+    "sub_faction": null,
+    "general_paint_scheme": "Bright scales - blues, greens, reds, turquoise. Gold temple iconography",
+    "lore": "Reptilian servants of the Old Ones, manifested as starlight by Slann mages to fight Chaos",
+    "core_rule": "Contemplations of the Ancient Ones - Slann choose cosmic powers. Coalesced vs Starborne subfactions",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Lord Kroak", "category": "Characters", "description": "Dead Slann demigod - 430pts"},
+      {"name": "Slann Starmaster", "category": "Characters", "description": "Toad wizard lord"},
+      {"name": "Saurus Oldblood", "category": "Characters", "description": "Saurus warlord"},
+      {"name": "Saurus Oldblood on Carnosaur", "category": "Characters", "description": "General on T-rex - 260pts"},
+      {"name": "Saurus Scar-Veteran on Carnosaur", "category": "Characters", "description": "Hero on dinosaur"},
+      {"name": "Saurus Astrolith Bearer", "category": "Characters", "description": "Banner bearer"},
+      {"name": "Saurus Eternity Warden", "category": "Characters", "description": "Slann bodyguard"},
+      {"name": "Skink Starpriest", "category": "Characters", "description": "Skink wizard"},
+      {"name": "Skink Priest", "category": "Characters", "description": "Skink caster"},
+      {"name": "Engine of the Gods", "category": "Characters", "description": "Ancient device on stegadon"},
+      
+      {"name": "Saurus Warriors", "category": "Infantry", "description": "Core lizardman infantry - 90pts"},
+      {"name": "Saurus Guard", "category": "Infantry", "description": "Elite temple guard"},
+      {"name": "Saurus Knights", "category": "Infantry", "description": "Cold One cavalry"},
+      
+      {"name": "Skinks", "category": "Infantry", "description": "Skirmisher troops - 80pts"},
+      {"name": "Chameleon Skinks", "category": "Infantry", "description": "Invisible scouts"},
+      {"name": "Kroxigor", "category": "Infantry", "description": "Massive crocodilian warriors"},
+      
+      {"name": "Aggradon Lancers", "category": "Infantry", "description": "NEW 2024 - Raptor cavalry"},
+      {"name": "Raptadon Hunters", "category": "Infantry", "description": "NEW 2024 - Fast dinosaur riders"},
+      {"name": "Raptadon Chargers", "category": "Infantry", "description": "NEW 2024 - Melee raptors"},
+      
+      {"name": "Bastiladon", "category": "Monsters", "description": "Armored ankylosaur - 250pts"},
+      {"name": "Stegadon", "category": "Monsters", "description": "War-platform dinosaur"},
+      {"name": "Carnosaur", "category": "Monsters", "description": "T-rex monster"},
+      {"name": "Troglodon", "category": "Monsters", "description": "Poison dinosaur"},
+      {"name": "Dread Saurian", "category": "Monsters", "description": "Massive apex predator - Forge World"}
+    ]
+  }]
+}

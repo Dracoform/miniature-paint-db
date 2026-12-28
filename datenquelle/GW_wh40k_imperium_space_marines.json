@@ -1,0 +1,1124 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Imperium",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "Complete Space Marines catalog including all chapters and their unique units"
+  },
+  "factions": [
+    {
+      "faction_name": "Generic",
+      "faction_display_name": "Space Marines (Generic)",
+      "sub_faction": null,
+      "general_paint_scheme": "Blue power armor with gold/red chapter markings",
+      "models": [
+        {
+          "name": "Ancient",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Ancient in Terminator Armour",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Apothecary",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Apothecary Biologis",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Captain",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Captain in Gravis Armour",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Captain in Phobos Armour",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Captain in Terminator Armour",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Captain on Bike",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Captain with Jump Pack",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Chaplain",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Chaplain in Terminator Armour",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Chaplain on Bike",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Chaplain with Jump Pack",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Chief Apothecary Biologis",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Company Champion",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Company Heroes",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Judiciar",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Librarian",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Librarian in Phobos Armour",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Librarian in Terminator Armour",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Lieutenant",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Lieutenant in Phobos Armour",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Lieutenant in Reiver Armour",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Lieutenant with Combi-weapon",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Primaris Ancient",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Primaris Apothecary",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Primaris Captain",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Primaris Chaplain",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Primaris Company Champion",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Primaris Librarian",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Primaris Lieutenant",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Primaris Techmarine",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Techmarine",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Assault Intercessor Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Infernus Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Intercessor Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Tactical Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Scout Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Infiltrator Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Incursor Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Aggressor Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Assault Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Assault Squad with Jump Packs",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Assault Terminators",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Bladeguard Veteran Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Centurion Assault Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Centurion Devastator Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Command Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Company Veterans",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Desolation Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Devastator Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Eradicator Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Firestrike Servo-turret",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Hammerfall Bunker",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Heavy Intercessor Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Hellblaster Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Inceptor Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Jump Pack Intercessor Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Legion of the Damned",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Outrider Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Reiver Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Relic Terminator Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Scout Sniper Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Servitors",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Astartes Servitors",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Sternguard Veteran Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Suppressor Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Terminator Assault Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Terminator Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Vanguard Veteran Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Veteran Intercessor Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Veteran Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Victrix Honour Guard",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Attack Bike Squad",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Ballistus Dreadnought",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Bike Squad",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Brutalis Dreadnought",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Contemptor Dreadnought",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Dreadnought",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Gladiator Lancer",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Gladiator Reaper",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Gladiator Valiant",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Hunter",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Impulsor",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Invader ATV",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Invictor Tactical Warsuit",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Ironclad Dreadnought",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Land Raider",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Land Raider Crusader",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Land Raider Redeemer",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Land Speeder",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Land Speeder Tornado",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Land Speeder Typhoon",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Predator Annihilator",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Predator Destructor",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Razorback",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Redemptor Dreadnought",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Repulsor",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Repulsor Executioner",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Rhino",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Stalker",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Storm Speeder Hailstrike",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Storm Speeder Hammerstrike",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Storm Speeder Thunderstrike",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Stormhawk Interceptor",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Stormraven Gunship",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Stormtalon Gunship",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Venerable Dreadnought",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Vindicator",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Whirlwind",
+          "category": "Vehicles",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "Dark Angels",
+      "faction_display_name": "Dark Angels",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Dark green armor with bone-white robes and red accents",
+      "models": [
+        {
+          "name": "Azrael",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Asmodai",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Ezekiel",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Lion El'Jonson",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Cypher",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Black Knights",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Deathwing Command Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Deathwing Knights",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Deathwing Strikemaster",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Deathwing Terminator Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Ravenwing Apothecary",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Ravenwing Black Knights",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Ravenwing Champion",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Dark Talon",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Land Speeder Vengeance",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Nephilim Jetfighter",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Ravenwing Command Squad",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Ravenwing Darkshroud",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Ravenwing Land Speeder",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Ravenwing Talonmaster",
+          "category": "Vehicles",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "Blood Angels",
+      "faction_display_name": "Blood Angels",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Red armor with gold trim and black shoulder pads",
+      "models": [
+        {
+          "name": "Astorath",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Brother Corbulo",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Captain Tycho",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Commander Dante",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Lemartes",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Mephiston",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "The Sanguinor",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Sanguinary Priest",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Death Company Marines",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Death Company Marines with Jump Packs",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Death Company Intercessors",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Sanguinary Guard",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Baal Predator",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Death Company Dreadnought",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Furioso Dreadnought",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Librarian Dreadnought",
+          "category": "Vehicles",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "Space Wolves",
+      "faction_display_name": "Space Wolves",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Grey armor with yellow accents and wolf pelts",
+      "models": [
+        {
+          "name": "Arjac Rockfist",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Harald Deathwolf",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Logan Grimnar",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Lukas the Trickster",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Njal Stormcaller",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Ragnar Blackmane",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Ulrik the Slayer",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Iron Priest",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Rune Priest",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Wolf Guard Battle Leader",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Wolf Lord",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Blood Claws",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Cyberwolf",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Fenrisian Wolves",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Grey Hunters",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Long Fangs",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Thunderwolf Cavalry",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Wolf Guard",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Wolf Guard Pack Leader",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Wolf Guard Terminators",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Wolf Scouts",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Wulfen",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Bjorn the Fell-Handed",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Murderfang",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Stormfang Gunship",
+          "category": "Vehicles",
+          "description": ""
+        },
+        {
+          "name": "Stormwolf",
+          "category": "Vehicles",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "Black Templars",
+      "faction_display_name": "Black Templars",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Black armor with white shoulder trim and red Templar crosses",
+      "models": [
+        {
+          "name": "Chaplain Grimaldus",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Helbrecht",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "The Emperor's Champion",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Castellan",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Crusader Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Primaris Crusader Squad",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Sword Brethren",
+          "category": "Infantry",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "Deathwatch",
+      "faction_display_name": "Deathwatch",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Black armor with silver left arm, chapter symbol on right shoulder",
+      "models": [
+        {
+          "name": "Deathwatch Watch Captain Artemis",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Watch Captain",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Watch Master",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Deathwatch Kill Team",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Deathwatch Veterans",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Fortis Kill Team",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Proteus Kill Team",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Spectrus Kill Team",
+          "category": "Infantry",
+          "description": ""
+        },
+        {
+          "name": "Corvus Blackstar",
+          "category": "Vehicles",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "Ultramarines",
+      "faction_display_name": "Ultramarines",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Blue armor with gold trim and white Ultramarines symbol",
+      "models": [
+        {
+          "name": "Chief Librarian Tigurius",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Marneus Calgar",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Roboute Guilliman",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Chaplain Cassius",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Uriel Ventris",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Severin Drask",
+          "category": "Characters",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "Salamanders",
+      "faction_display_name": "Salamanders",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Green armor with black/yellow flame motifs",
+      "models": [
+        {
+          "name": "Adrax Agatone",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Vulkan He'stan",
+          "category": "Characters",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "Raven Guard",
+      "faction_display_name": "Raven Guard",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Black armor with white Raven Guard symbol",
+      "models": [
+        {
+          "name": "Kayvaan Shrike",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Corvus Corax",
+          "category": "Characters",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "White Scars",
+      "faction_display_name": "White Scars",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "White armor with red accents and lightning bolts",
+      "models": [
+        {
+          "name": "Kor'sarro Khan",
+          "category": "Characters",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "Imperial Fists",
+      "faction_display_name": "Imperial Fists",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Yellow armor with black trim",
+      "models": [
+        {
+          "name": "Tor Garadon",
+          "category": "Characters",
+          "description": ""
+        },
+        {
+          "name": "Darnath Lysander",
+          "category": "Characters",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "faction_name": "Crimson Fists",
+      "faction_display_name": "Crimson Fists",
+      "sub_faction": "Space Marines",
+      "general_paint_scheme": "Blue armor with red left fist, Imperial Fists successor",
+      "models": [
+        {
+          "name": "Pedro Kantor",
+          "category": "Characters",
+          "description": ""
+        }
+      ]
+    }
+  ]
+}

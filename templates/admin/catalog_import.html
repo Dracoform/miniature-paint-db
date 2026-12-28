@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container" style="max-width: 1200px; margin: 0 auto; padding: 20px;">
+    <h1>📦 Faction & Model Catalog Import</h1>
+    
+    <p style="margin-bottom: 30px;">
+        Select factions to import from catalog files. This will pre-populate your database with model names.
+    </p>
+    
+    <form method="POST" action="{{ url_for('admin_catalog_import') }}">
+<input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    
+    {% for system_name, alignments in systems.items() %}
+    <div style="margin-bottom: 40px; border: 1px solid var(--border-color); border-radius: 8px; padding: 20px; background: var(--bg-secondary);">
+        <h2 style="margin-top: 0;">🎮 {{ system_name }}</h2>
+        
+        {% for alignment_name, alignment_data in alignments.items() %}
+<div style="margin-bottom: 30px;">
+    <h3 style="color: var(--accent-color); margin-bottom: 10px;">
+        {# Icon basierend auf Alignment Name #}
+        {% if 'Imperium' in alignment_name %}🦅
+        {% elif 'Chaos' in alignment_name %}💀
+        {% elif 'Xenos' in alignment_name %}👽
+        {% elif 'Order' in alignment_name %}⚡
+        {% elif 'Death' in alignment_name %}☠️
+        {% elif 'Destruction' in alignment_name %}💥
+        {% else %}⚔️
+        {% endif %}
+        {{ alignment_name }}
+        <small style="color: var(--text-muted); font-size: 0.8em;">
+            ({{ alignment_data.total_factions }} factions, {{ alignment_data.total_models }} models)
+        </small>
+    </h3>
+
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px;">
+                {% for catalog in alignment_data.catalogs %}
+                    {% for faction in catalog.factions %}
+                    <label style="display: flex; align-items: center; padding: 10px; background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 4px; cursor: pointer;">
+                        <input type="checkbox" 
+                               name="faction_select" 
+                               value="{{ catalog.file }}:{{ faction.name }}"
+                               style="margin-right: 10px;">
+                        <span>
+                            <strong>{{ faction.display_name }}</strong>
+                            <br>
+                            <small style="color: var(--text-muted);">{{ faction.model_count }} models</small>
+                        </span>
+                    </label>
+                    {% endfor %}
+                {% endfor %}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% endfor %}
+    
+    {% if not systems %}
+    <div style="text-align: center; padding: 40px; color: var(--text-muted);">
+        <p>📭 No catalog files found in <code>datenquelle/</code></p>
+        <p>Add JSON catalog files to get started!</p>
+    </div>
+    {% endif %}
+    
+    <div style="margin-top: 30px; padding: 20px; background: var(--bg-secondary); border-radius: 8px;">
+        <h3>Import Options</h3>
+        <label style="display: block; margin-bottom: 15px;">
+            <input type="checkbox" name="overwrite" style="margin-right: 10px;">
+            <strong>Refresh existing factions (preserve collection data)</strong>
+            <br>
+            <small style="color: var(--text-muted);">
+                Refresh updates catalog categories and adds missing models. Existing photos, recipes and quantities are preserved.
+            </small>
+        </label>
+        
+        <div style="display: flex; gap: 15px; margin-top: 20px;">
+            <button type="submit" class="btn btn-primary" style="flex: 1;">
+                🚀 Make it so!
+            </button>
+            <a href="{{ url_for('home') }}" class="btn" style="flex: 1; text-align: center;">
+                Cancel
+            </a>
+        </div>
+    </div>
+    
+</form>
+
+<script>
+// Select All für jedes Alignment
+document.querySelectorAll('h3').forEach(header => {
+    if (header.textContent.includes('Import Options')) return; // Skip Options header
+    
+    const link = document.createElement('a');
+    link.textContent = '[Select All]';
+    link.href = '#';
+    link.style.marginLeft = '15px';
+    link.style.fontSize = '0.8em';
+    link.onclick = (e) => {
+        e.preventDefault();
+        const container = header.nextElementSibling;
+        if (container) {
+            container.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = true);
+        }
+    };
+    header.appendChild(link);
+});
+</script>
+
+</div>
+
+<script>
+// Select All für jedes System
+document.querySelectorAll('h2').forEach(header => {
+    const link = document.createElement('a');
+    link.textContent = '[Select All]';
+    link.href = '#';
+    link.style.marginLeft = '15px';
+    link.style.fontSize = '0.8em';
+    link.onclick = (e) => {
+        e.preventDefault();
+        const container = header.parentElement;
+        container.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = true);
+    };
+    header.appendChild(link);
+});
+</script>
+
+{% endblock %}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Order",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Soul-stealing sea aelves raiding from ocean deeps"
+  },
+  "factions": [{
+    "faction_name": "Idoneth Deepkin",
+    "faction_display_name": "Idoneth Deepkin",
+    "sub_faction": null,
+    "general_paint_scheme": "Ocean colors - deep blues, greens, whites, coral accents. Bioluminescent effects",
+    "lore": "Cursed sea aelves stealing souls to survive, emerging from ethersea mists to raid",
+    "core_rule": "Tides of Death - Battle phases trigger different tide effects. Ethersea allows 'swimming' movement",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Volturnos, High King of the Deep", "category": "Characters", "description": "Named king on deepmare - 300pts"},
+      {"name": "Akhelian King", "category": "Characters", "description": "Mounted deepmare lord"},
+      {"name": "Eidolon of Mathlann, Aspect of the Sea", "category": "Characters", "description": "Avatar with trident"},
+      {"name": "Eidolon of Mathlann, Aspect of the Storm", "category": "Characters", "description": "Avatar with spear"},
+      {"name": "Isharann Tidecaster", "category": "Characters", "description": "Wave wizard"},
+      {"name": "Isharann Soulscryer", "category": "Characters", "description": "Scout hero"},
+      {"name": "Isharann Soulrender", "category": "Characters", "description": "Soul harvester"},
+      
+      {"name": "Namarti Thralls", "category": "Infantry", "description": "Core melee troops"},
+      {"name": "Namarti Reavers", "category": "Infantry", "description": "Bow-armed infantry"},
+      
+      {"name": "Akhelian Guard", "category": "Infantry", "description": "Elite deepmare cavalry - 150pts"},
+      {"name": "Akhelian Morrsarr Guard", "category": "Infantry", "description": "Cavalry with shock spears"},
+      {"name": "Akhelian Ishlaen Guard", "category": "Infantry", "description": "Cavalry with shields"},
+      
+      {"name": "Akhelian Allopex", "category": "Monsters", "description": "Shark-mount hunters"},
+      {"name": "Akhelian Leviadon", "category": "Monsters", "description": "Massive turtle-beast - 460pts"}
+    ]
+  }]
+}

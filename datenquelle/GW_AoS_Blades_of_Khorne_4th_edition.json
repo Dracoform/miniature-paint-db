@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Chaos",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Blood-crazed warriors and daemons dedicated to the Blood God"
+  },
+  "factions": [{
+    "faction_name": "Blades of Khorne",
+    "faction_display_name": "Blades of Khorne",
+    "sub_faction": null,
+    "general_paint_scheme": "Red armor and skin with brass trim, bone details, blood effects",
+    "lore": "Brutal warriors seeking skulls for Khorne's throne through endless slaughter",
+    "core_rule": "Blood Tithe - Earn blood tithe points for kills to activate powerful abilities. Blood-Drenched late-game power spike",
+    "battletome_release": "July 2025",
+    "models": [
+      {"name": "Skarbrand", "category": "Characters", "description": "Greatest Bloodthirster - avatar of rage"},
+      {"name": "Bloodthirster of Insensate Rage", "category": "Characters", "description": "Greater daemon with great axe"},
+      {"name": "Bloodthirster of Unfettered Fury", "category": "Characters", "description": "Greater daemon with whip"},
+      {"name": "Wrath of Khorne Bloodthirster", "category": "Characters", "description": "Greater daemon with axe and flail"},
+      
+      {"name": "Valkia the Bloody", "category": "Characters", "description": "Named daemon princess of Khorne"},
+      {"name": "Skulltaker", "category": "Characters", "description": "Named Herald collecting champion skulls"},
+      {"name": "Bloodmaster", "category": "Characters", "description": "Herald of Khorne - daemon hero"},
+      {"name": "Skullmaster", "category": "Characters", "description": "Herald on Juggernaut"},
+      
+      {"name": "Mighty Lord of Khorne", "category": "Characters", "description": "Mortal warlord with flesh hound"},
+      {"name": "Lord of Khorne on Juggernaut", "category": "Characters", "description": "Mounted mortal champion"},
+      {"name": "Slaughterpriest", "category": "Characters", "description": "Blood priest with prayers"},
+      {"name": "Bloodstoker", "category": "Characters", "description": "Whip-wielding taskmaster"},
+      {"name": "Bloodsecrator", "category": "Characters", "description": "Portal banner bearer"},
+      {"name": "Exalted Deathbringer", "category": "Characters", "description": "Elite champion"},
+      {"name": "Aspiring Deathbringer", "category": "Characters", "description": "NEW 2025 - Rising champion hero"},
+      
+      {"name": "Bloodletters", "category": "Infantry", "description": "Core daemon troops with hellblades"},
+      {"name": "Bloodcrushers", "category": "Infantry", "description": "Bloodletters on Juggernauts"},
+      {"name": "Flesh Hounds", "category": "Infantry", "description": "Daemon hunting beasts"},
+      
+      {"name": "Blood Warriors", "category": "Infantry", "description": "Mortal elite infantry with gorefists"},
+      {"name": "Bloodreavers", "category": "Infantry", "description": "Frenzied cultists - cheap hordes"},
+      {"name": "Wrathmongers", "category": "Infantry", "description": "Flail-wielding berserkers"},
+      {"name": "Skullreapers", "category": "Infantry", "description": "Elite dual-weapon warriors"},
+      
+      {"name": "Khorgoraths", "category": "Monsters", "description": "Mutated daemon-beast"},
+      {"name": "Skull Cannon", "category": "Vehicles", "description": "Daemon artillery on Juggernaut chassis"}
+    ]
+  }]
+}

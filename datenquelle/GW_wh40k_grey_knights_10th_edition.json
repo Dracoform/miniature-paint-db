@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Imperium",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Elite daemon-hunting Space Marine chapter with psychic powers - Codex released August 2025"
+  },
+  "factions": [{
+    "faction_name": "Grey Knights",
+    "faction_display_name": "Grey Knights",
+    "sub_faction": "Space Marines",
+    "general_paint_scheme": "Silver/steel armor with red shoulder trim and blue energy effects on Nemesis weapons",
+    "core_rule": "Teleport Assault - Deep strike multiple units at once with enhanced positioning",
+    "codex_release": "August 2025",
+    "battleforce": "Sanctic Conclave - Released August 9, 2025",
+    "models": [
+      {"name": "Kaldor Draigo", "category": "Characters", "description": "Supreme Grand Master wielding the Titansword"},
+      {"name": "Grand Master Voldus", "category": "Characters", "description": "Master of the 3rd Brotherhood with Searing Purity psychic attack"},
+      {"name": "Grand Master", "category": "Characters", "description": "Generic Chapter Master with Warrior Strategist ability"},
+      {"name": "Grand Master in Nemesis Dreadknight", "category": "Characters", "description": "NEW 2025 - Upgraded with new sprue including flail, mace, and sublimator options"},
+      {"name": "Brother-Captain", "category": "Characters", "description": "Company commander"},
+      {"name": "Brother-Captain Stern", "category": "Characters", "description": "Named Brother-Captain"},
+      {"name": "Castellan Crowe", "category": "Characters", "description": "Champion wielding the cursed Black Blade of Antwyr"},
+      {"name": "Brotherhood Champion", "category": "Characters", "description": "Master swordsman"},
+      {"name": "Brotherhood Librarian", "category": "Characters", "description": "Psychic HQ with enhanced powers"},
+      {"name": "Brotherhood Chaplain", "category": "Characters", "description": "Spiritual leader"},
+      {"name": "Brotherhood Techmarine", "category": "Characters", "description": "Tech specialist and vehicle repair"},
+      {"name": "Brotherhood Apothecary", "category": "Characters", "description": "Healer with Narthecium"},
+      
+      {"name": "Strike Squad", "category": "Infantry", "description": "Core troops with Nemesis force weapons"},
+      {"name": "Brotherhood Terminator Squad", "category": "Infantry", "description": "Tactical Dreadnought armor warriors"},
+      {"name": "Paladin Squad", "category": "Infantry", "description": "Elite Terminator veterans"},
+      {"name": "Purifier Squad", "category": "Infantry", "description": "Incinerator specialists"},
+      {"name": "Purgation Squad", "category": "Infantry", "description": "Heavy weapons squad with psycannons"},
+      {"name": "Interceptor Squad", "category": "Infantry", "description": "Personal teleporters for rapid strikes"},
+      {"name": "Servitors", "category": "Infantry", "description": "Tech support units"},
+      
+      {"name": "Nemesis Dreadknight", "category": "Vehicles", "description": "Personal titan suit with psychic amplifiers"},
+      {"name": "Grey Knights Venerable Dreadnought", "category": "Vehicles", "description": "Ancient walker with psychic powers"},
+      
+      {"name": "Grey Knights Rhino", "category": "Vehicles", "description": "Standard transport"},
+      {"name": "Grey Knights Razorback", "category": "Vehicles", "description": "Armed transport"},
+      {"name": "Grey Knights Land Raider", "category": "Vehicles", "description": "Heavy assault transport"},
+      {"name": "Grey Knights Land Raider Crusader", "category": "Vehicles", "description": "Assault cannon variant"},
+      {"name": "Grey Knights Land Raider Redeemer", "category": "Vehicles", "description": "Flamestorm variant"},
+      
+      {"name": "Grey Knights Stormraven Gunship", "category": "Vehicles", "description": "Assault gunship transport"},
+      {"name": "Grey Knights Stormtalon Gunship", "category": "Vehicles", "description": "Fighter support"},
+      {"name": "Grey Knights Stormhawk Interceptor", "category": "Vehicles", "description": "Air superiority fighter"}
+    ]
+  }]
+}

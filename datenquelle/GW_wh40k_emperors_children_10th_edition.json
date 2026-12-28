@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Chaos",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "The Phoenician's perfection-obsessed traitors serving Slaanesh - Full codex release March/April 2025"
+  },
+  "factions": [{
+    "faction_name": "Emperor's Children",
+    "faction_display_name": "Emperor's Children",
+    "sub_faction": "Chaos Space Marines",
+    "legion_number": "III",
+    "primarch": "Fulgrim",
+    "chaos_god": "Slaanesh",
+    "general_paint_scheme": "Purple and gold with pink/magenta accents, excessive ornament and sonic weapons",
+    "core_rule": "Slaanesh's Gift - Units gain bonuses when near enemy units, reflecting their hunger for sensation",
+    "codex_release": "March 15, 2025",
+    "models": [
+      {"name": "Fulgrim, the Phoenician", "category": "Characters", "description": "Daemon Primarch of Slaanesh - massive new model released 2025"},
+      {"name": "Lucius the Eternal", "category": "Characters", "description": "The Soulthief - completely resculpted 2025"},
+      {"name": "Lord Exultant", "category": "Characters", "description": "New HQ commander in ornate armor"},
+      {"name": "Kakophonist", "category": "Characters", "description": "Sonic weapon specialist character"},
+      {"name": "Chaos Sorcerer", "category": "Characters", "description": "Psyker with Slaaneshi powers"},
+      {"name": "Exalted Champion", "category": "Characters", "description": "Melee champion"},
+      
+      {"name": "Noise Marines", "category": "Infantry", "description": "Sonic weapon troops - completely new sculpts 2025"},
+      {"name": "Infractors", "category": "Infantry", "description": "New core troops with ranged weapons"},
+      {"name": "Tormentors", "category": "Infantry", "description": "Alternative build of Infractors with melee focus"},
+      {"name": "Flawless Blades", "category": "Infantry", "description": "Elite swordsmen pursuing perfection in combat"},
+      {"name": "Legionaries", "category": "Infantry", "description": "Core Chaos Space Marines"},
+      {"name": "Chosen", "category": "Infantry", "description": "Veteran champions"},
+      {"name": "Possessed", "category": "Infantry", "description": "Daemon-inhabited warriors"},
+      {"name": "Chaos Terminators", "category": "Infantry", "description": "Heavy armor elite"},
+      {"name": "Raptors", "category": "Infantry", "description": "Jump pack assault troops"},
+      {"name": "Warp Talons", "category": "Infantry", "description": "Daemonic jump infantry"},
+      {"name": "Havocs", "category": "Infantry", "description": "Heavy weapons squad"},
+      {"name": "Obliterators", "category": "Infantry", "description": "Daemon-machine hybrids"},
+      
+      {"name": "Chaos Rhino", "category": "Vehicles", "description": "Transport APC"},
+      {"name": "Chaos Land Raider", "category": "Vehicles", "description": "Heavy assault transport"},
+      {"name": "Chaos Predator", "category": "Vehicles", "description": "Battle tank"},
+      {"name": "Chaos Vindicator", "category": "Vehicles", "description": "Siege tank"},
+      {"name": "Helbrute", "category": "Vehicles", "description": "Chaos Dreadnought"},
+      {"name": "Maulerfiend", "category": "Vehicles", "description": "Assault daemon engine"},
+      {"name": "Forgefiend", "category": "Vehicles", "description": "Ranged daemon engine"},
+      {"name": "Defiler", "category": "Vehicles", "description": "Multi-role daemon engine"},
+      {"name": "Heldrake", "category": "Vehicles", "description": "Flying daemon engine"},
+      {"name": "Venomcrawler", "category": "Vehicles", "description": "Spider daemon engine"},
+      
+      {"name": "Daemon Prince", "category": "Characters", "description": "Ascended champion of Slaanesh"},
+      {"name": "Keeper of Secrets", "category": "Characters", "description": "Greater Daemon ally"},
+      {"name": "Daemonettes", "category": "Infantry", "description": "Slaaneshi daemon troops"},
+      {"name": "Fiends of Slaanesh", "category": "Infantry", "description": "Daemon beasts"},
+      {"name": "Seekers of Slaanesh", "category": "Infantry", "description": "Mounted daemonettes"}
+    ]
+  }]
+}

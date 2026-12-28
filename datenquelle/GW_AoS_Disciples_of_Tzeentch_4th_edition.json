@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Chaos",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Sorcerous changelings and daemons manipulating fate and magic"
+  },
+  "factions": [{
+    "faction_name": "Disciples of Tzeentch",
+    "faction_display_name": "Disciples of Tzeentch",
+    "sub_faction": null,
+    "general_paint_scheme": "Blues, pinks, purples with iridescent rainbow effects on daemons. Arcanites in rich golds and blues",
+    "lore": "Manipulative sorcerers and ever-changing daemons serving the Architect of Fate",
+    "core_rule": "Masters of Destiny - Roll 9 Destiny Dice at start, use to replace any dice rolls. Burning Wyrdflame causes mutations",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Kairos Fateweaver", "category": "Characters", "description": "Two-headed Oracle Lord of Change - 360pts"},
+      {"name": "Lord of Change", "category": "Characters", "description": "Greater daemon sorcerer"},
+      {"name": "The Changeling", "category": "Characters", "description": "Master of disguise daemon"},
+      {"name": "The Blue Scribes", "category": "Characters", "description": "Spell-stealing daemon duo"},
+      
+      {"name": "Changecaster", "category": "Characters", "description": "Herald of Tzeentch wizard"},
+      {"name": "Fluxmaster", "category": "Characters", "description": "Herald on Disc of Tzeentch"},
+      {"name": "Fateskimmer", "category": "Characters", "description": "Herald on Burning Chariot"},
+      
+      {"name": "Curseling, Eye of Tzeentch", "category": "Characters", "description": "Mortal sorcerer with homunculus"},
+      {"name": "Magister", "category": "Characters", "description": "Arcanite wizard"},
+      {"name": "Gaunt Summoner", "category": "Characters", "description": "Elite Tzeentch sorcerer - 9 named summoners"},
+      {"name": "Ogroid Thaumaturge", "category": "Characters", "description": "Mutant sorcerer-beast"},
+      
+      {"name": "Pink Horrors", "category": "Infantry", "description": "Core daemon troops that split into Blues"},
+      {"name": "Blue Horrors", "category": "Infantry", "description": "Split from Pink Horrors, become Brimstones"},
+      {"name": "Brimstone Horrors", "category": "Infantry", "description": "Final split stage"},
+      {"name": "Flamers", "category": "Infantry", "description": "Fire-spewing daemons"},
+      {"name": "Screamers", "category": "Infantry", "description": "Flying ray daemons"},
+      
+      {"name": "Kairic Acolytes", "category": "Infantry", "description": "Mortal cultists with shields"},
+      {"name": "Tzaangors", "category": "Infantry", "description": "Mutated beastmen warriors - 160pts for 10"},
+      {"name": "Tzaangor Enlightened", "category": "Infantry", "description": "Disc-riding tzaangors"},
+      {"name": "Tzaangor Skyfires", "category": "Infantry", "description": "Arrow-shooting disc riders"},
+      
+      {"name": "Chaos Spawn of Tzeentch", "category": "Infantry", "description": "Recycling mutations via Waves of Mutation"},
+      {"name": "Burning Chariot", "category": "Vehicles", "description": "Flamer-drawn chariot"}
+    ]
+  }]
+}

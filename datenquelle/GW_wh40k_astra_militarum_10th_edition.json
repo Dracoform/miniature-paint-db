@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Imperium",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "The Hammer of the Emperor - countless human soldiers defending humanity"
+  },
+  "factions": [
+    {
+      "faction_name": "Astra Militarum",
+      "faction_display_name": "Astra Militarum (Imperial Guard)",
+      "sub_faction": null,
+      "general_paint_scheme": "Varies by regiment - Cadian (green), Catachan (green camo), Krieg (grey), Valhalla (winter camo), Tallarn (desert tan)",
+      "core_rule": "Voice of Command - Officers issue orders to nearby units",
+      "models": [
+        {
+          "name": "Lord Solar Leontus",
+          "category": "Characters",
+          "description": "Supreme Commander of the Imperium"
+        },
+        {
+          "name": "Ursarkar E. Creed",
+          "category": "Characters",
+          "description": "Lord Castellan of Cadia"
+        },
+        {
+          "name": "Colonel-Commissar Ibram Gaunt",
+          "category": "Characters",
+          "description": "Tanith First commander"
+        },
+        {
+          "name": "Commissar Yarrick",
+          "category": "Characters",
+          "description": "Hero of Armageddon"
+        },
+        {
+          "name": "Mogul Kamir",
+          "category": "Characters",
+          "description": "Rough Rider commander"
+        },
+        {
+          "name": "Nork Deddog",
+          "category": "Characters",
+          "description": "Ogryn bodyguard"
+        },
+        {
+          "name": "Sly Marbo",
+          "category": "Characters",
+          "description": "Lone operative sniper"
+        },
+        {
+          "name": "Lord Solar",
+          "category": "Characters",
+          "description": "Supreme commander"
+        },
+        {
+          "name": "Company Commander",
+          "category": "Characters",
+          "description": "Officer leading companies"
+        },
+        {
+          "name": "Tank Commander",
+          "category": "Characters",
+          "description": "Leman Russ commander"
+        },
+        {
+          "name": "Platoon Command Squad",
+          "category": "Characters",
+          "description": "Lieutenant and staff"
+        },
+        {
+          "name": "Cadian Castellan",
+          "category": "Characters",
+          "description": "Cadian officer"
+        },
+        {
+          "name": "Tempestor Prime",
+          "category": "Characters",
+          "description": "Scion commander"
+        },
+        {
+          "name": "Primaris Psyker",
+          "category": "Characters",
+          "description": "Sanctioned battle psyker"
+        },
+        {
+          "name": "Ministorum Priest",
+          "category": "Characters",
+          "description": "Imperial preacher"
+        },
+        {
+          "name": "Commissar",
+          "category": "Characters",
+          "description": "Morale enforcer"
+        },
+        {
+          "name": "Regimental Enginseer",
+          "category": "Characters",
+          "description": "Tech-priest support"
+        },
+        {
+          "name": "Regimental Preacher",
+          "category": "Characters",
+          "description": "Battle priest"
+        },
+        {
+          "name": "Commissar Sevora Devrus",
+          "category": "Characters",
+          "description": "Named Commissar"
+        },
+        {
+          "name": "Field Ordnance Battery",
+          "category": "Characters",
+          "description": "Artillery support"
+        },
+        {
+          "name": "Master of Ordnance",
+          "category": "Characters",
+          "description": "Artillery coordinator"
+        },
+        {
+          "name": "Vindicare Assassin",
+          "category": "Characters",
+          "description": "Sniper assassin"
+        },
+        {
+          "name": "Cadian Shock Troops",
+          "category": "Infantry",
+          "description": "Elite infantry regiment"
+        },
+        {
+          "name": "Infantry Squad",
+          "category": "Infantry",
+          "description": "Basic guardsmen"
+        },
+        {
+          "name": "Catachan Jungle Fighters",
+          "category": "Infantry",
+          "description": "Jungle warfare specialists"
+        },
+        {
+          "name": "Death Korps of Krieg",
+          "category": "Infantry",
+          "description": "Siege warfare veterans"
+        },
+        {
+          "name": "Gaunt's Ghosts",
+          "category": "Infantry",
+          "description": "Tanith stealth troops"
+        },
+        {
+          "name": "Tempestus Scions",
+          "category": "Infantry",
+          "description": "Elite storm troopers"
+        },
+        {
+          "name": "Command Squad",
+          "category": "Infantry",
+          "description": "Veteran bodyguards"
+        },
+        {
+          "name": "Special Weapons Squad",
+          "category": "Infantry",
+          "description": "Heavy weapons specialists"
+        },
+        {
+          "name": "Veterans",
+          "category": "Infantry",
+          "description": "Experienced soldiers"
+        },
+        {
+          "name": "Kasrkin",
+          "category": "Infantry",
+          "description": "Cadian elite troops"
+        },
+        {
+          "name": "Militarum Tempestus Scions",
+          "category": "Infantry",
+          "description": "Storm troopers"
+        },
+        {
+          "name": "Ogryns",
+          "category": "Infantry",
+          "description": "Abhuman heavy troops"
+        },
+        {
+          "name": "Bullgryns",
+          "category": "Infantry",
+          "description": "Armored Ogryns"
+        },
+        {
+          "name": "Rough Riders",
+          "category": "Infantry",
+          "description": "Cavalry lancers"
+        },
+        {
+          "name": "Attilan Rough Riders",
+          "category": "Infantry",
+          "description": "Mounted cavalry"
+        },
+        {
+          "name": "Death Riders of Krieg",
+          "category": "Infantry",
+          "description": "Krieg cavalry"
+        },
+        {
+          "name": "Heavy Weapons Squad",
+          "category": "Infantry",
+          "description": "Static heavy weapons teams"
+        },
+        {
+          "name": "Ratlings",
+          "category": "Infantry",
+          "description": "Abhuman snipers"
+        },
+        {
+          "name": "Command Retinue",
+          "category": "Infantry",
+          "description": "Officer guards"
+        },
+        {
+          "name": "Regimental Attaché",
+          "category": "Infantry",
+          "description": "Support staff"
+        },
+        {
+          "name": "Armoured Sentinel",
+          "category": "Vehicles",
+          "description": "Walker scout"
+        },
+        {
+          "name": "Scout Sentinel",
+          "category": "Vehicles",
+          "description": "Light walker"
+        },
+        {
+          "name": "Tauros",
+          "category": "Vehicles",
+          "description": "Fast attack vehicle"
+        },
+        {
+          "name": "Tauros Venator",
+          "category": "Vehicles",
+          "description": "Heavy tauros"
+        },
+        {
+          "name": "Chimera",
+          "category": "Vehicles",
+          "description": "Main APC"
+        },
+        {
+          "name": "Taurox",
+          "category": "Vehicles",
+          "description": "Wheeled transport"
+        },
+        {
+          "name": "Taurox Prime",
+          "category": "Vehicles",
+          "description": "Scion transport"
+        },
+        {
+          "name": "Leman Russ Battle Tank",
+          "category": "Vehicles",
+          "description": "Main battle tank"
+        },
+        {
+          "name": "Leman Russ Demolisher",
+          "category": "Vehicles",
+          "description": "Siege variant"
+        },
+        {
+          "name": "Leman Russ Eradicator",
+          "category": "Vehicles",
+          "description": "Anti-infantry variant"
+        },
+        {
+          "name": "Leman Russ Executioner",
+          "category": "Vehicles",
+          "description": "Plasma cannon variant"
+        },
+        {
+          "name": "Leman Russ Exterminator",
+          "category": "Vehicles",
+          "description": "Anti-infantry variant"
+        },
+        {
+          "name": "Leman Russ Punisher",
+          "category": "Vehicles",
+          "description": "Gatling cannon variant"
+        },
+        {
+          "name": "Leman Russ Vanquisher",
+          "category": "Vehicles",
+          "description": "Tank hunter variant"
+        },
+        {
+          "name": "Rogal Dorn Battle Tank",
+          "category": "Vehicles",
+          "description": "New heavy tank"
+        },
+        {
+          "name": "Basilisk",
+          "category": "Vehicles",
+          "description": "Self-propelled artillery"
+        },
+        {
+          "name": "Hydra Flak Tank",
+          "category": "Vehicles",
+          "description": "Anti-air tank"
+        },
+        {
+          "name": "Manticore",
+          "category": "Vehicles",
+          "description": "Rocket artillery"
+        },
+        {
+          "name": "Deathstrike",
+          "category": "Vehicles",
+          "description": "ICBM launcher"
+        },
+        {
+          "name": "Wyvern",
+          "category": "Vehicles",
+          "description": "Suppression artillery"
+        },
+        {
+          "name": "Baneblade",
+          "category": "Vehicles",
+          "description": "Super-heavy tank"
+        },
+        {
+          "name": "Shadowsword",
+          "category": "Vehicles",
+          "description": "Titan-killer variant"
+        },
+        {
+          "name": "Stormlord",
+          "category": "Vehicles",
+          "description": "Transport variant"
+        },
+        {
+          "name": "Stormsword",
+          "category": "Vehicles",
+          "description": "Siege variant"
+        },
+        {
+          "name": "Hellhammer",
+          "category": "Vehicles",
+          "description": "City fighter variant"
+        },
+        {
+          "name": "Doomhammer",
+          "category": "Vehicles",
+          "description": "Troop carrier variant"
+        },
+        {
+          "name": "Stormblade",
+          "category": "Vehicles",
+          "description": "Plasma variant"
+        },
+        {
+          "name": "Banesword",
+          "category": "Vehicles",
+          "description": "Long-range variant"
+        },
+        {
+          "name": "Hellhound",
+          "category": "Vehicles",
+          "description": "Flame tank"
+        },
+        {
+          "name": "Cadian Command Taurox",
+          "category": "Vehicles",
+          "description": "Command vehicle"
+        },
+        {
+          "name": "Field Ordnance Battery",
+          "category": "Fortifications",
+          "description": "Heavy artillery emplacement"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Imperium",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Tech-Priests of Mars with cyborg armies and war machines"
+  },
+  "factions": [{
+    "faction_name": "Adeptus Mechanicus",
+    "faction_display_name": "Adeptus Mechanicus",
+    "sub_faction": null,
+    "general_paint_scheme": "Red robes with metallic silver/bronze bodies, Mars red is traditional but forge worlds vary (Stygies VIII - black/grey, Ryza - yellow/white)",
+    "core_rule": "Doctrina Imperatives - Choose Protector or Conqueror stance each turn for army-wide bonuses",
+    "models": [
+      {"name": "Belisarius Cawl", "category": "Characters", "description": "Archmagos Dominus of Mars"},
+      {"name": "Tech-Priest Dominus", "category": "Characters", "description": "HQ commander with multiple weapons"},
+      {"name": "Tech-Priest Manipulus", "category": "Characters", "description": "Support psyker with galvanic field"},
+      {"name": "Tech-Priest Enginseer", "category": "Characters", "description": "Vehicle repair specialist"},
+      {"name": "Skitarii Marshal", "category": "Characters", "description": "Skitarii commander"},
+      {"name": "Cybernetica Datasmith", "category": "Characters", "description": "Robot controller"},
+      {"name": "Technoarcheologist", "category": "Characters", "description": "Relic hunter"},
+      {"name": "Sydonian Skatros", "category": "Characters", "description": "Elite ranger sniper"},
+      
+      {"name": "Skitarii Rangers", "category": "Infantry", "description": "Long-range infantry with galvanic rifles"},
+      {"name": "Skitarii Vanguard", "category": "Infantry", "description": "Close-range radium troops"},
+      {"name": "Kataphron Breachers", "category": "Infantry", "description": "Heavy cyborg infantry"},
+      {"name": "Kataphron Destroyers", "category": "Infantry", "description": "Heavy weapons servitors"},
+      {"name": "Fulgurite Electro-Priests", "category": "Infantry", "description": "Electric melee cultists"},
+      {"name": "Corpuscarii Electro-Priests", "category": "Infantry", "description": "Lightning shooters"},
+      {"name": "Sicarian Infiltrators", "category": "Infantry", "description": "Stealth assassins"},
+      {"name": "Sicarian Ruststalkers", "category": "Infantry", "description": "Melee specialists"},
+      {"name": "Pteraxii Sterylizors", "category": "Infantry", "description": "Flying flamer troops"},
+      {"name": "Pteraxii Skystalkers", "category": "Infantry", "description": "Flying carbine troops"},
+      
+      {"name": "Serberys Raiders", "category": "Vehicles", "description": "Cavalry scouts"},
+      {"name": "Serberys Sulphurhounds", "category": "Vehicles", "description": "Flamer cavalry"},
+      {"name": "Ironstrider Ballistarii", "category": "Vehicles", "description": "Walker with lascannon"},
+      {"name": "Sydonian Dragoons", "category": "Vehicles", "description": "Melee walker cavalry"},
+      {"name": "Kastelan Robots", "category": "Vehicles", "description": "Large combat robots"},
+      {"name": "Onager Dunecrawler", "category": "Vehicles", "description": "Main battle walker"},
+      {"name": "Skorpius Disintegrator", "category": "Vehicles", "description": "Hover tank"},
+      {"name": "Skorpius Dunerider", "category": "Vehicles", "description": "Hover transport"},
+      {"name": "Archaeopter Fusilave", "category": "Vehicles", "description": "Bomber aircraft"},
+      {"name": "Archaeopter Stratoraptor", "category": "Vehicles", "description": "Fighter aircraft"},
+      {"name": "Archaeopter Transvector", "category": "Vehicles", "description": "Transport flyer"},
+      {"name": "Terrax-Pattern Termite", "category": "Vehicles", "description": "Subterranean drill transport"}
+    ]
+  }]
+}

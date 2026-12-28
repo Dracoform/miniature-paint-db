@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Xenos",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-21",
+    "author": "Community",
+    "description": "Hybrid cultists awaiting Tyranid arrival"
+  },
+  "factions": [{
+    "faction_name": "Genestealer Cults",
+    "faction_display_name": "Genestealer Cults",
+    "sub_faction": null,
+    "general_paint_scheme": "Industrial/mining colors with cult iconography (purple, orange, teal common)",
+    "models": [
+      {"name": "Patriarch", "category": "Characters", "description": "Cult founder"},
+      {"name": "Primus", "category": "Characters", "description": "Military commander"},
+      {"name": "Magus", "category": "Characters", "description": "Psychic leader"},
+      {"name": "Acolyte Iconward", "category": "Characters", "description": "Banner bearer"},
+      {"name": "Jackal Alphus", "category": "Characters", "description": "Scout leader"},
+      {"name": "Kelermorph", "category": "Characters", "description": "Gunslinger hero"},
+      {"name": "Sanctus", "category": "Characters", "description": "Assassin"},
+      {"name": "Clamavus", "category": "Characters", "description": "Propaganda master"},
+      {"name": "Nexos", "category": "Characters", "description": "Strategist"},
+      {"name": "Locus", "category": "Characters", "description": "Bodyguard"},
+      {"name": "Biophagus", "category": "Characters", "description": "Gene-scientist"},
+      {"name": "Abominant", "category": "Characters", "description": "Aberrant leader"},
+      {"name": "Reductus Saboteur", "category": "Characters", "description": "Demo expert"},
+      {"name": "Neophyte Hybrids", "category": "Infantry", "description": "Human-looking cultists"},
+      {"name": "Acolyte Hybrids", "category": "Infantry", "description": "Third generation hybrids"},
+      {"name": "Hybrid Metamorphs", "category": "Infantry", "description": "Mutated warriors"},
+      {"name": "Aberrants", "category": "Infantry", "description": "Hulking mutants"},
+      {"name": "Purestrain Genestealers", "category": "Infantry", "description": "Fourth generation"},
+      {"name": "Brood Brothers", "category": "Infantry", "description": "Guard turncoats"},
+      {"name": "Atalan Jackals", "category": "Vehicles", "description": "Bike outriders"},
+      {"name": "Achilles Ridgerunner", "category": "Vehicles", "description": "Scout vehicle"},
+      {"name": "Goliath Rockgrinder", "category": "Vehicles", "description": "Mining transport"},
+      {"name": "Goliath Truck", "category": "Vehicles", "description": "Open transport"}
+    ]
+  }]
+}

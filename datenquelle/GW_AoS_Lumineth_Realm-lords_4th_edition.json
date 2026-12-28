@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Order",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Enlightened aelven warrior-scholars mastering the elements"
+  },
+  "factions": [{
+    "faction_name": "Lumineth Realm-lords",
+    "faction_display_name": "Lumineth Realm-lords",
+    "sub_faction": null,
+    "general_paint_scheme": "White/ivory armor with realm colors - Ymetrica (blue), Zaitrec (green), Iliatha (red), Syar (white)",
+    "lore": "Perfection-seeking aelves bonded to elemental spirits of Hysh, the Realm of Light",
+    "core_rule": "Lightning Reactions - Fight with two units back-to-back. Facet of War - Multiple combat disciplines",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Teclis, Loreseeker", "category": "Characters", "description": "God-wizard with Celennar moon-drake - 740pts"},
+      {"name": "Ellania and Ellathor, Eclipsian Warsages", "category": "Characters", "description": "Twin heroes - duelist pair"},
+      {"name": "Sevireth, Lord of the Seventh Wind", "category": "Characters", "description": "Wind elemental lord"},
+      {"name": "Archmage Teclis", "category": "Characters", "description": "Alternative Teclis warscroll"},
+      
+      {"name": "Light of Eltharion", "category": "Characters", "description": "Soulless spirit warrior"},
+      {"name": "Scinari Cathallar", "category": "Characters", "description": "Emotion mage"},
+      {"name": "Scinari Loreseeker", "category": "Characters", "description": "Wizard hero"},
+      {"name": "Vanari Lord Regent", "category": "Characters", "description": "Aelf commander"},
+      {"name": "Vanari Bannerblade", "category": "Characters", "description": "Standard bearer hero"},
+      {"name": "Alarith Stonemage", "category": "Characters", "description": "Mountain wizard"},
+      {"name": "Hurakan Windmage", "category": "Characters", "description": "Air wizard"},
+      
+      {"name": "Vanari Auralan Wardens", "category": "Infantry", "description": "Core spear infantry - 120pts"},
+      {"name": "Vanari Auralan Sentinels", "category": "Infantry", "description": "Bow-armed troops - 140pts"},
+      {"name": "Vanari Dawnriders", "category": "Infantry", "description": "Lance cavalry"},
+      {"name": "Vanari Bladelords", "category": "Infantry", "description": "Elite swordmasters"},
+      {"name": "Vanari Starshard Ballistas", "category": "Infantry", "description": "Bolt thrower war machine"},
+      
+      {"name": "Alarith Stoneguard", "category": "Infantry", "description": "Mountain-bonded heavy infantry"},
+      {"name": "Alarith Spirit of the Mountain", "category": "Monsters", "description": "Elemental earth giant - 370pts"},
+      
+      {"name": "Hurakan Windchargers", "category": "Infantry", "description": "Fast cavalry archers"},
+      {"name": "Hurakan Spirit of the Wind", "category": "Monsters", "description": "Elemental air beast"}
+    ]
+  }]
+}

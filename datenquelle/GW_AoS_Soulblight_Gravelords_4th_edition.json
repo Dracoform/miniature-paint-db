@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Death",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Vampire lords and their undead legions - necromancy and blood magic"
+  },
+  "factions": [{
+    "faction_name": "Soulblight Gravelords",
+    "faction_display_name": "Soulblight Gravelords",
+    "sub_faction": null,
+    "general_paint_scheme": "Dark gothic colors - blacks, purples, reds, bone white. Vampires in rich crimson and gold",
+    "lore": "Powerful vampires created by Nagash, commanding vast undead armies from gothic castles",
+    "core_rule": "Cursed Sepulchres terrain allows summoning via Rising Dead. Deathless Minions gives 5+ ward save near heroes",
+    "battletome_release": "April 2025",
+    "models": [
+      {"name": "Nagash, Supreme Lord of the Undead", "category": "Characters", "description": "God of Death himself - 900pts"},
+      {"name": "Mannfred von Carstein, Mortarch of Night", "category": "Characters", "description": "Named vampire on undead dragon - 360pts"},
+      {"name": "Neferata, Mortarch of Blood", "category": "Characters", "description": "First vampire, queen of intrigue"},
+      {"name": "Prince Vhordrai", "category": "Characters", "description": "Named vampire on zombie dragon"},
+      {"name": "Radukar the Beast", "category": "Characters", "description": "Named vampire warlord - 190pts"},
+      {"name": "Lauka Vai, Mother of Nightmares", "category": "Characters", "description": "Vengorian lord on nightmare mount"},
+      
+      {"name": "Vampire Lord", "category": "Characters", "description": "Generic vampire commander - 140pts"},
+      {"name": "Vampire Lord on Zombie Dragon", "category": "Characters", "description": "Flying vampire general"},
+      {"name": "Wight King", "category": "Characters", "description": "Ancient skeletal champion"},
+      {"name": "Necromancer", "category": "Characters", "description": "Death wizard - cheap caster - 110pts"},
+      {"name": "Corpse Cart with Unholy Lodestone", "category": "Characters", "description": "Mobile death magic amplifier"},
+      
+      {"name": "Vengorian Lord", "category": "Characters", "description": "Vampiric flying monster lord"},
+      {"name": "Vampire Lord on Nightmare", "category": "Characters", "description": "Mounted vampire"},
+      
+      {"name": "Blood Knights", "category": "Infantry", "description": "Elite vampire cavalry - crimson knights - 240pts"},
+      {"name": "Black Knights", "category": "Infantry", "description": "Skeletal heavy cavalry - 160pts"},
+      {"name": "Vargheists", "category": "Infantry", "description": "Vampiric bat-winged monsters"},
+      
+      {"name": "Grave Guard", "category": "Infantry", "description": "Elite skeletal warriors - 120pts"},
+      {"name": "Deathrattle Skeletons", "category": "Infantry", "description": "Core skeleton troops - 100pts"},
+      {"name": "Deadwalker Zombies", "category": "Infantry", "description": "Shambling undead horde - 110pts"},
+      {"name": "Dire Wolves", "category": "Infantry", "description": "Undead wolf pack - 120pts"},
+      
+      {"name": "Fell Bats", "category": "Infantry", "description": "Flying undead bats"},
+      {"name": "Coven Throne", "category": "Monsters", "description": "Vampires on ornate chariot"},
+      {"name": "Blood Throne", "category": "Monsters", "description": "Vampire lord on skeletal chariot"},
+      
+      {"name": "Terrorgheist", "category": "Monsters", "description": "Giant undead bat monster - 280pts"},
+      {"name": "Zombie Dragon", "category": "Monsters", "description": "Skeletal dragon mount"},
+      
+      {"name": "Cursed Sepulchre", "category": "Fortifications", "description": "Faction terrain - summoning point"}
+    ]
+  }]
+}

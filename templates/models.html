@@ -1,0 +1,150 @@
+{% extends "base.html" %}
+
+{% block title %}{{ faction.name }} - Modelle - Miniature Paint Database{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="page-title">
+        <div class="page-icon">📦</div>
+        <h2>{{ faction.name }}</h2>
+    </div>
+    <a href="{{ url_for('add_model', faction_id=faction.id) }}" class="btn">
+        <span>➕</span>
+        <span>Neues Modell</span>
+    </a>
+</div>
+
+<!-- General Paint Scheme (falls vorhanden) -->
+{% if faction.general_paint_scheme %}
+<div style="background: var(--bg-medium); padding: 20px; border-radius: 12px; border-left: 4px solid var(--accent-green); margin-bottom: 30px;">
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+        <span style="font-size: 1.3em;">🎨</span>
+        <strong style="color: var(--accent-green);">General Paint Scheme</strong>
+    </div>
+    <div style="color: var(--text-secondary); white-space: pre-wrap; font-family: 'Consolas', monospace; font-size: 0.9em;">{{ faction.general_paint_scheme }}</div>
+</div>
+{% endif %}
+
+<!-- Berechne Statistiken -->
+{% set ns = namespace(total_models=0, total_owned=0, total_painted=0) %}
+{% for cat_id, category in models_by_category.items() %}
+    {% for model in category.models %}
+        {% set ns.total_models = ns.total_models + 1 %}
+        {% set ns.total_owned = ns.total_owned + model.quantity_owned %}
+        {% set ns.total_painted = ns.total_painted + model.quantity_painted %}
+    {% endfor %}
+{% endfor %}
+
+{% if ns.total_models > 0 %}
+    <!-- Statistik -->
+    <div style="display: flex; gap: 20px; margin-bottom: 30px; flex-wrap: wrap;">
+        <div style="background: var(--bg-medium); padding: 15px 25px; border-radius: 8px; border: 2px solid var(--border-color);">
+            <div style="font-size: 0.9em; color: var(--text-secondary); margin-bottom: 5px;">Modelltypen</div>
+            <div style="font-size: 1.8em; font-weight: bold; color: var(--accent-green);">{{ ns.total_models }}</div>
+        </div>
+        
+        <div style="background: var(--bg-medium); padding: 15px 25px; border-radius: 8px; border: 2px solid var(--border-color);">
+            <div style="font-size: 0.9em; color: var(--text-secondary); margin-bottom: 5px;">Modelle gesamt</div>
+            <div style="font-size: 1.8em; font-weight: bold; color: var(--text-primary);">{{ ns.total_owned }}</div>
+        </div>
+        
+        <div style="background: var(--bg-medium); padding: 15px 25px; border-radius: 8px; border: 2px solid var(--border-color);">
+            <div style="font-size: 0.9em; color: var(--text-secondary); margin-bottom: 5px;">Bemalt</div>
+            <div style="font-size: 1.8em; font-weight: bold; color: #00cc00;">{{ ns.total_painted }}</div>
+        </div>
+        
+        {% if ns.total_owned > 0 %}
+        <div style="background: var(--bg-medium); padding: 15px 25px; border-radius: 8px; border: 2px solid var(--border-color);">
+            <div style="font-size: 0.9em; color: var(--text-secondary); margin-bottom: 5px;">Fortschritt</div>
+            <div style="font-size: 1.8em; font-weight: bold;">{{ "%.1f"|format((ns.total_painted / ns.total_owned * 100)) }}%</div>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- Modelle nach Kategorien -->
+    {% for cat_id, category in models_by_category.items() %}
+        {% if category.models|length > 0 %}
+        <div style="margin-bottom: 40px;">
+            <!-- Kategorie-Header -->
+            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid var(--border-color);">
+                <span style="font-size: 1.8em;">{{ category.icon }}</span>
+                <h3 style="font-size: 1.4em; color: var(--accent-green);">{{ category.name }}</h3>
+                <span style="color: var(--text-secondary); font-size: 0.9em;">({{ category.models|length }})</span>
+            </div>
+            
+            <!-- Modell-Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 15px;">
+                {% for model in category.models %}
+                <a href="{{ url_for('show_model_detail', model_id=model.id) }}" style="background: linear-gradient(135deg, var(--bg-medium) 0%, var(--bg-light) 100%); border-radius: 10px; padding: 20px; border: 2px solid var(--border-color); transition: all 0.3s; position: relative; display: block; text-decoration: none; color: inherit; cursor: pointer;">
+                    
+                    <!-- Primary Photo (nur wenn vorhanden) -->
+                    {% if model.primary_photo %}
+                    <div style="margin-bottom: 15px; border-radius: 8px; overflow: hidden; border: 2px solid var(--border-color);">
+                        <img src="{{ url_for('uploaded_file', filename=model.primary_photo) }}" 
+                             alt="{{ model.name }}"
+                             style="width: 100%; height: 200px; object-fit: cover; display: block;">
+                    </div>
+                    {% endif %}
+                    
+                    <!-- Model Name -->
+                    <div style="font-size: 1.1em; font-weight: bold; margin-bottom: 15px; color: var(--text-primary);">
+                        {{ model.name }}
+                    </div>
+                    
+                    <!-- Quantities -->
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 10px;">
+                        <div style="text-align: center; padding: 8px; background: rgba(100,100,100,0.2); border-radius: 6px;">
+                            <div style="font-size: 0.75em; color: var(--text-secondary); margin-bottom: 3px;">Owned</div>
+                            <div style="font-size: 1.3em; font-weight: bold;">{{ model.quantity_owned }}</div>
+                        </div>
+                        <div style="text-align: center; padding: 8px; background: rgba(100,100,100,0.2); border-radius: 6px;">
+                            <div style="font-size: 0.75em; color: var(--text-secondary); margin-bottom: 3px;">Built</div>
+                            <div style="font-size: 1.3em; font-weight: bold;">{{ model.quantity_built }}</div>
+                        </div>
+                        <div style="text-align: center; padding: 8px; background: rgba(0,255,0,0.1); border-radius: 6px; border: 1px solid rgba(0,255,0,0.2);">
+                            <div style="font-size: 0.75em; color: var(--text-secondary); margin-bottom: 3px;">Painted</div>
+                            <div style="font-size: 1.3em; font-weight: bold; color: var(--accent-green);">{{ model.quantity_painted }}</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Progress Bar -->
+                    {% if model.quantity_owned > 0 %}
+                    <div style="margin-top: 10px;">
+                        <div style="height: 8px; background: rgba(100,100,100,0.2); border-radius: 4px; overflow: hidden;">
+                            <div style="height: 100%; background: linear-gradient(90deg, var(--accent-green), var(--accent-green-dim)); width: {{ (model.quantity_painted / model.quantity_owned * 100)|int }}%; transition: width 0.3s;"></div>
+                        </div>
+                        <div style="text-align: right; font-size: 0.8em; color: var(--text-secondary); margin-top: 3px;">
+                            {{ "%.0f"|format((model.quantity_painted / model.quantity_owned * 100)) }}% bemalt
+                        </div>
+                    </div>
+                    {% endif %}
+                    
+                    <!-- Photo Count -->
+                    {% if model.photo_count > 0 %}
+                    <div style="position: absolute; top: 10px; right: 10px; background: rgba(0,255,0,0.15); padding: 5px 10px; border-radius: 12px; font-size: 0.8em; color: var(--accent-green); border: 1px solid rgba(0,255,0,0.3);">
+                        📸 {{ model.photo_count }}
+                    </div>
+                    {% endif %}
+                    
+                </a>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+    {% endfor %}
+
+{% else %}
+    <!-- Empty State -->
+    <div class="empty-state">
+        <div class="empty-state-icon">🎭</div>
+        <h3>Noch keine Modelle vorhanden</h3>
+        <p>Lege dein erstes Modell für {{ faction.name }} an!</p>
+        <br>
+        <a href="{{ url_for('add_model', faction_id=faction.id) }}" class="btn">
+            <span>➕</span>
+            <span>Erstes Modell anlegen</span>
+        </a>
+    </div>
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Order",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Murder-cult aelves worshipping Khaine through ritual bloodshed"
+  },
+  "factions": [{
+    "faction_name": "Daughters of Khaine",
+    "faction_display_name": "Daughters of Khaine",
+    "sub_faction": null,
+    "general_paint_scheme": "Deep reds, blacks, bronze metals. Ritual blood effects common",
+    "lore": "Female aelf warrior cult following Morathi, conducting blood rituals to Khaine",
+    "core_rule": "Blood Rites - Army gets progressively more lethal as battle progresses through ritual stages",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Morathi-Khaine", "category": "Characters", "description": "Morathi's shadow-daemon form"},
+      {"name": "The Shadow Queen", "category": "Characters", "description": "Morathi's aelf form - paired warscroll with above"},
+      {"name": "Melusai Ironscale", "category": "Characters", "description": "Medusa hero"},
+      {"name": "Hag Queen", "category": "Characters", "description": "Priestess leader"},
+      {"name": "Hag Queen on Cauldron of Blood", "category": "Characters", "description": "Priestess on ritual cauldron"},
+      {"name": "Slaughter Queen", "category": "Characters", "description": "Combat priestess"},
+      {"name": "Slaughter Queen on Cauldron of Blood", "category": "Characters", "description": "Combat priestess on cauldron"},
+      {"name": "Bloodwrack Medusa", "category": "Characters", "description": "Gorgon on shrine"},
+      {"name": "Avatar of Khaine", "category": "Characters", "description": "War god manifestation - 150pts"},
+      
+      {"name": "Witch Aelves", "category": "Infantry", "description": "Frenzied cultist infantry - 100pts"},
+      {"name": "Sisters of Slaughter", "category": "Infantry", "description": "Whip-wielding gladiators"},
+      {"name": "Blood Sisters", "category": "Infantry", "description": "Medusa infantry"},
+      {"name": "Blood Stalkers", "category": "Infantry", "description": "Medusa archers - 150pts"},
+      {"name": "Khinerai Heartrenders", "category": "Infantry", "description": "Flying javelin throwers"},
+      {"name": "Khinerai Lifetakers", "category": "Infantry", "description": "Flying melee troops"},
+      
+      {"name": "Doomfire Warlocks", "category": "Infantry", "description": "Dark magic cavalry"},
+      {"name": "Khainite Shadowstalkers", "category": "Infantry", "description": "Assassin squad"}
+    ]
+  }]
+}

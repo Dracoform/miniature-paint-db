@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Destruction",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Massive ogre tribes constantly eating and fighting - combines Gutbusters and Beastclaw Raiders"
+  },
+  "factions": [{
+    "faction_name": "Ogor Mawtribes",
+    "faction_display_name": "Ogor Mawtribes",
+    "sub_faction": null,
+    "general_paint_scheme": "Earthy tones - browns, leathers, bone. Beastclaw Raiders often have ice/snow themes with blues and whites",
+    "lore": "Nomadic ogre tribes following the Everwinter, devouring everything in their path",
+    "core_rule": "Trampling Charge - Devastating impact hits. Each ogre counts as multiple models for objective control",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Tyrant", "category": "Characters", "description": "Gutbuster warlord - biggest and meanest"},
+      {"name": "Butcher", "category": "Characters", "description": "Gutbuster wizard using gut magic"},
+      {"name": "Slaughtermaster", "category": "Characters", "description": "Elite Gutbuster wizard - 140pts"},
+      {"name": "Firebelly", "category": "Characters", "description": "Fire-breathing shaman"},
+      {"name": "Bloodpelt Hunter", "category": "Characters", "description": "Solo monster hunter"},
+      
+      {"name": "Frostlord on Stonehorn", "category": "Characters", "description": "Beastclaw Raiders mounted lord - 430pts"},
+      {"name": "Frostlord on Thundertusk", "category": "Characters", "description": "Beastclaw Raiders on ranged monster"},
+      {"name": "Huskard on Stonehorn", "category": "Characters", "description": "Beastclaw Raiders hero"},
+      {"name": "Huskard on Thundertusk", "category": "Characters", "description": "Beastclaw Raiders hero with ice magic"},
+      {"name": "Icebrow Hunter", "category": "Characters", "description": "Beastclaw Raiders tracker"},
+      
+      {"name": "Ogor Gluttons", "category": "Infantry", "description": "Gutbuster core troops - 200pts for 6"},
+      {"name": "Ironguts", "category": "Infantry", "description": "Gutbuster elite heavy infantry"},
+      {"name": "Leadbelchers", "category": "Infantry", "description": "Gutbuster with hand cannons"},
+      {"name": "Maneaters", "category": "Infantry", "description": "Mercenary ogors with varied weapons"},
+      
+      {"name": "Gnoblars", "category": "Infantry", "description": "Goblin servants and trappers"},
+      {"name": "Gorgers", "category": "Infantry", "description": "Feral cave ogors"},
+      
+      {"name": "Mournfang Pack", "category": "Infantry", "description": "Beastclaw Raiders cavalry on giant beasts - 160pts"},
+      {"name": "Frost Sabres", "category": "Infantry", "description": "Ice cat beasts"},
+      {"name": "Icefall Yhetees", "category": "Infantry", "description": "Abominable snowbeast ogors"},
+      
+      {"name": "Stonehorn Beastriders", "category": "Monsters", "description": "Beastclaw Raiders on rhino-like beast"},
+      {"name": "Thundertusk Beastriders", "category": "Monsters", "description": "Beastclaw Raiders on mammoth-like beast"},
+      
+      {"name": "Ironblaster", "category": "Vehicles", "description": "Gutbuster cannon on rhinox mount"},
+      {"name": "Gnoblar Scraplauncher", "category": "Vehicles", "description": "Junk catapult"}
+    ]
+  }]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Destruction",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Massive gargants (giants) - smallest army by model count but each model is enormous"
+  },
+  "factions": [{
+    "faction_name": "Sons of Behemat",
+    "faction_display_name": "Sons of Behemat",
+    "sub_faction": null,
+    "general_paint_scheme": "Varied natural tones - skin colors range from pale to dark, clothing is ragged and earthy",
+    "lore": "Colossal giants worshipping their god-ancestor Behemat, wandering as walking natural disasters",
+    "core_rule": "Massive control scores - single mega-gargant counts as Control 20. Nearly unkillable on objectives",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "army_size_note": "Entire army is typically 3-5 models. Each gargant is 35+ wounds",
+    "models": [
+      {"name": "King Brodd", "category": "Characters", "description": "Named mega-gargant king"},
+      
+      {"name": "Gatebreaker Mega-Gargant", "category": "Monsters", "description": "Siege specialist mega-gargant - 500pts"},
+      {"name": "Kraken-eater Mega-Gargant", "category": "Monsters", "description": "Sea monster hunter - 470pts"},
+      {"name": "Warstomper Mega-Gargant", "category": "Monsters", "description": "All-rounder mega-gargant - 460pts"},
+      {"name": "Beast-smasher Mega-Gargant", "category": "Monsters", "description": "Monster killer - 470pts"},
+      
+      {"name": "Mancrusher Gargants", "category": "Monsters", "description": "Smaller giants, taken in units of 1-3 - 160pts each or 420pts for 3"}
+    ]
+  }]
+}

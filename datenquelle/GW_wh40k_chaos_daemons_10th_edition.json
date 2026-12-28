@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Chaos",
+    "edition": "10th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Daemonic entities from the Warp serving the Chaos Gods"
+  },
+  "factions": [{
+    "faction_name": "Chaos Daemons",
+    "faction_display_name": "Chaos Daemons",
+    "sub_faction": null,
+    "general_paint_scheme": "By Chaos God - Khorne (red/brass), Nurgle (green/brown), Tzeentch (blue/pink), Slaanesh (purple/pink), Be'lakor (black/purple)",
+    "core_rule": "Shadow of Chaos - Deep strike and warp manipulation abilities",
+    "models": [
+      {"name": "Be'lakor", "category": "Characters", "description": "First Daemon Prince, Chaos Undivided"},
+      {"name": "Daemon Prince", "category": "Characters", "description": "Ascended champion with wings option"},
+      
+      {"name": "Bloodthirster", "category": "Characters", "description": "Greater Daemon of Khorne"},
+      {"name": "Skarbrand", "category": "Characters", "description": "Named Bloodthirster of Rage"},
+      {"name": "Bloodmaster", "category": "Characters", "description": "Herald of Khorne"},
+      {"name": "Skulltaker", "category": "Characters", "description": "Named Herald of Khorne"},
+      {"name": "Bloodletters", "category": "Infantry", "description": "Khorne troops"},
+      {"name": "Bloodcrushers", "category": "Infantry", "description": "Bloodletters on Juggernauts"},
+      {"name": "Flesh Hounds", "category": "Infantry", "description": "Khorne warhounds"},
+      {"name": "Skull Cannon", "category": "Vehicles", "description": "Khorne artillery daemon"},
+      {"name": "Skullmaster", "category": "Characters", "description": "Herald on Juggernaut"},
+      
+      {"name": "Great Unclean One", "category": "Characters", "description": "Greater Daemon of Nurgle"},
+      {"name": "Rotigus", "category": "Characters", "description": "Named Great Unclean One"},
+      {"name": "Poxbringer", "category": "Characters", "description": "Herald of Nurgle"},
+      {"name": "Sloppity Bilepiper", "category": "Characters", "description": "Nurgle musician"},
+      {"name": "Spoilpox Scrivener", "category": "Characters", "description": "Nurgle tally keeper"},
+      {"name": "Epidemius", "category": "Characters", "description": "Named Nurgle tallyman"},
+      {"name": "Plaguebearers", "category": "Infantry", "description": "Nurgle troops"},
+      {"name": "Nurglings", "category": "Infantry", "description": "Tiny Nurgle swarms"},
+      {"name": "Plague Drones", "category": "Infantry", "description": "Flying Nurgle cavalry"},
+      {"name": "Beasts of Nurgle", "category": "Infantry", "description": "Slug-like daemon beasts"},
+      
+      {"name": "Lord of Change", "category": "Characters", "description": "Greater Daemon of Tzeentch"},
+      {"name": "Kairos Fateweaver", "category": "Characters", "description": "Two-headed Lord of Change"},
+      {"name": "Changecaster", "category": "Characters", "description": "Herald of Tzeentch"},
+      {"name": "Fluxmaster", "category": "Characters", "description": "Herald on Disc"},
+      {"name": "Fateskimmer", "category": "Characters", "description": "Herald on Burning Chariot"},
+      {"name": "The Blue Scribes", "category": "Characters", "description": "Named spell-stealing duo"},
+      {"name": "The Changeling", "category": "Characters", "description": "Master of disguise"},
+      {"name": "Pink Horrors", "category": "Infantry", "description": "Tzeentch troops"},
+      {"name": "Blue Horrors", "category": "Infantry", "description": "Split Pink Horrors"},
+      {"name": "Brimstone Horrors", "category": "Infantry", "description": "Split Blue Horrors"},
+      {"name": "Flamers", "category": "Infantry", "description": "Tzeentch fire daemons"},
+      {"name": "Screamers", "category": "Infantry", "description": "Flying ray daemons"},
+      {"name": "Burning Chariot", "category": "Vehicles", "description": "Tzeentch chariot"},
+      {"name": "Exalted Flamer", "category": "Infantry", "description": "Elite Flamer"},
+      
+      {"name": "Keeper of Secrets", "category": "Characters", "description": "Greater Daemon of Slaanesh"},
+      {"name": "Shalaxi Helbane", "category": "Characters", "description": "Named character-killer Keeper"},
+      {"name": "The Masque", "category": "Characters", "description": "Named dancing herald"},
+      {"name": "Herald of Slaanesh", "category": "Characters", "description": "Slaanesh champion"},
+      {"name": "Daemonettes", "category": "Infantry", "description": "Slaanesh troops"},
+      {"name": "Seekers", "category": "Infantry", "description": "Daemonettes on steeds"},
+      {"name": "Fiends", "category": "Infantry", "description": "Slaanesh beasts"},
+      {"name": "Seeker Chariots", "category": "Vehicles", "description": "Slaanesh chariots"},
+      {"name": "Hellflayer", "category": "Vehicles", "description": "Bladed Slaanesh chariot"},
+      {"name": "Exalted Seeker Chariot", "category": "Vehicles", "description": "Large Slaanesh chariot"},
+      
+      {"name": "Soul Grinder", "category": "Vehicles", "description": "Daemon engine walker"},
+      {"name": "Furies", "category": "Infantry", "description": "Winged lesser daemons"}
+    ]
+  }]
+}

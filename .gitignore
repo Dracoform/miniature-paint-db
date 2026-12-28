@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Data (nicht ins Repo!)
+data/
+backups/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# Local secrets and runtime artifacts
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+.pytest_cache/
+
+.venv/

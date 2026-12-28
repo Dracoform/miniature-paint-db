@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Chaos",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Ratmen hordes with dangerous warp-tech and bio-weapons"
+  },
+  "factions": [{
+    "faction_name": "Skaven",
+    "faction_display_name": "Skaven",
+    "sub_faction": null,
+    "general_paint_scheme": "Brown and grey fur with clan colors - Skryre bronze/green, Pestilens rust/green, Moulder flesh, Eshin black",
+    "lore": "Backstabbing ratmen worshipping the Great Horned Rat, emerging from underground to conquer",
+    "core_rule": "Overwhelming Mass - Cheap hordes with unreliable technology. Many units explode on failure",
+    "battletome_release": "4th Edition Faction Pack June 2024",
+    "models": [
+      {"name": "Grey Seer", "category": "Characters", "description": "Rat wizard with Warp Lightning"},
+      {"name": "Verminlord Warpseer", "category": "Characters", "description": "Greater daemon rat - seer"},
+      {"name": "Verminlord Deceiver", "category": "Characters", "description": "Greater daemon rat - assassin"},
+      {"name": "Verminlord Warbringer", "category": "Characters", "description": "Greater daemon rat - warrior"},
+      {"name": "Verminlord Corruptor", "category": "Characters", "description": "Greater daemon rat - Nurgle aspect"},
+      
+      {"name": "Arch-Warlock", "category": "Characters", "description": "Clan Skryre mad scientist"},
+      {"name": "Warlock Engineer", "category": "Characters", "description": "Skryre technologist"},
+      {"name": "Warlock Bombardier", "category": "Characters", "description": "Mortar specialist"},
+      
+      {"name": "Plague Priest", "category": "Characters", "description": "Clan Pestilens diseaser"},
+      {"name": "Master Moulder", "category": "Characters", "description": "Beast creator"},
+      {"name": "Assassin", "category": "Characters", "description": "Clan Eshin killer"},
+      {"name": "Deathmaster", "category": "Characters", "description": "Elite Eshin assassin"},
+      
+      {"name": "Clanrats", "category": "Infantry", "description": "Core rat troops - hordes"},
+      {"name": "Stormvermin", "category": "Infantry", "description": "Elite armored rats"},
+      {"name": "Plague Monks", "category": "Infantry", "description": "Disease-ridden fanatics"},
+      {"name": "Plague Censer Bearers", "category": "Infantry", "description": "Censer-swinging Pestilens"},
+      {"name": "Night Runners", "category": "Infantry", "description": "Eshin scouts"},
+      {"name": "Gutter Runners", "category": "Infantry", "description": "Eshin infiltrators"},
+      
+      {"name": "Rat Ogors", "category": "Infantry", "description": "Augmented rat monsters"},
+      {"name": "Stormfiends", "category": "Infantry", "description": "Cyborg rat ogors with weapons"},
+      
+      {"name": "Warp Lightning Cannon", "category": "Vehicles", "description": "Skryre lightning artillery"},
+      {"name": "Plagueclaw Catapult", "category": "Vehicles", "description": "Pestilens disease launcher"},
+      {"name": "Warplock Jezzails", "category": "Infantry", "description": "Sniper team"},
+      {"name": "Ratling Gun", "category": "Infantry", "description": "Gatling weapon team"},
+      {"name": "Poisoned Wind Mortar", "category": "Infantry", "description": "Gas weapon team"},
+      {"name": "Warp-Grinder", "category": "Infantry", "description": "Tunneling team"},
+      
+      {"name": "Doomwheel", "category": "Vehicles", "description": "Electric hamster wheel weapon"},
+      {"name": "Hell Pit Abomination", "category": "Monsters", "description": "Massive flesh horror"}
+    ]
+  }]
+}

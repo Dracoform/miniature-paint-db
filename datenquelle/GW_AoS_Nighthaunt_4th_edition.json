@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Age of Sigmar",
+    "alignment": "Death",
+    "edition": "4th Edition",
+    "last_updated": "2025-10-22",
+    "author": "Community",
+    "description": "Ethereal ghost armies spreading supernatural terror"
+  },
+  "factions": [{
+    "faction_name": "Nighthaunt",
+    "faction_display_name": "Nighthaunt",
+    "sub_faction": null,
+    "general_paint_scheme": "Ethereal whites, blues, and greens with spectral glowing effects. Tattered robes and chains",
+    "lore": "Vengeful spirits and tortured souls bound to Nagash, spreading fear across the Mortal Realms",
+    "core_rule": "Ethereal - Ignore rend characteristics. From the Underworlds Below allows redeployment",
+    "battletome_release": "August 2025",
+    "models": [
+      {"name": "Lady Olynder, Mortarch of Grief", "category": "Characters", "description": "Spectral queen of ghosts - 315pts"},
+      {"name": "Reikenor the Grimhailer", "category": "Characters", "description": "Named mounted wraith wizard"},
+      {"name": "Lord Vitriolic", "category": "Characters", "description": "NEW 2025 - Acid-wielding spectral lord"},
+      {"name": "Kurdoss Valentian, the Craven King", "category": "Characters", "description": "Usurper ghost king"},
+      {"name": "Awlrach the Drowner", "category": "Characters", "description": "Named sea-drowned spirit"},
+      
+      {"name": "Knight of Shrouds", "category": "Characters", "description": "Ethereal commander"},
+      {"name": "Knight of Shrouds on Ethereal Steed", "category": "Characters", "description": "Mounted wraith lord"},
+      {"name": "Guardian of Souls", "category": "Characters", "description": "Death wizard with lantern"},
+      {"name": "Spirit Torment", "category": "Characters", "description": "Chained taskmaster"},
+      {"name": "Lord Executioner", "category": "Characters", "description": "Spectral headsman"},
+      
+      {"name": "Dreadblade Harrows", "category": "Characters", "description": "Fast cavalry heroes"},
+      {"name": "Cairn Wraith", "category": "Characters", "description": "Scythe-wielding spirit"},
+      {"name": "Tomb Banshee", "category": "Characters", "description": "Shrieking female ghost"},
+      
+      {"name": "Chainrasps", "category": "Infantry", "description": "Core ghost troops with chains - 130pts"},
+      {"name": "Spirit Hosts", "category": "Infantry", "description": "Swirling masses of ghosts"},
+      {"name": "Bladegheist Revenants", "category": "Infantry", "description": "Elite spectral warriors"},
+      {"name": "Grimghast Reapers", "category": "Infantry", "description": "Death's harvesters with scythes - 160pts"},
+      {"name": "Glaivewraith Stalkers", "category": "Infantry", "description": "Hunting wraiths"},
+      {"name": "Dreadscythe Harridans", "category": "Infantry", "description": "Shrieking female spirits"},
+      
+      {"name": "Hexwraiths", "category": "Infantry", "description": "Spectral cavalry hunters"},
+      {"name": "Myrmourn Banshees", "category": "Infantry", "description": "Magic-eating spirits"},
+      
+      {"name": "Black Coach", "category": "Vehicles", "description": "Spectral chariot of doom"},
+      {"name": "Mortalis Terminexus", "category": "Fortifications", "description": "NEW 2025 - Nighthaunt terrain piece (alternative to Cursed Sepulchre)"}
+    ]
+  }]
+}
