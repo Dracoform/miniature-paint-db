@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "StarCraft: TMG",
+    "alignment": "Factions",
+    "edition": "December 2026 catalog",
+    "last_updated": "2026-12-28",
+    "author": "Community",
+    "description": "Miniature tracking catalog based on the official model range and Purification starter; some announced kits may not yet be available. Companion miniatures are tracked separately.",
+    "sources": [
+      "https://starcraft-tmg.com/de/shop/terran",
+      "https://starcraft-tmg.com/de/shop/protoss",
+      "https://starcraft-tmg.com/de/shop/zerg",
+      "https://starcraft-tmg.com/ko/shop/zerg/starcraft-two-player-starter-set-purification"
+    ]
+  },
+  "factions": [
+    {
+      "faction_name": "Terran",
+      "faction_display_name": "Terran",
+      "sub_faction": null,
+      "general_paint_scheme": "",
+      "models": [
+        {
+          "name": "Jim Raynor",
+          "category": "Characters"
+        },
+        {
+          "name": "Nova Terra",
+          "category": "Characters"
+        },
+        {
+          "name": "Marine",
+          "category": "Infantry"
+        },
+        {
+          "name": "Marauder",
+          "category": "Infantry"
+        },
+        {
+          "name": "Medic",
+          "category": "Infantry"
+        },
+        {
+          "name": "Firebat",
+          "category": "Infantry"
+        },
+        {
+          "name": "Siege Tank",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Goliath",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Raven",
+          "category": "Aircraft"
+        },
+        {
+          "name": "Point Defense Drone",
+          "category": "Support"
+        }
+      ]
+    },
+    {
+      "faction_name": "Protoss",
+      "faction_display_name": "Protoss",
+      "sub_faction": null,
+      "general_paint_scheme": "",
+      "models": [
+        {
+          "name": "Artanis",
+          "category": "Characters"
+        },
+        {
+          "name": "Tassadar",
+          "category": "Characters"
+        },
+        {
+          "name": "Zeratul",
+          "category": "Characters"
+        },
+        {
+          "name": "Alarak",
+          "category": "Characters"
+        },
+        {
+          "name": "Zealot",
+          "category": "Infantry"
+        },
+        {
+          "name": "Adept",
+          "category": "Infantry"
+        },
+        {
+          "name": "High Templar",
+          "category": "Infantry"
+        },
+        {
+          "name": "Stalker",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Immortal",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Reaver",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Sentry",
+          "category": "Support"
+        },
+        {
+          "name": "Pylon",
+          "category": "Support"
+        },
+        {
+          "name": "Scarab",
+          "category": "Support"
+        }
+      ]
+    },
+    {
+      "faction_name": "Zerg",
+      "faction_display_name": "Zerg",
+      "sub_faction": null,
+      "general_paint_scheme": "",
+      "models": [
+        {
+          "name": "Kerrigan",
+          "category": "Characters"
+        },
+        {
+          "name": "Zagara",
+          "category": "Characters"
+        },
+        {
+          "name": "Stukov",
+          "category": "Characters"
+        },
+        {
+          "name": "Zergling",
+          "category": "Infantry"
+        },
+        {
+          "name": "Roach",
+          "category": "Infantry"
+        },
+        {
+          "name": "Hydralisk",
+          "category": "Infantry"
+        },
+        {
+          "name": "Ravager",
+          "category": "Infantry"
+        },
+        {
+          "name": "Infested Marine",
+          "category": "Infantry"
+        },
+        {
+          "name": "Queen",
+          "category": "Creatures"
+        },
+        {
+          "name": "Defiler",
+          "category": "Creatures"
+        },
+        {
+          "name": "Omega Worm",
+          "category": "Creatures"
+        },
+        {
+          "name": "Goliath (Infested forces)",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Infested Missile Turret",
+          "category": "Support"
+        }
+      ]
+    }
+  ]
+}

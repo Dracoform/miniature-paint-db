@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Warhammer 40,000",
+    "alignment": "Imperium",
+    "edition": "December 2026 catalog",
+    "last_updated": "2026-12-28",
+    "author": "Community",
+    "description": "Full-size Imperial Titan models for collection and painting tracking, not epic-scale models.",
+    "sources": [
+      "https://www.warhammer-community.com/en-gb/articles/lhed7nqy/christmas-day-reveal-the-warhound-titan-now-in-plastic/",
+      "https://www.warhammer-community.com/en-gb/articles/zLs6aLGv/titan-owners-club-meet-the-biggest-fans-in-warhammer/"
+    ]
+  },
+  "factions": [
+    {
+      "faction_name": "Adeptus Titanicus",
+      "faction_display_name": "Adeptus Titanicus",
+      "sub_faction": null,
+      "general_paint_scheme": "",
+      "models": [
+        {
+          "name": "Warhound Titan",
+          "category": "Titans",
+          "description": "Full-size plastic Warhound Scout Titan announced 25 December 2026; release date unconfirmed."
+        },
+        {
+          "name": "Reaver Titan",
+          "category": "Titans"
+        },
+        {
+          "name": "Warbringer Nemesis Titan",
+          "category": "Titans"
+        },
+        {
+          "name": "Warlord Titan",
+          "category": "Titans"
+        }
+      ]
+    }
+  ]
+}

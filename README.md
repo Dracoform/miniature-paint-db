@@ -8,7 +8,7 @@ A self-hosted Flask/SQLite application for tracking tabletop miniature collectio
 - Track owned, built and painted quantities.
 - Document faction color schemes and model-level paint recipes.
 - Upload photos and select a primary image.
-- Import 45 bundled JSON catalogs (1,521 model entries).
+- Import 48 bundled JSON catalogs (1,656 model entries), including StarCraft: TMG and Konflikt '47.
 - Back up your local database and uploads.
 
 ## Quick start (build this source)
@@ -50,7 +50,7 @@ Run tests with `python -m unittest discover -s tests -v`.
 
 ### Catalog refresh
 
-The refresh option updates categories of existing matching model names and adds missing models; it preserves existing IDs, counts, notes, recipes, photos and faction paint schemes. Models no longer listed in the catalog are retained. Duplicate model names within a faction catalog are processed once, using their first listed category. Catalogs are snapshots of specific editions, not a guarantee of current rules.
+The refresh option updates categories of existing matching model names and adds missing models; it preserves existing IDs, counts, notes, recipes, photos and faction paint schemes. Models no longer listed in the catalog are retained. Duplicate model names within a faction catalog are processed once, using their first listed category. Catalogs are dated painting and collection snapshots, not a guarantee of current rules or model availability. The December 2026 additions cover StarCraft: TMG, Konflikt '47 and full-size Imperial Titans; the new game systems are created automatically when their factions are imported. Source links are included in the new catalogs. Older catalogs have not been comprehensively re-audited.
 
 ### Backup and migration
 

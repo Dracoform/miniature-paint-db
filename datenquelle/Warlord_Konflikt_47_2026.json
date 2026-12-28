@@ -1,0 +1,441 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "game_system": "Konflikt '47",
+    "alignment": "Factions",
+    "edition": "December 2026 catalog",
+    "last_updated": "2026-12-28",
+    "author": "Community",
+    "description": "Starter painting catalog of individually identifiable models and units from the official product range; not a complete army list. Boxed bundles, rules, and accessories are excluded.",
+    "sources": [
+      "https://store.warlordgames.com/collections/konflikt47-british",
+      "https://store.warlordgames.com/collections/konflikt47-japan",
+      "https://store.warlordgames.com/collections/konflikt47-axis",
+      "https://store.warlordgames.com/collections/konflikt47-soviet",
+      "https://store.warlordgames.com/collections/konflikt47-usa",
+      "https://www.konflikt47.com/rift/"
+    ]
+  },
+  "factions": [
+    {
+      "faction_name": "British Commonwealth",
+      "faction_display_name": "British Commonwealth",
+      "sub_faction": null,
+      "general_paint_scheme": "",
+      "models": [
+        {
+          "name": "B for Bertie",
+          "category": "Characters"
+        },
+        {
+          "name": "Galahad Armoured Infantry Officer",
+          "category": "Characters"
+        },
+        {
+          "name": "Mk I Automated Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Mk II Heavy Automated Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "British Armoured Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "British Grenadiers",
+          "category": "Infantry"
+        },
+        {
+          "name": "Galahad Armoured Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Cerberus Squad",
+          "category": "Infantry"
+        },
+        {
+          "name": "Italian Bersaglieri Armoured Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Percival Medium Assault Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Mudskipper Jump Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Merlin Heavy Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Guardian Light Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Coyote Light Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Humber Armoured Car Mk VII",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Churchill Meteor",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Cromwell Tesla Cannon",
+          "category": "Vehicles"
+        },
+        {
+          "name": "British Automated Carrier",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Mk IIC Automated Director",
+          "category": "Support"
+        },
+        {
+          "name": "Mk I Automated Infantry with MMG",
+          "category": "Support"
+        },
+        {
+          "name": "Tesla AT Gun",
+          "category": "Support"
+        },
+        {
+          "name": "M17 Tesla Cannon Team",
+          "category": "Support"
+        },
+        {
+          "name": "Tesla Turret Emplacement",
+          "category": "Support"
+        }
+      ]
+    },
+    {
+      "faction_name": "Empire of Japan",
+      "faction_display_name": "Empire of Japan",
+      "sub_faction": null,
+      "general_paint_scheme": "",
+      "models": [
+        {
+          "name": "Kimura Tadaaki",
+          "category": "Characters"
+        },
+        {
+          "name": "Battle-Frame Infantry Officer",
+          "category": "Characters"
+        },
+        {
+          "name": "Ghost Attack Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Assault-Frame Armoured Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Battle Exoskeleton",
+          "category": "Infantry"
+        },
+        {
+          "name": "Shibito",
+          "category": "Infantry"
+        },
+        {
+          "name": "Shiboru Rifle Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Experimental Onryo Assault Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Type 7 Sasori Light Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Inago Medium Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Type 6 Ke-Ho Light Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Type 97-Kai Shiboru Chi-Ha",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Chi-Ha with Compression Turret",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Battle Frame Anti-tank Team",
+          "category": "Support"
+        }
+      ]
+    },
+    {
+      "faction_name": "Axis",
+      "faction_display_name": "Axis",
+      "sub_faction": null,
+      "general_paint_scheme": "",
+      "models": [
+        {
+          "name": "Der Erntemann (Albrecht von Zögling)",
+          "category": "Characters"
+        },
+        {
+          "name": "Hauptmann Heinrich Gross",
+          "category": "Characters"
+        },
+        {
+          "name": "Totenrotte Platoon Commander",
+          "category": "Characters"
+        },
+        {
+          "name": "Totenrotte Bodyguard",
+          "category": "Characters"
+        },
+        {
+          "name": "Stahltruppen Heavy Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Totenkorps",
+          "category": "Infantry"
+        },
+        {
+          "name": "Nachtalben",
+          "category": "Infantry"
+        },
+        {
+          "name": "Schreckwulfen",
+          "category": "Infantry"
+        },
+        {
+          "name": "Nachtjäger",
+          "category": "Infantry"
+        },
+        {
+          "name": "Italian Falco Paratroopers",
+          "category": "Infantry"
+        },
+        {
+          "name": "Vogelspinne Light Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Heuschrecke Medium Panzermech",
+          "category": "Walkers"
+        },
+        {
+          "name": "Wotan Heavy Panzermech",
+          "category": "Walkers"
+        },
+        {
+          "name": "Wotan with Schienenkanone",
+          "category": "Walkers"
+        },
+        {
+          "name": "Sd.Kfz. 501/1 Nachtzehrer",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Panther-X with Light Schienenkanone",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Towed Schwerefeld Projektor",
+          "category": "Support"
+        }
+      ]
+    },
+    {
+      "faction_name": "Soviet Bloc",
+      "faction_display_name": "Soviet Bloc",
+      "sub_faction": null,
+      "general_paint_scheme": "",
+      "models": [
+        {
+          "name": "Svetlana",
+          "category": "Characters"
+        },
+        {
+          "name": "Nina",
+          "category": "Characters"
+        },
+        {
+          "name": "Commissar Gregor Drugov",
+          "category": "Characters"
+        },
+        {
+          "name": "Mk II Armoured Infantry Officer",
+          "category": "Characters"
+        },
+        {
+          "name": "Ursus Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Ursus Infantry with Mauls",
+          "category": "Infantry"
+        },
+        {
+          "name": "Ursus Infantry with Claws",
+          "category": "Infantry"
+        },
+        {
+          "name": "Soviet Heavy Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Daughters of the Motherland",
+          "category": "Infantry"
+        },
+        {
+          "name": "Daughters of the Motherland Propaganda Cadre",
+          "category": "Infantry"
+        },
+        {
+          "name": "Guards Mk II Armoured Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Siberian Terror Squad",
+          "category": "Infantry"
+        },
+        {
+          "name": "DM-40 Molot Medium Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Mahmot Heavy Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Mastadon Heavy Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Kazak Light Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "T-34/ZP Medium Tank",
+          "category": "Vehicles"
+        },
+        {
+          "name": "Towed ZP Gun",
+          "category": "Support"
+        },
+        {
+          "name": "Zvukovoy Proyektor Turret Emplacement",
+          "category": "Support"
+        },
+        {
+          "name": "Moroz Gul",
+          "category": "Infantry"
+        }
+      ]
+    },
+    {
+      "faction_name": "United States",
+      "faction_display_name": "United States",
+      "sub_faction": null,
+      "general_paint_scheme": "",
+      "models": [
+        {
+          "name": "Captain Leo Bianchi",
+          "category": "Characters"
+        },
+        {
+          "name": "Slammer Samuels",
+          "category": "Characters"
+        },
+        {
+          "name": "Roberta Wells",
+          "category": "Characters"
+        },
+        {
+          "name": "US Armoured Officer",
+          "category": "Characters"
+        },
+        {
+          "name": "Firefly Airborne Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Paragon Squad",
+          "category": "Infantry"
+        },
+        {
+          "name": "US Heavy Infantry",
+          "category": "Infantry"
+        },
+        {
+          "name": "Italian Firefly Paracadutisti",
+          "category": "Infantry"
+        },
+        {
+          "name": "Linebacker Jump Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Coyote Light Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Guardian Light Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "Jackal",
+          "category": "Walkers"
+        },
+        {
+          "name": "M3A2 Pondskater Scout Walker",
+          "category": "Walkers"
+        },
+        {
+          "name": "US Mudskipper",
+          "category": "Walkers"
+        },
+        {
+          "name": "M5A2(T) Stuart Light Tank",
+          "category": "Vehicles"
+        },
+        {
+          "name": "M8A3 Tesla Scout",
+          "category": "Vehicles"
+        },
+        {
+          "name": "M4A9-T Sherman",
+          "category": "Vehicles"
+        },
+        {
+          "name": "US Heavy Bazooka Team",
+          "category": "Support"
+        },
+        {
+          "name": "M17 Tesla Cannon Team",
+          "category": "Support"
+        },
+        {
+          "name": "Tesla AT Gun",
+          "category": "Support"
+        },
+        {
+          "name": "US Tesla Emplacement",
+          "category": "Support"
+        }
+      ]
+    }
+  ]
+}

@@ -28,8 +28,8 @@ class CatalogTests(unittest.TestCase):
 
     def test_scanner_and_safe_refresh(self):
         catalogs = CatalogScanner().scan()
-        self.assertEqual(len(catalogs), 45)
-        self.assertEqual(sum(c['model_count'] for c in catalogs), 1521)
+        self.assertEqual({c['file'] for c in catalogs}, {p.name for p in (Path(config.BASE_DIR) / 'datenquelle').glob('*.json')})
+        self.assertGreaterEqual(sum(c['model_count'] for c in catalogs), 1521)
         # Explicitly cover a catalog containing duplicate model names.
         catalog = next(c for c in catalogs if c['file'] ==
                        'GW_wh40k_astra_militarum_10th_edition.json')
@@ -52,6 +52,45 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(conn.execute('SELECT COUNT(*) FROM model_photos WHERE model_id=?', (model_id,)).fetchone()[0], 1)
             self.assertEqual(conn.execute('SELECT COUNT(*) FROM paint_recipes WHERE model_id=?', (model_id,)).fetchone()[0], 1)
             self.assertEqual(conn.execute('PRAGMA foreign_key_check').fetchall(), [])
+
+    def test_december_catalogs_import(self):
+        catalogs = {c['file']: c for c in CatalogScanner().scan()}
+        cases = [
+            ('Archon_StarCraft_TMG_2026.json', 'StarCraft: TMG',
+             {'Terran', 'Protoss', 'Zerg'}, 36),
+            ('Warlord_Konflikt_47_2026.json', "Konflikt '47",
+             {'Axis', 'British Commonwealth', 'Empire of Japan', 'Soviet Bloc', 'United States'}, 95),
+            ('GW_wh40k_adeptus_titanicus_2026.json', 'Warhammer 40,000',
+             {'Adeptus Titanicus'}, 4),
+        ]
+        importer = catalog_importer.CatalogImporter()
+        self.addCleanup(importer.close)
+        for file, system, factions, count in cases:
+            with self.subTest(system=system):
+                catalog = catalogs[file]
+                self.assertEqual(catalog['metadata']['game_system'], system)
+                self.assertEqual({f['name'] for f in catalog['factions']}, factions)
+                self.assertEqual(catalog['model_count'], count)
+                self.assertEqual(importer.import_catalog(file, list(factions)),
+                                 {'factions': len(factions), 'models': count, 'skipped': 0})
+                self.assertEqual(importer.import_catalog(file, list(factions))['skipped'], len(factions))
+                self.assertEqual(importer.import_catalog(file, list(factions), overwrite=True)['models'], count)
+        with closing(sqlite3.connect(config.DB_PATH)) as conn:
+            self.assertEqual(conn.execute('SELECT COUNT(*) FROM game_systems').fetchone()[0], 7)
+            self.assertEqual(conn.execute('SELECT COUNT(*) FROM models').fetchone()[0], 135)
+            self.assertEqual(conn.execute('PRAGMA foreign_key_check').fetchall(), [])
+            rows = set(conn.execute('''
+                SELECT g.name, f.name, m.name FROM models m
+                JOIN factions f ON f.id=m.faction_id
+                JOIN alignments a ON a.id=f.alignment_id
+                JOIN game_systems g ON g.id=a.game_system_id
+            '''))
+            self.assertIn(('StarCraft: TMG', 'Terran', 'Goliath'), rows)
+            self.assertIn(('StarCraft: TMG', 'Protoss', 'Reaver'), rows)
+            self.assertIn(('StarCraft: TMG', 'Zerg', 'Infested Marine'), rows)
+            self.assertIn(("Konflikt '47", 'Axis', 'Schreckwulfen'), rows)
+            self.assertIn(("Konflikt '47", 'Soviet Bloc', 'Moroz Gul'), rows)
+            self.assertIn(('Warhammer 40,000', 'Adeptus Titanicus', 'Warhound Titan'), rows)
 
     def test_repeated_initialization_and_migration(self):
         with closing(sqlite3.connect(config.DB_PATH)) as conn, conn:
